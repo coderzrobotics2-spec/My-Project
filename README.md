@@ -16,6 +16,8 @@ shots whenever you're ready.
 **Stack:** HTML5 · Tailwind (CDN) · vanilla JavaScript · custom CSS ·
 `<model-viewer>` (vendored). No build step. No dependencies to install.
 
+**Live demo:** https://coderzrobotics2-spec.github.io/My-Project/
+
 ---
 
 ## Pages
