@@ -162,7 +162,7 @@ python -m http.server 8080</code></pre>
     <p>Each product can carry one square photo. Put the file in <code>assets/products/</code> and add an <code>image</code> path — the same photo is used on cards, the product gallery, search results, the cart and related products.</p>
     <pre><code>image: 'assets/products/nova-clip.webp',</code></pre>
     <p>Use a square image (roughly 800–1200 px, WebP or JPEG). If the field is missing, or the file fails to load, the template automatically shows the product's built-in SVG art instead, so nothing breaks.</p>
-    <div class="note"><strong>Demo photos:</strong> the 21 included images are free-license Unsplash photos, listed with their photographers in <code>CREDITS.md</code>. Replace them with your own photos before launch, or keep them and leave the credits file in place. The Unsplash License does not allow selling the photos as standalone assets.</div>
+    <div class="note"><strong>Demo photos:</strong> 20 of the 21 included product images are free-license Unsplash photos (the NOVA Breeze photo is rendered from its 3D model), listed with their photographers in <code>CREDITS.md</code>. Replace them with your own photos before launch, or keep them and leave the credits file in place. The Unsplash License does not allow selling the photos as standalone assets.</div>
 
     <h3>Configurator price</h3>
     <p>The NOVA One configurator is separate from the catalogue price. In <code>app.js</code> find <code>basePrice: 349</code> and <code>engravingPrice: 20</code>.</p>
