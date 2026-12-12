@@ -114,8 +114,8 @@
       <div class="tile"><strong>app.js</strong><span>3D viewer setup, material variants and configurator logic.</span></div>
       <div class="tile"><strong>styles.css</strong><span>All styling, 3D stage, cart/search, content, checkout and responsive rules.</span></div>
       <div class="tile"><strong>Support &amp; company pages</strong><span>About, Journal, Press, Sustainability, Contact, FAQ, Shipping, Warranty, Care, Privacy, Terms, 404.</span></div>
-      <div class="tile"><strong>assets/</strong><span>Favicon, social share image, product photos and the 3D model.</span></div>
-      <div class="tile"><strong>assets/models/nova-one.glb</strong><span>Headphone model with 12 material variants.</span></div>
+      <div class="tile"><strong>assets/</strong><span>Favicon, social share image, product photos and the 3D models.</span></div>
+      <div class="tile"><strong>assets/models/</strong><span>Five GLBs: <code>nova-one</code> (12 variants), <code>nova-frame-x1</code>, <code>nova-breeze</code>, <code>nova-pro-sd-256</code> and <code>nova-keys-75</code>.</span></div>
       <div class="tile"><strong>assets/vendor/</strong><span>Vendored &lt;model-viewer&gt; runtime (no CDN needed).</span></div>
       <div class="tile"><strong>CREDITS.md</strong><span>Photo + 3D model sources, photographers and licensing.</span></div>
       <div class="tile"><strong>documentation.html</strong><span>This guide.</span></div>
@@ -162,7 +162,7 @@ python -m http.server 8080</code></pre>
     <p>Each product can carry one square photo. Put the file in <code>assets/products/</code> and add an <code>image</code> path — the same photo is used on cards, the product gallery, search results, the cart and related products.</p>
     <pre><code>image: 'assets/products/nova-clip.webp',</code></pre>
     <p>Use a square image (roughly 800–1200 px, WebP or JPEG). If the field is missing, or the file fails to load, the template automatically shows the product's built-in SVG art instead, so nothing breaks.</p>
-    <div class="note"><strong>Demo photos:</strong> the 20 included images are free-license Unsplash photos, listed with their photographers in <code>CREDITS.md</code>. Replace them with your own photos before launch, or keep them and leave the credits file in place. The Unsplash License does not allow selling the photos as standalone assets.</div>
+    <div class="note"><strong>Demo photos:</strong> the 21 included images are free-license Unsplash photos, listed with their photographers in <code>CREDITS.md</code>. Replace them with your own photos before launch, or keep them and leave the credits file in place. The Unsplash License does not allow selling the photos as standalone assets.</div>
 
     <h3>Configurator price</h3>
     <p>The NOVA One configurator is separate from the catalogue price. In <code>app.js</code> find <code>basePrice: 349</code> and <code>engravingPrice: 20</code>.</p>
@@ -225,22 +225,24 @@ document.addEventListener('nova:cartchange', render)</code></pre>
     <pre><code>:root { --accent: #6b5cff; --accent-2: #3ad6c3; }</code></pre>
     <p>Three ready skins ship in the footer switcher: <strong>Violet</strong>, <strong>Teal</strong> and <strong>Amber</strong>. Add your own under <code>html[data-accent="…"]</code>.</p>
 
-    <h2 id="model">The 3D model</h2>
-    <p>The hero and configurator already ship with a real GLB headphone model. It is rendered by Google's <code>&lt;model-viewer&gt;</code>, vendored locally at <code>assets/vendor/model-viewer.min.js</code> — no CDN or framework required.</p>
+    <h2 id="model">The 3D models</h2>
+    <p>The hero and configurator ship with five real GLB models — headphones, camera, air conditioner, SD card and keyboard. They are rendered by Google's <code>&lt;model-viewer&gt;</code>, vendored locally at <code>assets/vendor/model-viewer.min.js</code> — no CDN or framework required.</p>
     <pre><code>&lt;model-viewer src="assets/models/nova-one.glb"
   camera-controls auto-rotate
   environment-image="neutral"
   shadow-intensity="1"
   alt="Interactive 3D model of NOVA One"&gt;&lt;/model-viewer&gt;</code></pre>
-    <p>The model contains 12 <code>KHR_materials_variants</code> combinations (4 finishes × 3 hardware accents). <code>app.js</code> switches them by setting <code>variant-name</code> when a swatch is clicked.</p>
-    <h3>Replace the model</h3>
+    <p>The headphone model contains 12 <code>KHR_materials_variants</code> combinations (4 finishes × 3 hardware accents). <code>app.js</code> switches them by setting <code>variant-name</code> when a swatch is clicked.</p>
+    <p>The preview arrows, dots and keyboard left/right keys cycle the carousel defined in <code>MODEL_DEFS</code> in <code>app.js</code>. When a model is not the configurable headphone, the finish/accent controls are replaced by that product's name, blurb, specs, price and add-to-cart button. If a non-headphone GLB cannot load, its product photo is shown instead of the headphone illustration.</p>
+    <h3>Replace a model</h3>
     <ol>
       <li>Export your product as a <code>.glb</code> (binary glTF), ideally under 5 MB.</li>
-      <li>Drop it in <code>assets/models/</code> and update the two <code>src</code> attributes in <code>index.html</code>.</li>
-      <li>Update <code>setVariant()</code> in <code>app.js</code> if your variant names differ, or remove the call if your model has no variants.</li>
-      <li>Adjust <code>camera-orbit</code> / <code>field-of-view</code> on the <code>&lt;model-viewer&gt;</code> tags to frame your product.</li>
+      <li>Drop it in <code>assets/models/</code> and update the matching entry in <code>MODEL_DEFS</code> in <code>app.js</code> (or the two <code>src</code> attributes in <code>index.html</code> for the headphone model).</li>
+      <li>Keep the product id in <code>MODEL_DEFS</code> matching an entry in <code>products.js</code> so the price, specs and add-to-cart panel populate.</li>
+      <li>Update <code>setVariant()</code> in <code>app.js</code> if your headphone variants differ, or remove the call if your model has no variants.</li>
+      <li>Adjust <code>camera-orbit</code> / <code>field-of-view</code> in <code>MODEL_DEFS</code> (or the <code>&lt;model-viewer&gt;</code> tags) to frame your product.</li>
     </ol>
-    <div class="note"><strong>Fallback included:</strong> the original CSS render stays behind the viewer. If WebGL is unavailable or the GLB fails to load, it appears automatically. The demo model is CC BY 4.0 — see <code>CREDITS.md</code> before publishing.</div>
+    <div class="note"><strong>Fallback included:</strong> the original CSS headphone render stays behind the viewer, and non-headphone models fall back to their product photo. If WebGL is unavailable or a GLB fails to load, the preview still works. The demo headphone model is CC BY 4.0 (the four additional models are original) — see <code>CREDITS.md</code> before publishing.</div>
 
     <h2 id="publish">Publish</h2>
     <ul>

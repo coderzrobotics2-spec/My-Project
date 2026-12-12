@@ -4,10 +4,13 @@ A premium, multi-page storefront for technology objects — audio, cameras and
 storage, computing, smart home, and power accessories — built around a real 3D
 product launch page and a live configurator.
 
-The NOVA One hero and configurator render a real GLB model with
+The NOVA One hero and configurator render real GLB models with
 `<model-viewer>`: drag to rotate, zoom, and switch finishes and hardware accents
-live. The original CSS render stays in the DOM as a fallback, so browsers
-without WebGL (or a missing model file) still get a complete storefront.
+live. Arrows around the preview cycle through five 3D products — headphones,
+camera, air conditioner, SD card and keyboard — and each one shows its own
+price and add-to-cart panel. The original CSS render stays in the DOM as a
+fallback, so browsers without WebGL (or a missing model file) still get a
+complete storefront.
 
 Every product ships with a real square product photo and an SVG fallback, so
 the storefront looks complete on day one — replace the photos with your own
@@ -45,11 +48,13 @@ shots whenever you're ready.
 
 ## Features
 
-- **Real 3D product stage** — a 900 KB GLB headphone model with PBR textures,
-  drag-to-rotate, zoom, gentle auto-spin, and a CSS/SVG fallback.
+- **Real 3D product stage** — five GLB models (headphones, camera, air
+  conditioner, SD card, keyboard) with PBR materials, drag-to-rotate, zoom,
+  gentle auto-spin, prev/next arrows, dots and keyboard navigation.
 - **Live configurator** — 4 finishes × 3 hardware accents (12 material
   variants), arrow controls on both option rows, optional engraving, and a
-  real-time price summary + add-to-cart.
+  real-time price summary + add-to-cart. Non-headphone models swap in their own
+  product preview panel and add-to-cart button.
 - **Mixed product rail** — the home shortlist pulls one object from every
   category (then a second pass) and slides horizontally with prev/next arrows,
   scroll-snap, and keyboard support.
@@ -63,7 +68,7 @@ shots whenever you're ready.
   Privacy, Terms and a styled 404. All share the same header and footer.
 - **Data-driven catalogue** — all categories, products, prices, specs and copy
   live in `products.js`.
-- **Real product photography** — 20 free-license demo photos in
+- **Real product photography** — 21 free-license demo photos in
   `assets/products/`, wired into cards, product pages, search and cart. If a
   photo is missing or fails to load, the built-in SVG art takes over.
 - **Conversion sections** — announcement bar, proof strip, value props, verified
@@ -105,7 +110,7 @@ instead). Every other page works directly from disk.
 | `assets/favicon.svg` | Site icon |
 | `assets/og-image.png` | Social share image (1200×630) |
 | `assets/products/*.webp` | Demo product photos (900×900 WebP) |
-| `assets/models/nova-one.glb` | 3D headphone model with 12 material variants |
+| `assets/models/*.glb` | Five 3D models: `nova-one` (12 variants), `nova-frame-x1`, `nova-breeze`, `nova-pro-sd-256`, `nova-keys-75` |
 | `assets/vendor/model-viewer.min.js` | Vendored `<model-viewer>` runtime |
 
 ## Customise
@@ -134,7 +139,8 @@ instead). Every other page works directly from disk.
   `site.js`.
 - **3D model:** replace `assets/models/nova-one.glb` and update the
   `variant-name` values / `setVariant()` mapping in `app.js` (see
-  `documentation.html`).
+  `documentation.html`). The other four models are listed in `MODEL_DEFS` in
+  `app.js`; change a `src`, `orbit` or product id there to swap the carousel.
 
 ## Publish
 
@@ -154,6 +160,9 @@ Demo photography is from Unsplash under the [Unsplash
 License](https://unsplash.com/license). The demo 3D headphone model is by
 [vinish.dev](https://vinish.dev/free-3d-models/) under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); this template adds
-material variants for the configurator. **CC BY requires attribution** — keep
-the 3D model credit in `CREDITS.md` (or in your footer) if you ship the demo
-model, or replace it with your own model. See `CREDITS.md` for details.
+material variants for the configurator. The four additional 3D models (camera,
+air conditioner, SD card, keyboard) are original geometry created for this
+template and carry the same single-end-product license. **CC BY requires
+attribution** — keep the 3D model credit in `CREDITS.md` (or in your footer) if
+you ship the demo model, or replace it with your own model. See `CREDITS.md`
+for details.

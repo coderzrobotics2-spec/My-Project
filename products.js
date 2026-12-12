@@ -37,7 +37,7 @@
       id: 'smart-home',
       name: 'Smart Home',
       tagline: 'Quietly brilliant',
-      description: 'Lighting, sensors, and hubs that make the room work without asking.',
+      description: 'Lighting, climate, sensors, and hubs that make the room work without asking.',
       art: 'lamp',
       tone: 'green'
     },
@@ -350,6 +350,28 @@
       ]
     },
     {
+      id: 'nova-breeze',
+      name: 'NOVA Breeze',
+      category: 'smart-home',
+      subcategory: 'Climate',
+      price: 449,
+      rating: 4.7,
+      reviews: 240,
+      badge: 'New',
+      art: 'ac',
+      image: 'assets/products/nova-breeze.webp',
+      blurb: 'A quiet floor-standing air conditioner that reads the room.',
+      description: 'A 12,000 BTU floor-standing air conditioner with inverter cooling, a whisper-quiet night mode, and Matter support. The louvered tower senses temperature and humidity and adjusts itself without an app.',
+      specs: [
+        { label: 'Cooling', value: '12,000 BTU' },
+        { label: 'Noise', value: 'From 19 dB' },
+        { label: 'Coverage', value: 'Up to 550 sq ft' },
+        { label: 'Protocols', value: 'Matter, Wi-Fi' },
+        { label: 'Energy', value: 'Inverter, A+++' },
+        { label: 'Warranty', value: '3 years' }
+      ]
+    },
+    {
       id: 'nova-sense',
       name: 'NOVA Sense',
       category: 'smart-home',
@@ -545,6 +567,14 @@
         '<path d="M100 134v26" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>' +
         '<rect x="66" y="158" width="68" height="10" rx="5" fill="currentColor"/>' +
         '<circle cx="100" cy="91" r="8" fill="white" opacity=".25"/>',
+      ac:
+        '<rect x="56" y="40" width="88" height="116" rx="26" fill="currentColor"/>' +
+        '<rect x="68" y="66" width="64" height="52" rx="10" fill="white" opacity=".2"/>' +
+        '<rect x="70" y="76" width="60" height="6" rx="3" fill="white" opacity=".65"/>' +
+        '<rect x="70" y="90" width="60" height="6" rx="3" fill="white" opacity=".45"/>' +
+        '<rect x="70" y="104" width="44" height="6" rx="3" fill="white" opacity=".35"/>' +
+        '<rect x="48" y="154" width="104" height="10" rx="5" fill="currentColor"/>' +
+        '<circle cx="100" cy="50" r="3.5" fill="white" opacity=".7"/>',
       sensor:
         '<rect x="50" y="50" width="100" height="100" rx="24" fill="currentColor"/>' +
         '<circle cx="100" cy="100" r="19" fill="white" opacity=".2"/>' +

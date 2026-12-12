@@ -88,7 +88,7 @@
                 <a class="mega-link" href="product.html?id=nova-frame-x1">NOVA Frame X1 <small>$1,299</small></a>
                 <a class="mega-link" href="product.html?id=nova-pro-sd-256">NOVA Pro SD 256GB <small>$89</small></a>
                 <a class="mega-link" href="product.html?id=nova-keys-75">NOVA Keys 75 <small>$149</small></a>
-                <a class="mega-link" href="category.html?cat=all">All products <small>20</small></a>
+                <a class="mega-link" href="category.html?cat=all">All products <small>21</small></a>
               </div>
               <a class="mega-feature" href="product.html?id=nova-one">
                 <span class="mega-feature-art" data-art="headphones"></span>
@@ -240,7 +240,7 @@
             </h2>
             <p class="mt-4 text-slate-600 text-lg leading-relaxed">Five tight edits, not an endless aisle. Every object has a reason to be here.</p>
           </div>
-          <a class="section-link" href="category.html?cat=all">View all 20 products <span aria-hidden="true">→</span></a>
+          <a class="section-link" href="category.html?cat=all">View all 21 products <span aria-hidden="true">→</span></a>
         </div>
 
         <div class="category-grid reveal">
@@ -356,12 +356,15 @@
           <h2 class="mt-5 font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
             Configure the <span class="text-gradient italic">flagship.</span>
           </h2>
-          <p class="mt-5 text-slate-600 text-lg leading-relaxed">Choose a finish, pick your hardware, and watch NOVA One update in real time.</p>
+          <p class="mt-5 text-slate-600 text-lg leading-relaxed">Choose a finish, pick your hardware, and watch NOVA One update in real time — or use the arrows to preview every 3D model in the collection.</p>
         </div>
 
         <div class="config-grid mt-14">
           <!-- Viewer left -->
-          <div class="config-viewer reveal">
+          <div class="config-viewer reveal" id="modelStage">
+            <button class="model-nav model-prev" type="button" id="modelPrev" aria-label="Previous 3D model">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+            </button>
             <div class="config-viewer-inner">
               <div class="config-halo" aria-hidden="true"></div>
               <div class="product-3d-model product-3d-config" id="configModel">
@@ -389,22 +392,29 @@
                       <span class="hp-cup hp-cup-right"><span class="hp-accent"></span></span>
                     </div>
                   </div>
+                  <img class="model-fallback-img" id="configFallbackImg" alt="" aria-hidden="true" />
                 </div>
               </div>
-              <div class="config-view-label"><span class="view-dot"></span> Live preview</div>
+              <div class="config-view-label"><span class="view-dot"></span> <span id="configViewText">Live 3D · NOVA One</span></div>
+              <div class="model-count" id="modelCount">01 / 05</div>
+              <div class="model-dots" id="modelDots" role="group" aria-label="Choose a 3D model"></div>
             </div>
+            <button class="model-nav model-next" type="button" id="modelNext" aria-label="Next 3D model">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
+            </button>
           </div>
 
           <!-- Controls right -->
           <div class="config-controls reveal">
             <div class="config-head">
               <div>
-                <p class="config-kicker">Your configuration</p>
-                <h3 class="config-title">NOVA One — <span id="configName">Midnight</span></h3>
+                <p class="config-kicker" id="configKicker">Your configuration</p>
+                <h3 class="config-title"><span id="configTitleName">NOVA One</span><span id="configTitleDetail"> — <span id="configName">Midnight</span></span></h3>
               </div>
               <div class="config-price" id="configPrice">$349</div>
             </div>
 
+            <div id="headphoneControls">
             <!-- Finish -->
             <div class="config-group">
               <div class="config-group-head">
@@ -480,6 +490,23 @@
               Added to cart — <span id="toastDetail">NOVA One · Midnight</span>
               <button type="button" class="cart-toast-link" data-open-cart>View cart</button>
             </div>
+            </div><!-- /headphone controls -->
+
+            <div class="model-panel" id="modelPanel" hidden>
+              <p class="model-panel-cat" id="modelPanelCat">Cameras &amp; Storage · Cameras</p>
+              <p class="model-panel-blurb" id="modelPanelBlurb"></p>
+              <div class="model-panel-specs" id="modelPanelSpecs"></div>
+              <div class="model-panel-price"><span>Standard finish</span><strong id="modelPanelPrice">$0</strong></div>
+              <button class="btn-dark btn-cart" id="modelAddToCart">
+                Add to cart — <span id="modelCartPrice">$0</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+              <div class="model-panel-links">
+                <a class="btn-ghost btn-sm" id="modelDetailLink" href="product.html?id=nova-frame-x1">View full details</a>
+                <button class="model-back" type="button" id="modelBack">Configure NOVA One instead</button>
+              </div>
+              <p class="config-foot">3D preview · standard finish. Drag to rotate, scroll to zoom.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -523,7 +550,7 @@
           <article class="feature-card reveal">
             <div class="feature-visual feature-visual-1" aria-hidden="true"><span class="fv-ring"></span><span class="fv-core"></span></div>
             <h3 class="feature-title">A deliberate range</h3>
-            <p class="feature-text">Twenty objects, not two thousand. Each one earns its place through materials, repairability, and how it feels after a year.</p>
+            <p class="feature-text">Twenty-one objects, not two thousand. Each one earns its place through materials, repairability, and how it feels after a year.</p>
           </article>
           <article class="feature-card reveal">
             <div class="feature-visual feature-visual-2" aria-hidden="true"><span class="fv-lens"></span></div>

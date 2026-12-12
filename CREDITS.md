@@ -22,6 +22,22 @@ The 3D viewer runtime is
 [`<model-viewer>`](https://modelviewer.dev/) 4.4.0 by Google, BSD-3-Clause,
 vendored at `assets/vendor/model-viewer.min.js`.
 
+### Additional 3D models
+
+The configurator carousel also ships four original models, generated as
+geometry for this template:
+
+| Product | File | Notes |
+| --- | --- | --- |
+| NOVA Frame X1 | `nova-frame-x1.glb` | Mirrorless camera |
+| NOVA Breeze | `nova-breeze.glb` | Floor-standing air conditioner |
+| NOVA Pro SD 256GB | `nova-pro-sd-256.glb` | SD card with microSD |
+| NOVA Keys 75 | `nova-keys-75.glb` | 75% mechanical keyboard |
+
+These four GLBs are not third-party assets and carry the same single
+end-product license as the rest of the template. The `nova-breeze.webp`
+product photo was rendered from the Breeze model for this template.
+
 ## Photo credits
 
 The demo photos in `assets/products/` come from [Unsplash](https://unsplash.com)
@@ -52,6 +68,7 @@ photos (no Unsplash+ assets).
 | NOVA Glow | `nova-glow.webp` | [brown and white table lamp with light](https://unsplash.com/photos/brown-and-white-table-lamp-with-light-pdIwPL3HU2s) | Joel Henry |
 | NOVA Sense | `nova-sense.webp` | [a modern black thermostat mounted on a wall](https://unsplash.com/photos/a-modern-black-thermostat-mounted-on-a-wall-j5UKEK7w8DQ) | HUUM |
 | NOVA Hub | `nova-hub.webp` | [a close up of a router on a table](https://unsplash.com/photos/a-close-up-of-a-router-on-a-table-o-qB6ikmn8w) | Jesse Ayegba |
+| NOVA Breeze | `nova-breeze.webp` | Rendered from the NOVA Breeze 3D model for this template | — |
 | NOVA Charge 100W | `nova-charge-100.webp` | [white power adapter and USB cable on wooden surface](https://unsplash.com/photos/white-power-adapter-and-usb-cable-on-wooden-surface-eWK6EF5q6pc) | Arturo Añez |
 | NOVA Link USB-C | `nova-link-usbc.webp` | [a black braided cable with a gold connector](https://unsplash.com/photos/a-black-braided-cable-with-a-gold-connector-9ebgTVUbTho) | Barry A |
 | NOVA Dock 8-in-1 | `nova-dock-8.webp` | [black USB hub with multiple ports and switches](https://unsplash.com/photos/black-usb-hub-with-multiple-ports-and-switches-b1UEh_5dKLY) | Barry A |
@@ -89,7 +106,7 @@ The five wide category cards on the home page use one contextual photo each
 
 ## Image files
 
-All 20 product images live in `assets/products/` and are referenced by the
+All 21 product images live in `assets/products/` and are referenced by the
 `image` field on each product in `products.js`. The five category photos live in
 `assets/category/` and are referenced directly from `index.html`. If an image is
 missing or fails to load, the template automatically falls back to the built-in
