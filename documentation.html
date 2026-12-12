@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOVA Template — Documentation</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f4f2; --ink: #121216; --muted: #62636f;
+      --line: rgba(18,18,22,0.1); --accent: #6b5cff; --accent-2: #3ad6c3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: 'DM Sans', system-ui, sans-serif; line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 22px; }
+    header.docs-head {
+      border-bottom: 1px solid var(--line);
+      background: rgba(255,255,255,0.6);
+      backdrop-filter: blur(14px);
+      position: sticky; top: 0; z-index: 10;
+    }
+    .docs-head .wrap { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-family: 'Manrope', sans-serif; font-weight: 800; letter-spacing: 0.04em; color: var(--ink); text-decoration: none; }
+    .brand svg { width: 24px; height: 24px; }
+    .back-link { font-size: 14px; font-weight: 600; text-decoration: none; color: var(--muted); }
+    .back-link:hover { color: var(--ink); }
+    main { padding: 56px 0 80px; }
+    .kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #5a52c8; }
+    h1 { font-family: 'Manrope', sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; margin: 12px 0 14px; }
+    .lede { font-size: 18px; color: var(--muted); max-width: 640px; }
+    h2 { font-family: 'Manrope', sans-serif; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; margin: 46px 0 12px; padding-top: 10px; }
+    h3 { font-size: 17px; font-weight: 700; margin: 26px 0 8px; }
+    p, li { color: #3a3a44; }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+    code {
+      font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+      font-size: 0.9em; background: rgba(18,18,22,0.06);
+      padding: 2px 6px; border-radius: 6px; color: #3d3a6e;
+    }
+    pre {
+      background: #14141a; color: #e9e9f0; padding: 18px 20px; border-radius: 14px;
+      overflow-x: auto; font-size: 13.5px; line-height: 1.6;
+    }
+    pre code { background: none; padding: 0; color: inherit; }
+    .card { background: rgba(255,255,255,0.72); border: 1px solid var(--line); border-radius: 18px; padding: 24px 26px; margin: 18px 0; }
+    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 18px 0; }
+    .tile { background: rgba(255,255,255,0.72); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+    .tile strong { display: block; font-size: 14px; margin-bottom: 4px; }
+    .tile span { font-size: 13px; color: var(--muted); }
+    .note { border-left: 3px solid var(--accent); background: rgba(107,92,255,0.06); padding: 14px 18px; border-radius: 0 12px 12px 0; margin: 18px 0; font-size: 15px; }
+    table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 14px; }
+    th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--line); }
+    th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; }
+    .toc a { font-size: 13px; text-decoration: none; border: 1px solid var(--line); background: #fff; padding: 7px 13px; border-radius: 999px; color: var(--muted); }
+    .toc a:hover { color: var(--ink); border-color: rgba(18,18,22,0.2); }
+    footer { border-top: 1px solid var(--line); padding: 24px 0; font-size: 13px; color: var(--muted); }
+    @media (max-width: 640px) {
+      h1 { font-size: 30px; }
+      .grid { grid-template-columns: 1fr; }
+      pre { font-size: 12.5px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="docs-head">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 24 24" fill="none"><defs><linearGradient id="dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6b5cff"/><stop offset="100%" stop-color="#3ad6c3"/></linearGradient></defs><path d="M12 2 3 20h4l5-10 5 10h4L12 2z" fill="url(#dg)"/></svg>
+        NOVA
+      </a>
+      <a class="back-link" href="index.html">← Back to demo</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p class="kicker">Template documentation</p>
+    <h1>NOVA — 3D storefront template</h1>
+    <p class="lede">Everything you need to make this storefront yours: edit the catalogue, change the colours, connect a real 3D model, wire up checkout, and publish it.</p>
+
+    <div class="toc">
+      <a href="#files">What's included</a>
+      <a href="#start">Quick start</a>
+      <a href="#catalogue">Edit the catalogue</a>
+      <a href="#pages">Pages &amp; cart</a>
+      <a href="#content">Support pages</a>
+      <a href="#colors">Change colours</a>
+      <a href="#model">Real 3D model</a>
+      <a href="#publish">Publish</a>
+      <a href="#license">License</a>
+    </div>
+
+    <h2 id="files">What's included</h2>
+    <div class="grid">
+      <div class="tile"><strong>index.html</strong><span>Storefront home: 3D hero, categories, mixed product rail, configurator.</span></div>
+      <div class="tile"><strong>category.html</strong><span>Dynamic category listing with filters, sorting and search.</span></div>
+      <div class="tile"><strong>product.html</strong><span>Dynamic product detail with finishes, specs and related products.</span></div>
+      <div class="tile"><strong>checkout.html</strong><span>Demo checkout: contact, delivery, order summary and simulated payment.</span></div>
+      <div class="tile"><strong>thank-you.html</strong><span>Order confirmation built from the demo order.</span></div>
+      <div class="tile"><strong>products.js</strong><span>The catalogue — categories, products, prices, specs, photos and SVG art.</span></div>
+      <div class="tile"><strong>storefront.js</strong><span>Renders the mixed product rail with arrows, category pages and product pages.</span></div>
+      <div class="tile"><strong>site.js</strong><span>Header, mega-menu, search, cart drawer + cart API, skins, forms.</span></div>
+      <div class="tile"><strong>checkout.js</strong><span>Cart summary, quantity edits, validation and demo order submit.</span></div>
+      <div class="tile"><strong>thank-you.js</strong><span>Renders the stored order on the confirmation page.</span></div>
+      <div class="tile"><strong>app.js</strong><span>3D viewer setup, material variants and configurator logic.</span></div>
+      <div class="tile"><strong>styles.css</strong><span>All styling, 3D stage, cart/search, content, checkout and responsive rules.</span></div>
+      <div class="tile"><strong>Support &amp; company pages</strong><span>About, Journal, Press, Sustainability, Contact, FAQ, Shipping, Warranty, Care, Privacy, Terms, 404.</span></div>
+      <div class="tile"><strong>assets/</strong><span>Favicon, social share image, product photos and the 3D model.</span></div>
+      <div class="tile"><strong>assets/models/nova-one.glb</strong><span>Headphone model with 12 material variants.</span></div>
+      <div class="tile"><strong>assets/vendor/</strong><span>Vendored &lt;model-viewer&gt; runtime (no CDN needed).</span></div>
+      <div class="tile"><strong>CREDITS.md</strong><span>Photo + 3D model sources, photographers and licensing.</span></div>
+      <div class="tile"><strong>documentation.html</strong><span>This guide.</span></div>
+    </div>
+    <p>No build step. Serve the folder with any static server and you're live.</p>
+
+    <h2 id="start">Quick start</h2>
+    <p>The fastest way to preview locally:</p>
+    <pre><code># any static server works, e.g.
+npx serve .
+
+# or Python
+python -m http.server 8080</code></pre>
+    <p>Then open <code>http://localhost:8080</code>.</p>
+    <div class="note"><strong>Use a server:</strong> the 3D model is fetched at runtime, so opening <code>index.html</code> straight from disk can block it. If that happens the CSS fallback appears and the rest of the site still works.</div>
+
+    <h2 id="catalogue">Edit the catalogue</h2>
+    <p>Every category, product, price, badge, spec and description lives in <code>products.js</code>. The home page, category pages, product pages, search and cart all read from it.</p>
+    <h3>Add a product</h3>
+    <pre><code>{
+  id: 'nova-clip',
+  name: 'NOVA Clip',
+  category: 'accessories',
+  subcategory: 'Mounts',
+  price: 29,
+  compareAt: 39,
+  rating: 4.8,
+  reviews: 120,
+  badge: 'New',
+  art: 'charger',          // key from the built-in SVG art
+  image: 'assets/products/nova-clip.webp', // optional product photo
+  featured: false,
+  blurb: 'Short one-line summary.',
+  description: 'Longer product story.',
+  specs: [
+    { label: 'Material', value: 'Aluminium' },
+    { label: 'Warranty', value: '2 years' }
+  ]
+}</code></pre>
+    <p>Use an existing <code>art</code> key — <code>headphones</code>, <code>earbuds</code>, <code>speaker</code>, <code>camera</code>, <code>lens</code>, <code>sd</code>, <code>ssd</code>, <code>laptop</code>, <code>keyboard</code>, <code>mouse</code>, <code>monitor</code>, <code>lamp</code>, <code>sensor</code>, <code>hub</code>, <code>charger</code>, <code>cable</code>, <code>dock</code> or <code>sling</code> — or add your own SVG to the <code>art()</code> map in the same file.</p>
+    <div class="note"><strong>Category ids matter:</strong> a product's <code>category</code> must match a category <code>id</code> in the same file. Those ids drive the category pages, the mega-menu and the colour palette.</div>
+
+    <h3>Product photos</h3>
+    <p>Each product can carry one square photo. Put the file in <code>assets/products/</code> and add an <code>image</code> path — the same photo is used on cards, the product gallery, search results, the cart and related products.</p>
+    <pre><code>image: 'assets/products/nova-clip.webp',</code></pre>
+    <p>Use a square image (roughly 800–1200 px, WebP or JPEG). If the field is missing, or the file fails to load, the template automatically shows the product's built-in SVG art instead, so nothing breaks.</p>
+    <div class="note"><strong>Demo photos:</strong> the 20 included images are free-license Unsplash photos, listed with their photographers in <code>CREDITS.md</code>. Replace them with your own photos before launch, or keep them and leave the credits file in place. The Unsplash License does not allow selling the photos as standalone assets.</div>
+
+    <h3>Configurator price</h3>
+    <p>The NOVA One configurator is separate from the catalogue price. In <code>app.js</code> find <code>basePrice: 349</code> and <code>engravingPrice: 20</code>.</p>
+
+    <h3>Finish swatches</h3>
+    <p>Each finish button carries its own colours. In <code>index.html</code> find <code>data-finish</code> and edit <code>data-color1</code> / <code>data-color2</code>.</p>
+    <pre><code>&lt;button class="swatch" data-finish="Forest"
+        data-color1="#315343" data-color2="#4e7764"
+        data-name="Forest"&gt;…&lt;/button&gt;</code></pre>
+    <p>The values also drive the matching GLB material variant: <code>app.js</code> combines the finish and accent into the <code>variant-name</code> (for example <code>Forest / Bronze</code>).</p>
+
+    <h3>Hardware accents</h3>
+    <p>The three accent buttons use <code>data-accent</code> and <code>data-color</code>. Together with the finish they form the variant name: <code>Midnight / Bronze</code>, <code>Silver / Steel</code>, and so on.</p>
+    <pre><code>&lt;button class="accent-option" data-accent="Bronze" data-color="#b07d4f"&gt;…&lt;/button&gt;</code></pre>
+    <h3>Arrow controls</h3>
+    <p>Both option rows are flanked by prev/next buttons (<code>#finishPrev</code>, <code>#finishNext</code>, <code>#accentPrev</code>, <code>#accentNext</code>) so shoppers can cycle colours without hunting for a swatch. They wrap around, keep the active state, label and 3D variant in sync, and the radiogroups also respond to the arrow keys. The same pattern powers the homepage product rail (<code>data-rail-prev</code> / <code>data-rail-next</code>).</p>
+    <div class="note"><strong>Custom model?</strong> Export your GLB with <code>KHR_materials_variants</code> whose names match <code>finish / accent</code>, or edit <code>setVariant()</code> in <code>app.js</code> to map your own names.</div>
+
+    <h2 id="pages">Pages &amp; cart</h2>
+    <p>Category and product pages are driven by query strings, so you can link to any view without creating extra files:</p>
+    <table>
+      <tr><th>URL</th><th>Shows</th></tr>
+      <tr><td><code>category.html?cat=all</code></td><td>Every product</td></tr>
+      <tr><td><code>category.html?cat=cameras</code></td><td>Cameras &amp; Storage</td></tr>
+      <tr><td><code>category.html?cat=cameras&amp;sub=Memory%20Cards</code></td><td>Memory cards only</td></tr>
+      <tr><td><code>category.html?cat=all&amp;q=sd</code></td><td>Search results</td></tr>
+      <tr><td><code>product.html?id=nova-pro-sd-256</code></td><td>The Pro SD 256GB detail page</td></tr>
+    </table>
+    <h3>Cart</h3>
+    <p>Add to cart, quantity, remove and subtotal work out of the box. The cart is stored in <code>localStorage</code> under <code>nova-cart-v1</code>, and the drawer opens from any element with <code>data-open-cart</code>.</p>
+    <p>For integrations, <code>site.js</code> exposes a small cart API:</p>
+    <pre><code>NOVAStore.items()        // [{ id, name, price, qty, meta, ... }]
+NOVAStore.subtotal()     // number
+NOVAStore.changeQty(key, delta)
+NOVAStore.remove(key)
+NOVAStore.clear()
+document.addEventListener('nova:cartchange', render)</code></pre>
+    <h3>Checkout</h3>
+    <p>The cart button opens <code>checkout.html</code>, which renders an editable order summary and a validated delivery form. Placing the demo order writes it to <code>sessionStorage</code>, clears the cart and redirects to <code>thank-you.html</code> with a generated order number. No card details are collected.</p>
+    <p>To take real payments, replace the <code>submit</code> handler in <code>checkout.js</code> with Stripe Checkout, a Shopify Buy Button, Lemon Squeezy or Snipcart. Send the same <code>NOVAStore.items()</code> array to your provider; everything else on the page can stay.</p>
+    <div class="note"><strong>Demo only:</strong> the checkout and confirmation pages are marked <code>noindex</code>. Remove that before launch if your provider renders its own success page.</div>
+    <h3>Search</h3>
+    <p>The search overlay is built in — click the magnifier or press <code>/</code>. Press <code>Enter</code> to open the full results page.</p>
+
+    <h2 id="content">Support &amp; company pages</h2>
+    <p>The template includes every page a real store needs, all sharing the same header, footer and accent switch:</p>
+    <table>
+      <tr><th>Group</th><th>Pages</th></tr>
+      <tr><td><strong>Support</strong></td><td><code>contact.html</code>, <code>faq.html</code>, <code>shipping.html</code>, <code>warranty.html</code>, <code>care.html</code></td></tr>
+      <tr><td><strong>Company</strong></td><td><code>about.html</code>, <code>journal.html</code>, <code>press.html</code>, <code>sustainability.html</code></td></tr>
+      <tr><td><strong>Legal</strong></td><td><code>privacy.html</code>, <code>terms.html</code></td></tr>
+      <tr><td><strong>System</strong></td><td><code>404.html</code> (point your host's error page at it)</td></tr>
+    </table>
+    <p>Edit these files directly to replace the sample copy. The privacy, terms and warranty pages are clearly marked as template text — update the company details, governing law and commercial terms, and have the final wording reviewed for the countries you sell into.</p>
+    <p>The contact form is a front-end demo that validates input and shows a confirmation. Connect Formspree, Netlify Forms or your helpdesk in the <code>.contact-form</code> handler in <code>site.js</code>; the same applies to the newsletter form.</p>
+    <p>Links in the footer and mobile menu already point at every page, so there are no dead placeholders to chase down.</p>
+
+    <h2 id="colors">Change colours &amp; accent</h2>
+    <p>The accent colour is a single CSS variable. Visitors can switch it from the footer, and you can set the default in <code>styles.css</code>:</p>
+    <pre><code>:root { --accent: #6b5cff; --accent-2: #3ad6c3; }</code></pre>
+    <p>Three ready skins ship in the footer switcher: <strong>Violet</strong>, <strong>Teal</strong> and <strong>Amber</strong>. Add your own under <code>html[data-accent="…"]</code>.</p>
+
+    <h2 id="model">The 3D model</h2>
+    <p>The hero and configurator already ship with a real GLB headphone model. It is rendered by Google's <code>&lt;model-viewer&gt;</code>, vendored locally at <code>assets/vendor/model-viewer.min.js</code> — no CDN or framework required.</p>
+    <pre><code>&lt;model-viewer src="assets/models/nova-one.glb"
+  camera-controls auto-rotate
+  environment-image="neutral"
+  shadow-intensity="1"
+  alt="Interactive 3D model of NOVA One"&gt;&lt;/model-viewer&gt;</code></pre>
+    <p>The model contains 12 <code>KHR_materials_variants</code> combinations (4 finishes × 3 hardware accents). <code>app.js</code> switches them by setting <code>variant-name</code> when a swatch is clicked.</p>
+    <h3>Replace the model</h3>
+    <ol>
+      <li>Export your product as a <code>.glb</code> (binary glTF), ideally under 5 MB.</li>
+      <li>Drop it in <code>assets/models/</code> and update the two <code>src</code> attributes in <code>index.html</code>.</li>
+      <li>Update <code>setVariant()</code> in <code>app.js</code> if your variant names differ, or remove the call if your model has no variants.</li>
+      <li>Adjust <code>camera-orbit</code> / <code>field-of-view</code> on the <code>&lt;model-viewer&gt;</code> tags to frame your product.</li>
+    </ol>
+    <div class="note"><strong>Fallback included:</strong> the original CSS render stays behind the viewer. If WebGL is unavailable or the GLB fails to load, it appears automatically. The demo model is CC BY 4.0 — see <code>CREDITS.md</code> before publishing.</div>
+
+    <h2 id="publish">Publish</h2>
+    <ul>
+      <li><strong>Netlify:</strong> drag the folder onto <a href="https://app.netlify.com/drop">app.netlify.com/drop</a> — instant URL.</li>
+      <li><strong>Vercel:</strong> <code>npx vercel .</code></li>
+      <li><strong>GitHub Pages:</strong> push the files, enable Pages in repo settings.</li>
+      <li><strong>Any host:</strong> it's static HTML/CSS/JS — upload and go.</li>
+      <li><strong>404:</strong> point your host's custom error page at <code>404.html</code>.</li>
+    </ul>
+
+    <h2 id="license">License &amp; selling</h2>
+    <table>
+      <tr><th>Use</th><th>Allowed</th></tr>
+      <tr><td>Personal / one commercial end product</td><td>Yes</td></tr>
+      <tr><td>Client project (one end product)</td><td>Yes</td></tr>
+      <tr><td>Reselling the template itself</td><td>No (unless extended license)</td></tr>
+      <tr><td>Redistributing source as your own template</td><td>No</td></tr>
+    </table>
+    <div class="note">Fonts (DM Sans, Manrope) are Google Fonts under the SIL Open Font License. Tailwind is loaded via CDN for convenience — for production, add a compiled build for best performance. Demo product photos are from Unsplash under the <a href="https://unsplash.com/license">Unsplash License</a>. The demo 3D model is by <a href="https://vinish.dev/free-3d-models/">vinish.dev</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (attribution required if you keep it). <code>&lt;model-viewer&gt;</code> is BSD-3-Clause. See <code>CREDITS.md</code>.</div>
+
+    <h2>Need a hand?</h2>
+    <p>This template is designed to be edited without a build tool. If you get stuck, re-open this page or check <code>README.md</code> for a quick reference.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">NOVA — 3D storefront template · Documentation</div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shop the NOVA collection of audio, cameras and storage, computing, smart home, and power accessories. Free shipping over $75." />
+  <title>Shop the collection — NOVA</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Shop the collection — NOVA" />
+  <meta property="og:description" content="Audio, cameras and storage, computing, smart home, and power — a considered collection of technology objects." />
+  <meta property="og:image" content="assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shop the collection — NOVA" />
+  <meta name="twitter:description" content="Audio, cameras and storage, computing, smart home, and power — a considered collection of technology objects." />
+  <meta name="twitter:image" content="assets/og-image.png" />
+  <meta name="theme-color" content="#f4f4f2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['DM Sans', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Manrope', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          colors: { ink: '#0a0a0c', canvas: '#f4f4f2', accent: '#6b5cff' },
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="font-sans bg-canvas text-slate-800 antialiased overflow-x-hidden">
+
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+  </div>
+
+  <div class="announce">
+    <span class="announce-dot"></span>
+    Free worldwide shipping over $75 — 30-day returns — new objects monthly.
+  </div>
+
+  <header class="site-header sticky top-0 z-50">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="brand" aria-label="NOVA — home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="novaGradHead" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6b5cff"/><stop offset="100%" stop-color="#3ad6c3"/></linearGradient></defs><path d="M12 2 3 20h4l5-10 5 10h4L12 2z" fill="url(#novaGradHead)"/></svg>
+        </span>
+        NOVA
+      </a>
+
+      <div class="hidden lg:flex items-center gap-7 text-sm text-slate-600">
+        <div class="has-mega">
+          <button type="button" class="nav-link nav-trigger" id="megaTrigger" aria-expanded="false" aria-controls="megaMenu">
+            Shop
+            <svg class="nav-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="mega" id="megaMenu">
+            <div class="mega-grid">
+              <div class="mega-col">
+                <p class="mega-head">Shop by category</p>
+                <a class="mega-link" href="category.html?cat=audio">Audio <small data-cat-count="audio"></small></a>
+                <a class="mega-link" href="category.html?cat=cameras">Cameras &amp; Storage <small data-cat-count="cameras"></small></a>
+                <a class="mega-link" href="category.html?cat=computing">Computing <small data-cat-count="computing"></small></a>
+                <a class="mega-link" href="category.html?cat=smart-home">Smart Home <small data-cat-count="smart-home"></small></a>
+                <a class="mega-link" href="category.html?cat=accessories">Power &amp; Accessories <small data-cat-count="accessories"></small></a>
+              </div>
+              <div class="mega-col">
+                <p class="mega-head">Popular right now</p>
+                <a class="mega-link" href="product.html?id=nova-one">NOVA One <small>$349</small></a>
+                <a class="mega-link" href="product.html?id=nova-frame-x1">NOVA Frame X1 <small>$1,299</small></a>
+                <a class="mega-link" href="product.html?id=nova-pro-sd-256">NOVA Pro SD 256GB <small>$89</small></a>
+                <a class="mega-link" href="product.html?id=nova-keys-75">NOVA Keys 75 <small>$149</small></a>
+                <a class="mega-link" href="category.html?cat=all">All products <small>20</small></a>
+              </div>
+              <a class="mega-feature" href="product.html?id=nova-one">
+                <span class="mega-feature-art" data-art="headphones"></span>
+                <small>Flagship</small>
+                <strong>NOVA One</strong>
+                <em>Configure in 3D →</em>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a class="nav-link" href="category.html?cat=audio">Audio</a>
+        <a class="nav-link" href="category.html?cat=cameras">Cameras</a>
+        <a class="nav-link" href="category.html?cat=computing">Computing</a>
+        <a class="nav-link" href="index.html#configurator">Configurator</a>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search products" aria-expanded="false">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="cartToggle" aria-label="Open cart">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count is-empty" data-cart-count>0</span>
+        </button>
+        <button id="menuToggle" class="icon-btn lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu lg:hidden">
+      <div class="px-5 pb-6 pt-2 flex flex-col text-sm text-slate-700">
+        <a class="mobile-cat-link" href="category.html?cat=audio">Audio <small data-cat-count="audio"></small></a>
+        <a class="mobile-cat-link" href="category.html?cat=cameras">Cameras &amp; Storage <small data-cat-count="cameras"></small></a>
+        <a class="mobile-cat-link" href="category.html?cat=computing">Computing <small data-cat-count="computing"></small></a>
+        <a class="mobile-cat-link" href="category.html?cat=smart-home">Smart Home <small data-cat-count="smart-home"></small></a>
+        <a class="mobile-cat-link" href="category.html?cat=accessories">Power &amp; Accessories <small data-cat-count="accessories"></small></a>
+        <a class="mobile-cat-link" href="index.html#configurator">Configurator <small>3D</small></a>
+        <a href="category.html?cat=all" class="btn-dark text-sm justify-center mt-4">Shop the collection</a>
+        <div class="mobile-secondary">
+          <a href="about.html">Our story</a>
+          <a href="journal.html">Journal</a>
+          <a href="contact.html">Support</a>
+          <a href="checkout.html">Checkout</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main data-page="category">
+    <section class="page-hero">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep">/</span>
+          <span id="crumbCurrent">All products</span>
+        </nav>
+
+        <div class="shop-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Collection</p>
+            <h1 class="shop-title" id="shopTitle">All products</h1>
+            <p class="shop-desc" id="shopDesc">Every object in the NOVA collection — audio, cameras, computing, home, and power.</p>
+          </div>
+          <div class="shop-meta">
+            <span class="shop-count" id="shopCount">20 products</span>
+          </div>
+        </div>
+
+        <div class="shop-toolbar">
+          <div class="chips" id="shopChips" aria-label="Filter by type"></div>
+          <label class="sort-wrap" for="sortSelect">
+            Sort
+            <select class="sort-select" id="sortSelect">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+              <option value="rating">Top rated</option>
+              <option value="name">Name A–Z</option>
+            </select>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-24">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <noscript>
+          <p class="config-help" style="margin-bottom:18px">Enable JavaScript to load the filtered catalogue, or browse the product links in the footer.</p>
+        </noscript>
+        <div class="product-grid" id="shopGrid"></div>
+
+        <div class="empty-state" id="shopEmpty" hidden>
+          <span class="empty-art" data-art="camera" aria-hidden="true"></span>
+          <h2>Nothing here yet</h2>
+          <p id="shopEmptyText">Try another subcategory or search the full collection.</p>
+          <a class="btn-dark" href="category.html?cat=all">Shop all products</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <!-- Footer -->
+  <footer class="footer">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-14">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div class="lg:col-span-1">
+          <a href="index.html" class="brand" aria-label="NOVA — home">
+            <span class="logo-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="novaGradFoot" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6b5cff"/><stop offset="100%" stop-color="#3ad6c3"/></linearGradient></defs><path d="M12 2 3 20h4l5-10 5 10h4L12 2z" fill="url(#novaGradFoot)"/></svg></span>NOVA
+          </a>
+          <p class="mt-4 text-sm text-slate-500 leading-relaxed max-w-xs">Objects of intention. A storefront template concept built around one idea: fewer things, better chosen.</p>
+          <p class="footer-note">Demo storefront. Replace the copy, products, photography and policies with your own before launch.</p>
+        </div>
+        <div><h4 class="footer-head">Shop</h4><ul class="footer-links"><li><a href="category.html?cat=all">All products</a></li><li><a href="category.html?cat=audio">Audio</a></li><li><a href="category.html?cat=cameras">Cameras &amp; Storage</a></li><li><a href="category.html?cat=computing">Computing</a></li><li><a href="category.html?cat=smart-home">Smart Home</a></li><li><a href="category.html?cat=accessories">Power &amp; Accessories</a></li></ul></div>
+        <div><h4 class="footer-head">Support</h4><ul class="footer-links"><li><a href="contact.html">Contact</a></li><li><a href="faq.html">FAQ</a></li><li><a href="shipping.html">Shipping &amp; returns</a></li><li><a href="warranty.html">Warranty</a></li><li><a href="care.html">Care guide</a></li></ul></div>
+        <div><h4 class="footer-head">Company</h4><ul class="footer-links"><li><a href="about.html">Our story</a></li><li><a href="sustainability.html">Sustainability</a></li><li><a href="journal.html">Journal</a></li><li><a href="press.html">Press</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 NOVA. A storefront template concept.</p>
+        <div class="footer-meta">
+          <a href="privacy.html" class="footer-doc-link">Privacy</a>
+          <a href="terms.html" class="footer-doc-link">Terms</a>
+          <div class="accent-switch" role="group" aria-label="Accent colour">
+            <span class="accent-switch-label">Accent</span>
+            <button class="accent-dot active" data-accent="violet" aria-label="Violet accent" title="Violet"></button>
+            <button class="accent-dot" data-accent="teal" aria-label="Teal accent" title="Teal"></button>
+            <button class="accent-dot" data-accent="amber" aria-label="Amber accent" title="Amber"></button>
+          </div>
+          <a href="documentation.html" class="footer-doc-link">Template docs</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="site.js"></script>
+  <script src="storefront.js"></script>
+</body>
+</html>

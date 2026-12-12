@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Essays and field notes from NOVA on choosing fewer, better technology objects and keeping them in use." />
+  <title>Journal — NOVA</title>
+  
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Journal — NOVA" />
+  <meta property="og:description" content="Essays and field notes from NOVA on choosing fewer, better technology objects and keeping them in use." />
+  <meta property="og:image" content="assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Journal — NOVA" />
+  <meta name="twitter:description" content="Essays and field notes from NOVA on choosing fewer, better technology objects and keeping them in use." />
+  <meta name="twitter:image" content="assets/og-image.png" />
+  <meta name="theme-color" content="#f4f4f2" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['DM Sans', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Manrope', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            ink: '#0a0a0c',
+            canvas: '#f4f4f2',
+            accent: '#6b5cff',
+          },
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="font-sans bg-canvas text-slate-800 antialiased overflow-x-hidden">
+
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+  </div>
+
+  <div class="announce">
+    <span class="announce-dot"></span>
+    Free worldwide shipping over $75 — 30-day returns — new objects monthly.
+  </div>
+
+  <!-- Header -->
+  <header class="site-header sticky top-0 z-50">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="brand" aria-label="NOVA — home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="novaGradHead" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6b5cff"/><stop offset="100%" stop-color="#3ad6c3"/></linearGradient></defs><path d="M12 2 3 20h4l5-10 5 10h4L12 2z" fill="url(#novaGradHead)"/></svg>
+        </span>
+        NOVA
+      </a>
+
+      <div class="hidden lg:flex items-center gap-7 text-sm text-slate-600">
+        <div class="has-mega">
+          <button type="button" class="nav-link nav-trigger" id="megaTrigger" aria-expanded="false" aria-controls="megaMenu">
+            Shop
+            <svg class="nav-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="mega" id="megaMenu">
+            <div class="mega-grid">
+              <div class="mega-col">
+                <p class="mega-head">Shop by category</p>
+                <a class="mega-link" href="category.html?cat=audio">Audio <small data-cat-count="audio"></small></a>
+                <a class="mega-link" href="category.html?cat=cameras">Cameras &amp; Storage <small data-cat-count="cameras"></small></a>
+                <a class="mega-link" href="category.html?cat=computing">Computing <small data-cat-count="computing"></small></a>
+                <a class="mega-link" href="category.html?cat=smart-home">Smart Home <small data-cat-count="smart-home"></small></a>
+                <a class="mega-link" href="category.html?cat=accessories">Power &amp; Accessories <small data-cat-count="accessories"></small></a>
+              </div>
+              <div class="mega-col">
+                <p class="mega-head">Popular right now</p>
+                <a class="mega-link" href="product.html?id=nova-one">NOVA One <small>$349</small></a>
+                <a class="mega-link" href="product.html?id=nova-frame-x1">NOVA Frame X1 <small>$1,299</small></a>
+                <a class="mega-link" href="product.html?id=nova-pro-sd-256">NOVA Pro SD 256GB <small>$89</small></a>
+                <a class="mega-link" href="product.html?id=nova-keys-75">NOVA Keys 75 <small>$149</small></a>
+                <a class="mega-link" href="category.html?cat=all">All products <small>20</small></a>
+              </div>
+              <a class="mega-feature" href="product.html?id=nova-one">
+                <span class="mega-feature-art" data-art="headphones"></span>
+                <small>Flagship</small>
+                <strong>NOVA One</strong>
+                <em>Configure in 3D →</em>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a class="nav-link" href="category.html?cat=audio">Audio</a>
+        <a class="nav-link" href="category.html?cat=cameras">Cameras</a>
+        <a class="nav-link" href="category.html?cat=computing">Computing</a>
+        <a class="nav-link" href="index.html#configurator">Configurator</a>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search products" aria-expanded="false">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="cartToggle" aria-label="Open cart">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count is-empty" data-cart-count>0</span>
+        </button>
+        <button id="menuToggle" class="icon-btn lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu lg:hidden">
+      <div class="px-5 pb-6 pt-2 flex flex-col text-sm text-slate-700">
+        <a class="mobile-cat-link" href="category.html?cat=audio">Audio <small data-cat-count="audio"></small></a>
+        <a class="mobile-cat-link" href="category.html?cat=cameras">Cameras &amp; Storage <small data-cat-count="cameras"></small></a>
+        <a class="mobile-cat-link" href="category.html?cat=computing">Computing <small data-cat-count="computing"></small></a>
+        <a class="mobile-cat-link" href="category.html?cat=smart-home">Smart Home <small data-cat-count="smart-home"></small></a>
+        <a class="mobile-cat-link" href="category.html?cat=accessories">Power &amp; Accessories <small data-cat-count="accessories"></small></a>
+        <a class="mobile-cat-link" href="index.html#configurator">Configurator <small>3D</small></a>
+        <a href="category.html?cat=all" class="btn-dark text-sm justify-center mt-4">Shop the collection</a>
+        <div class="mobile-secondary">
+          <a href="about.html">Our story</a>
+          <a href="journal.html">Journal</a>
+          <a href="contact.html">Support</a>
+          <a href="checkout.html">Checkout</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main data-page="content">
+    <section class="page-hero">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span class="sep">/</span><a href="journal.html">Company</a><span class="sep">/</span><span aria-current="page">Journal</span>
+        </nav>
+        <div class="max-w-3xl">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Notes</p>
+          <h1 class="shop-title">Ideas worth keeping.</h1>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-24">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="content-shell wide">
+          <div class="journal-feature">
+            <div class="journal-media">
+              <img src="assets/products/nova-one.webp" alt="NOVA One over-ear headphones in Midnight" loading="lazy" />
+            </div>
+            <div class="journal-feature-body">
+              <span class="article-meta">Essay · 6 min read</span>
+              <h2 class="article-title">The case for fewer, better objects</h2>
+              <p>The average desk holds more technology than it needs and less than it deserves. A short argument for editing harder.</p>
+              <div style="margin-top: 18px;"><a class="btn-ghost btn-sm" href="#fewer-better">Read the essay →</a></div>
+            </div>
+          </div>
+
+          <div class="journal-grid" style="grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 18px;">
+            <a class="journal-card" href="#how-we-test" style="text-decoration: none;">
+              <div class="journal-card-media"><img src="assets/products/nova-keys-75.webp" alt="NOVA Keys 75 keyboard" loading="lazy" /></div>
+              <div class="journal-card-body">
+                <span class="article-meta">Process · 4 min read</span>
+                <h3>How we test: 90 days before an object earns a place</h3>
+                <p>Spec sheets are easy. Living with something for three months is not.</p>
+              </div>
+            </a>
+            <a class="journal-card" href="#field-guide" style="text-decoration: none;">
+              <div class="journal-card-media"><img src="assets/products/nova-sling.webp" alt="NOVA Sling carry bag" loading="lazy" /></div>
+              <div class="journal-card-body">
+                <span class="article-meta">Field guide · 5 min read</span>
+                <h3>A field guide to the NOVA One</h3>
+                <p>How to choose a finish, fit the pads, and get the most from the configurator.</p>
+              </div>
+            </a>
+          </div>
+
+          <article class="article" id="fewer-better" style="margin-top: 64px;">
+            <div class="article-head">
+              <span class="article-meta">Essay · 6 min read · December 2026</span>
+              <h2>The case for fewer, better objects</h2>
+              <p>The average desk holds more technology than it needs and less than it deserves. A short argument for editing harder.</p>
+            </div>
+            <div class="article-body">
+              <p>There is a particular kind of tiredness that comes from owning too many almost-right things. The third charging cable that only works at one angle. The spare earbuds kept in a drawer because the case is too bulky to carry. The camera bought for a trip that never happened again.</p>
+              <p>None of these objects is a disaster on its own. Together they create a low background hum of unfinished decisions. The fix is not a bigger drawer. It is a shorter list.</p>
+              <h3>Editing is a design skill</h3>
+              <p>A good collection is defined by what it leaves out. We look for objects that replace two or three other things, that feel good after the novelty wears off, and that can be repaired rather than replaced. That is a higher bar than “good reviews” and a much higher bar than “on sale”.</p>
+              <p>The result is not minimalism for its own sake. It is a desk where everything within reach has a reason to be there. The headphones you actually wear. The keyboard you actually type on. The cable that charges everything you carry.</p>
+              <h3>A practical test</h3>
+              <p>Before buying the next object, ask three questions. What does this replace? What will I do when it breaks? Would I still choose it if it were the only one I owned? If the answers are vague, wait a week. Most purchases do not survive the wait. The ones that do tend to be worth keeping.</p>
+              <p>That is the whole argument. Fewer things, better chosen. It is harder than it sounds, and it is the only version of a technology collection we are interested in building.</p>
+            </div>
+          </article>
+
+          <article class="article" id="how-we-test">
+            <div class="article-head">
+              <span class="article-meta">Process · 4 min read · November 2026</span>
+              <h2>How we test: 90 days before an object earns a place</h2>
+              <p>Spec sheets are easy. Living with something for three months is not.</p>
+            </div>
+            <div class="article-body">
+              <p>Every object in the collection is used for at least 90 days before it goes on the site. Not in a lab. At a desk, in a bag, on a train, and in the hands of someone who is not being careful.</p>
+              <h3>What we track</h3>
+              <ul>
+                <li><strong>Day one:</strong> setup time, packaging waste, and whether the first five minutes feel obvious.</li>
+                <li><strong>Day thirty:</strong> the small annoyances that only show up after the novelty fades.</li>
+                <li><strong>Day ninety:</strong> wear, battery drift, software stability, and whether we still reach for it.</li>
+              </ul>
+              <p>We also keep the box. If an object is difficult to return, repair or resell because of how it is packaged, that is a design problem worth noting.</p>
+              <h3>What gets rejected</h3>
+              <p>Most things do. A product can have excellent specifications and still fail the only test that matters: after three months, do we want to keep using it? If the answer is no, it does not belong here, no matter how good the launch copy is.</p>
+              <p>The <a href="product.html?id=nova-keys-75">NOVA Keys 75</a> is a good example. It survived because the layout, stabilisers and case made it easier to live with, not because it had the longest feature list.</p>
+            </div>
+          </article>
+
+          <article class="article" id="field-guide">
+            <div class="article-head">
+              <span class="article-meta">Field guide · 5 min read · October 2026</span>
+              <h2>A field guide to the NOVA One</h2>
+              <p>How to choose a finish, fit the pads, and get the most from the configurator.</p>
+            </div>
+            <div class="article-body">
+              <p>The NOVA One is designed to be the pair you leave on the desk rather than put away. That means comfort matters as much as tuning, and the finish matters as much as the specification.</p>
+              <h3>Choosing a finish</h3>
+              <p>Midnight is the most discreet and hides fingerprints best. Silver reads lighter on a pale desk and shows less dust. Sand is warm without being loud. Forest is the most characterful — it looks nearly black in low light and green in daylight.</p>
+              <p>Hardware is the quieter decision. Bronze warms the whole object; Graphite disappears; Steel is the crispest. If you are unsure, start with the finish and choose the hardware last.</p>
+              <h3>Fit and care</h3>
+              <p>Adjust the band so the cups sit flat against your ears rather than pressing on the top of your head. Replace the pads when they lose their seal; they are designed to be swapped without tools. Wipe them with a dry cloth, not a wet wipe.</p>
+              <h3>Using the configurator</h3>
+              <p>Drag to rotate the model, scroll or pinch to zoom, and use the finish and hardware buttons to see the combination live. Engraving adds $20 and is etched on the back of the left cup. <a href="index.html#configurator">Open the configurator</a> to try it.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-14">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div class="lg:col-span-1">
+          <a href="index.html" class="brand" aria-label="NOVA — home">
+            <span class="logo-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="novaGradFoot" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6b5cff"/><stop offset="100%" stop-color="#3ad6c3"/></linearGradient></defs><path d="M12 2 3 20h4l5-10 5 10h4L12 2z" fill="url(#novaGradFoot)"/></svg></span>NOVA
+          </a>
+          <p class="mt-4 text-sm text-slate-500 leading-relaxed max-w-xs">Objects of intention. A storefront template concept built around one idea: fewer things, better chosen.</p>
+          <p class="footer-note">Demo storefront. Replace the copy, products, photography and policies with your own before launch.</p>
+        </div>
+        <div><h4 class="footer-head">Shop</h4><ul class="footer-links"><li><a href="category.html?cat=all">All products</a></li><li><a href="category.html?cat=audio">Audio</a></li><li><a href="category.html?cat=cameras">Cameras &amp; Storage</a></li><li><a href="category.html?cat=computing">Computing</a></li><li><a href="category.html?cat=smart-home">Smart Home</a></li><li><a href="category.html?cat=accessories">Power &amp; Accessories</a></li></ul></div>
+        <div><h4 class="footer-head">Support</h4><ul class="footer-links"><li><a href="contact.html">Contact</a></li><li><a href="faq.html">FAQ</a></li><li><a href="shipping.html">Shipping &amp; returns</a></li><li><a href="warranty.html">Warranty</a></li><li><a href="care.html">Care guide</a></li></ul></div>
+        <div><h4 class="footer-head">Company</h4><ul class="footer-links"><li><a href="about.html">Our story</a></li><li><a href="sustainability.html">Sustainability</a></li><li><a href="journal.html">Journal</a></li><li><a href="press.html">Press</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 NOVA. A storefront template concept.</p>
+        <div class="footer-meta">
+          <a href="privacy.html" class="footer-doc-link">Privacy</a>
+          <a href="terms.html" class="footer-doc-link">Terms</a>
+          <div class="accent-switch" role="group" aria-label="Accent colour">
+            <span class="accent-switch-label">Accent</span>
+            <button class="accent-dot active" data-accent="violet" aria-label="Violet accent" title="Violet"></button>
+            <button class="accent-dot" data-accent="teal" aria-label="Teal accent" title="Teal"></button>
+            <button class="accent-dot" data-accent="amber" aria-label="Amber accent" title="Amber"></button>
+          </div>
+          <a href="documentation.html" class="footer-doc-link">Template docs</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="site.js"></script>
+
+</body>
+</html>

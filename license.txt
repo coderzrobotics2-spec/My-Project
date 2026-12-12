@@ -1,0 +1,31 @@
+NOVA — 3D Product Launch Template
+=================================
+
+LICENSE (Single End Product)
+
+You may:
+- Use this template to build one personal or commercial end product.
+- Use it for one client project (one end product).
+- Modify the HTML, CSS, JavaScript and assets freely.
+
+You may not:
+- Resell, sublicense, or redistribute the template itself (source or zip).
+- Use it as the basis of another template, theme, or product you sell.
+- Redistribute the source files as your own work.
+
+Extended / unlimited use requires a separate license from the author.
+
+THIRD-PARTY ASSETS
+- Fonts: DM Sans and Manrope — Google Fonts, SIL Open Font License.
+- Tailwind CSS — loaded via CDN (MIT). Use a compiled build for production.
+- Icons: inline SVG, original to this template.
+- 3D viewer: <model-viewer> 4.4.0 — Google, BSD-3-Clause (vendored).
+- Demo 3D model: "Over-Ear Headphones" by vinish.dev, CC BY 4.0.
+  Attribution must stay with the model. Source and modification notes are in
+  CREDITS.md. Replace the model or keep the credit.
+
+DISCLAIMER
+This template is provided "as is", without warranty of any kind. Replace all
+placeholder content, product details, and imagery before publishing.
+
+© 2026 NOVA. Template concept.
