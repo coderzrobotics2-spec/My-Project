@@ -153,6 +153,20 @@
     <section class="pb-24">
       <div class="max-w-7xl mx-auto px-5 sm:px-8">
         <div class="content-shell wide">
+          <div class="checkout-loading" id="checkoutLoading" role="status" aria-live="polite">
+            <span class="checkout-spinner" aria-hidden="true"></span>
+            <p>Preparing your checkout&hellip;</p>
+            <noscript><p class="checkout-noscript">Checkout needs JavaScript. Enable it and refresh, or <a href="contact.html">contact support</a>.</p></noscript>
+          </div>
+          <script>
+            window.setTimeout(function () {
+              var loading = document.getElementById('checkoutLoading');
+              if (loading && loading.parentNode) {
+                loading.innerHTML = '<p>Checkout is taking longer than expected. <a href="checkout.html">Refresh</a> or <a href="contact.html">contact support</a>.</p>';
+              }
+            }, 8000);
+          </script>
+
           <div class="checkout-empty" id="checkoutEmpty" hidden>
             <span class="empty-icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>
             <h2>Your cart is empty</h2>

@@ -19,6 +19,7 @@
   var form = document.getElementById('checkoutForm');
   var main = document.getElementById('checkoutMain');
   var empty = document.getElementById('checkoutEmpty');
+  var loading = document.getElementById('checkoutLoading');
   var itemsEl = document.getElementById('checkoutItems');
   var subtotalEl = document.getElementById('summarySubtotal');
   var shippingEl = document.getElementById('summaryShipping');
@@ -63,6 +64,10 @@
 
   function render() {
     if (!store) return;
+    if (loading) {
+      if (loading.parentNode) loading.parentNode.removeChild(loading);
+      loading = null;
+    }
     var t = totals();
     var hasItems = t.items.length > 0;
 
