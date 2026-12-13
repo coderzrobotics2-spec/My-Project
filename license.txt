@@ -12,6 +12,9 @@ You may not:
 - Resell, sublicense, or redistribute the template itself (source or zip).
 - Use it as the basis of another template, theme, or product you sell.
 - Redistribute the source files as your own work.
+- Resell or redistribute the demo photos or 3D models as standalone assets
+  (photo packs, model packs, asset libraries). They are licensed as part of
+  this end product only.
 
 Extended / unlimited use requires a separate license from the author.
 

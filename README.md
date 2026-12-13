@@ -152,9 +152,10 @@ instead). Every other page works directly from disk.
 ## License
 
 Single end product (personal or client). Do not resell or redistribute the
-template source. Fonts are Google Fonts (SIL OFL). Tailwind is loaded via CDN —
-use a compiled build for production. `<model-viewer>` is BSD-3-Clause (Google)
-and is vendored locally.
+template source, and do not resell the demo photos or 3D models as standalone
+assets — they are licensed as part of the end product only. Fonts are Google
+Fonts (SIL OFL). Tailwind is loaded via CDN — use a compiled build for
+production. `<model-viewer>` is BSD-3-Clause (Google) and is vendored locally.
 
 Demo photography is from Unsplash under the [Unsplash
 License](https://unsplash.com/license). The demo 3D headphone model is by
