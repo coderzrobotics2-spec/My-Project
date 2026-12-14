@@ -749,7 +749,7 @@
         return '<button class="news-row" data-news-id="' + esc(n.id) + '">' +
           '<div class="news-row-media"><img src="' + esc(n.thumb) + '" alt="" loading="lazy"></div>' +
           '<div class="news-row-content">' +
-            '<p class="news-row-type' + (isStatement(n) ? ' is-statement' : '') + '">' + esc(n.categoryLabel || n.typeLabel) + (isNewItem(n) ? ' <span style="color:#7fdcff">· NEW</span>' : '') + '</p>' +
+            '<p class="news-row-type' + (isStatement(n) ? ' is-statement' : '') + '">' + esc(n.categoryLabel || n.typeLabel) + (isNewItem(n) ? ' <span style="color:#d6c9a2">· NEW</span>' : '') + '</p>' +
             '<h3 class="news-row-title">' + esc(n.title) + '</h3>' +
             '<p class="news-row-deck">' + esc(n.deck) + '</p>' +
           '</div>' +
@@ -781,7 +781,7 @@
         return '<button class="wire-mini-item" data-news-id="' + esc(n.id) + '">' +
           '<span class="wire-mini-dot' + (isStmt ? ' statement' : '') + '" aria-hidden="true"></span>' +
           '<span>' +
-            '<p class="wire-mini-title">' + (isNewItem(n) ? '<span style="color:#7fdcff;font-weight:800;font-size:10px;letter-spacing:.08em;margin-right:6px;">NEW</span>' : '') + esc(n.title) + '</p>' +
+            '<p class="wire-mini-title">' + (isNewItem(n) ? '<span style="color:#d6c9a2;font-weight:800;font-size:10px;letter-spacing:.08em;margin-right:6px;">NEW</span>' : '') + esc(n.title) + '</p>' +
             '<span class="wire-mini-time">' + esc(isStmt ? (n.source + ' · ' + shortDate(n.date)) : shortDate(n.date)) + '</span>' +
           '</span>' +
         '</button>';
@@ -1125,7 +1125,7 @@
 
 
 /* -------------------- scroll-rip stage -------------------- */
-  var ripState = { index: 0, total: 0, onScroll: null, raf: 0 };
+  var ripState = { index: 0, total: 0, onScroll: null, raf: 0, currentP: 0, targetP: 0, anim: 0 };
 
   function syncRipCardHeights() {
     var board = $('ticketBoard');
@@ -1179,7 +1179,7 @@
     applyRipProgress();
   }
 
-  function applyRipProgress() {
+  function applyRipProgress(immediate) {
     var board = $('ticketBoard');
     var stage = $('ripStage');
     if (!board || !stage) return;
@@ -1192,7 +1192,16 @@
     var vh = window.innerHeight || 800;
     var scrollable = Math.max(stage.offsetHeight - vh, 1);
     var scrolled = Math.min(Math.max(-rect.top, 0), scrollable);
-    var p = scrolled / scrollable; // 0..1
+    var target = scrolled / scrollable; // 0..1
+    ripState.targetP = target;
+    if (immediate || ripState.currentP == null) {
+      ripState.currentP = target;
+    } else {
+      // smooth interpolation for a softer feel
+      ripState.currentP += (target - ripState.currentP) * 0.16;
+      if (Math.abs(target - ripState.currentP) < 0.0004) ripState.currentP = target;
+    }
+    var p = ripState.currentP;
     var seg = 1 / total;
     var active = Math.min(total - 1, Math.floor(p / seg + 0.0001));
     ripState.index = active;
@@ -1201,13 +1210,13 @@
       var local = (p - i * seg) / seg; // 0..1 within this card's segment
       if (local < 0) local = 0;
       if (local > 1) local = 1;
-      // hold the card mostly visible, rip near the end of its segment
-      var ripStart = 0.52;
+      // hold the card visible, then rip smoothly near end of its segment
+      var ripStart = 0.56;
       var t = 0;
       if (local > ripStart) t = (local - ripStart) / (1 - ripStart);
       if (t < 0) t = 0; if (t > 1) t = 1;
-      // ease
-      var te = t * t * (3 - 2 * t);
+      // smoother ease in-out
+      var te = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 
       var left = card.querySelector('.rip-left');
       var right = card.querySelector('.rip-right');
@@ -1224,30 +1233,30 @@
       card.style.pointerEvents = isActive ? 'auto' : 'none';
 
       var w = card._ripW || 900;
-      var offset = Math.max(120, w * 0.18) * te;
-      var drop = te * 18;
-      var rot = te * 1.8;
-      var fade = isPast ? 0 : (1 - te * 0.12);
+      var offset = Math.max(90, w * 0.14) * te;
+      var drop = te * 10;
+      var rot = te * 1.1;
+      var fade = isPast ? 0 : (1 - te * 0.08);
 
-      // Left/stub half goes up-left, right/main half goes down-right (sideways tear along dotted line)
+      // Sideways tear along the perforation: stub drifts up-left, main drifts down-right.
       if (left) {
-        left.style.transform = isPast ? 'translateX(-70%) translateY(-40px) rotate(-7deg)' : ('translateX(' + (-offset) + 'px) translateY(' + (-drop) + 'px) rotate(' + (-rot) + 'deg)');
+        left.style.transform = isPast ? 'translate3d(-55%, -24px, 0) rotate(-4deg)' : ('translate3d(' + (-offset).toFixed(2) + 'px,' + (-drop).toFixed(2) + 'px,0) rotate(' + (-rot).toFixed(3) + 'deg)');
         left.style.opacity = isPast ? '0' : String(fade);
       }
       if (right) {
-        right.style.transform = isPast ? 'translateX(70%) translateY(40px) rotate(7deg)' : ('translateX(' + (offset) + 'px) translateY(' + (drop) + 'px) rotate(' + (rot) + 'deg)');
+        right.style.transform = isPast ? 'translate3d(55%, 24px, 0) rotate(4deg)' : ('translate3d(' + (offset).toFixed(2) + 'px,' + (drop).toFixed(2) + 'px,0) rotate(' + (rot).toFixed(3) + 'deg)');
         right.style.opacity = isPast ? '0' : String(fade);
       }
       if (tear) {
         var split = card._ripSplit || 180;
         tear.style.left = split + 'px';
-        tear.style.opacity = (isActive && t > 0.01 && t < 0.98) ? String(Math.min(1, t * 4) * (1 - Math.max(0, t - 0.85) / 0.15)) : '0';
-        tear.style.transform = 'translateY(-50%) scaleY(' + (0.2 + te * 1.0) + ')';
+        tear.style.opacity = (isActive && t > 0.01 && t < 0.95) ? String(Math.min(1, t * 2.5) * (1 - Math.max(0, t - 0.8) / 0.2)) : '0';
+        tear.style.transform = 'scaleY(' + (0.15 + te * 0.85) + ')';
       }
       if (inner) {
-        inner.style.transform = isActive ? 'scale(1)' : (isPast ? 'scale(0.985)' : 'scale(0.992)');
+        inner.style.transform = isActive ? 'scale(1)' : 'scale(0.996)';
       }
-      card.classList.toggle('is-ripping', isActive && t > 0.02);
+      card.classList.toggle('is-ripping', isActive && t > 0.015);
       card.classList.toggle('is-past', isPast);
     });
 
@@ -1278,6 +1287,13 @@
       state._autoMenuDone = false;
       clearTimeout(state._autoMenuTimer);
     }
+
+    // keep animating while smoothing catches up
+    if (Math.abs(ripState.targetP - ripState.currentP) > 0.0004) {
+      ripState.anim = requestAnimationFrame(function () { ripState.anim = 0; applyRipProgress(false); });
+    } else {
+      ripState.anim = 0;
+    }
   }
 
   function setupRipStage() {
@@ -1288,15 +1304,11 @@
     syncRipCardHeights();
     if (ripState.onScroll) window.removeEventListener('scroll', ripState.onScroll, { passive: true });
     ripState.onScroll = function () {
-      if (ripState.raf) return;
-      ripState.raf = requestAnimationFrame(function () {
-        ripState.raf = 0;
-        if (state.tab !== 'breaking') return;
-        applyRipProgress();
-      });
+      if (state.tab !== 'breaking') return;
+      if (!ripState.anim) ripState.anim = requestAnimationFrame(function () { ripState.anim = 0; applyRipProgress(false); });
     };
     window.addEventListener('scroll', ripState.onScroll, { passive: true });
-    window.addEventListener('resize', function () { syncRipCardHeights(); }, { passive: true });
+    window.addEventListener('resize', function () { syncRipCardHeights(); applyRipProgress(true); }, { passive: true });
     // dot clicks
     qa('[data-rip-dot]').forEach(function (dot) {
       dot.addEventListener('click', function (e) {
@@ -1306,7 +1318,7 @@
       });
     });
     // initial
-    requestAnimationFrame(function () { syncRipCardHeights(); applyRipProgress(); });
+    requestAnimationFrame(function () { syncRipCardHeights(); applyRipProgress(true); });
   }
 
   function scrollToRipIndex(i) {
