@@ -2717,3 +2717,13 @@ l-behavior: auto !important;
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* live official feed pills */
+.demo-pill.live-pill {
+  color: #ddd3b2;
+  background: rgba(210,192,122,0.1);
+  border-color: rgba(210,192,122,0.24);
+}
+.ticket-source-cta { margin-top: 12px; }
+.ticket-source-cta .source-link { font-size: 11px; }

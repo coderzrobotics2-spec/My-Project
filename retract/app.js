@@ -6,11 +6,14 @@
 
   var GAMES = window.RETRACT_GAMES || [];
   var NEWS = window.RETRACT_NEWS || [];
-  var DEV_STATEMENTS = window.RETRACT_STATEMENTS || [];
+  var DEV_STATEMENTS = window.RETRACT_STATEMENTS || []; // fallback/demo queue
   var SAVED_KEY = 'retract_saved_v1';
   var COMPARE_KEY = 'retract_compare_v1';
   var SEEN_KEY = 'retract_seen_news_v1';
   var LIVE_KEY = 'retract_live_v1';
+  var FEED_URL = 'feed.json';
+  var FEED_POLL_MS = 5 * 60 * 1000; // poll every 5 min while open; feed itself is refreshed every 5h by collector
+  var feedState = { loaded: false, lastUpdatedAt: null, timer: null, seenIds: {} };
 
   var state = {
     tab: 'discover',
@@ -63,6 +66,13 @@
 
   function sourceDomain(url) {
     try { return new URL(url).hostname.replace(/^www\./, ''); } catch (e) { return ''; }
+  }
+
+  function isOfficialItem(n) {
+    if (!n) return false;
+    if (n.sourceUrl) return true;
+    var facts = n.facts || {};
+    return /official/i.test(String(facts['Source type'] || '')) || /feed/i.test(String(facts['Source type'] || ''));
   }
 
   function fmtDate(iso) {
@@ -458,6 +468,11 @@
     save();
   }
 
+  function markWireNew() {
+    // keep count/UI in sync after bulk feed merge
+    updateAutoFeedUI();
+  }
+
   function isNewItem(n) {
     // First visit: seed as seen (don't blast "NEW" on everything). New items added after boot are "new".
     if (!state.lastSeenNews) return false;
@@ -479,9 +494,14 @@
     var n = unseenStatementCount();
     if (count) count.textContent = n + ' new';
     if (sub) {
-      if (!state.liveStatements) sub.textContent = 'Auto feed paused. New dev statements will queue until you go live.';
-      else if (n > 0) sub.textContent = 'New developer statement' + (n === 1 ? '' : 's') + ' landed. Rip the ticket to read the full quote.';
-      else sub.innerHTML = 'Listening for official developer statements… <span class="feed-demo-note">(demo feed; links point to official sources)</span>';
+      if (!state.liveStatements) sub.textContent = 'Auto feed paused. Official updates will appear when you go live.';
+      else if (n > 0) sub.textContent = n + ' new official update' + (n === 1 ? '' : 's') + ' landed. Rip the ticket, then open the official source for full details.';
+      else if (feedState.loaded) {
+        var fresh = feedState.lastUpdatedAt ? (' Last checked ' + fmtDate(feedState.lastUpdatedAt.slice(0,10)) + '.') : '';
+        sub.innerHTML = 'Listening for official game/developer posts. Auto-collected every 5 hours.' + fresh + ' <span class="feed-demo-note">Links open the official source.</span>';
+      } else {
+        sub.innerHTML = 'Listening for official developer statements. <span class="feed-demo-note">(Demo fallback until live feed loads)</span>';
+      }
     }
     if (toggle) {
       toggle.classList.toggle('paused', !state.liveStatements);
@@ -511,30 +531,119 @@
     return true;
   }
 
+  function markSeen(id) {
+    if (!state.lastSeenNews) state.lastSeenNews = {};
+    if (id && !state.lastSeenNews[id]) {
+      state.lastSeenNews[id] = true;
+      save();
+      updateAutoFeedUI();
+      // update NEW pill/count in place without rebuilding rip stage
+      qa('[data-ticket-id="' + cssEscape(id) + '"]').forEach(function (el) { el.classList.remove('is-new'); });
+      qa('.new-pill').forEach(function (pill) {
+        var t = pill.closest('[data-ticket-id]');
+        if (t && t.getAttribute('data-ticket-id') === id) pill.remove();
+      });
+    }
+  }
+
   function startAutoFeed() {
     // seed seen on first ever visit so existing items aren't all "NEW"
     if (!state.lastSeenNews) {
       markAllSeen();
     }
-    // queue items not already in NEWS (for demo, all DEV_STATEMENTS are "incoming")
+    // Demo fallback queue (only used when no live feed items have been loaded yet)
     var queue = DEV_STATEMENTS.filter(function (s) { return !byId(NEWS, s.id); });
-    // drop a first statement quickly so the feature is visible, then drip the rest
     var delays = [4500, 28000, 55000, 85000, 120000];
     function scheduleNext() {
       if (!state.liveStatements) return;
+      if (feedState.loaded) { updateAutoFeedUI(); return; } // live feed takes over
       var item = queue[state.autoCursor];
       if (!item) { updateAutoFeedUI(); return; }
       var delay = delays[Math.min(state.autoCursor, delays.length - 1)];
       state.autoTimer = setTimeout(function () {
         if (!state.liveStatements) return;
+        if (feedState.loaded) return;
         ingestStatement(item);
         state.autoCursor += 1;
+        save();
         scheduleNext();
       }, delay);
     }
-    // make sure statements render as "statement" in breaking feed (they already do by type)
     updateAutoFeedUI();
     if (state.liveStatements) scheduleNext();
+  }
+
+  async function loadLiveFeed(opts) {
+    opts = opts || {};
+    try {
+      var res = await fetch(FEED_URL + '?v=' + Date.now(), { cache: 'no-store' });
+      if (!res.ok) throw new Error('Feed HTTP ' + res.status);
+      var data = await res.json();
+      var items = Array.isArray(data) ? data : (data.items || []);
+      var added = 0;
+      var newestAdded = null;
+      // Oldest-first merge so newest ends up on top naturally; but we upsert individually.
+      var sorted = items.slice().sort(function (a,b) { return String(a.date || '').localeCompare(String(b.date || '')); });
+      sorted.forEach(function (item) {
+        var n = normalizeFeedItem(item);
+        if (!n) return;
+        var exists = byId(NEWS, n.id) || (n.sourceUrl && NEWS.some(function (x) { return x.sourceUrl === n.sourceUrl; }));
+        if (exists) {
+          // update metadata/link but don't mark new
+          upsertNewsItem(n, { markNew: false });
+          return;
+        }
+        var shouldMarkNew = !!state.lastSeenNews && !feedState.seenIds[n.id];
+        if (upsertNewsItem(n, { markNew: shouldMarkNew })) {
+          added++;
+          newestAdded = n;
+          feedState.seenIds[n.id] = true;
+        }
+      });
+      feedState.loaded = true;
+      feedState.lastUpdatedAt = data.updatedAt || null;
+      if (added > 0) {
+        state.openTicket = null;
+        renderBreaking();
+        renderNews();
+        updateCounts();
+        markWireNew();
+        if (!opts.silent) toast(added + ' new official update' + (added === 1 ? '' : 's') + ' from game sources');
+      } else {
+        // still refresh labels/counts
+        updateAutoFeedUI();
+      }
+      // stop demo queue once real feed is active
+      if (feedState.loaded && state.autoTimer) { clearTimeout(state.autoTimer); state.autoTimer = null; }
+      // update subtext with freshness
+      var sub = $('autoFeedSub');
+      if (sub && state.liveStatements) {
+        var n = unseenStatementCount();
+        var fresh = feedState.lastUpdatedAt ? ('Updated ' + fmtDate(feedState.lastUpdatedAt.slice(0,10)) + ' (auto every 5h).') : 'Auto-checking official sources every 5 hours.';
+        if (n > 0) sub.textContent = n + ' new official update' + (n===1?'':'s') + ' landed. ' + fresh;
+        else sub.innerHTML = 'Listening for official developer/game posts. ' + fresh + ' <span class="feed-demo-note">Links go to the official source.</span>';
+      }
+      return added;
+    } catch (e) {
+      // keep demo fallback running; no hard error for user
+      console.warn('Retract feed load failed:', e);
+      if (!opts.silent) {
+        var sub = $('autoFeedSub');
+        if (sub && state.liveStatements && !feedState.loaded) {
+          sub.innerHTML = 'Listening for official developer statements. <span class="feed-demo-note">(Live feed unavailable; showing demo feed)</span>';
+        }
+      }
+      return 0;
+    }
+  }
+
+  function startLiveFeedPolling() {
+    if (feedState.timer) clearInterval(feedState.timer);
+    loadLiveFeed({ silent: true });
+    feedState.timer = setInterval(function () {
+      if (!state.liveStatements) return;
+      loadLiveFeed({ silent: true });
+    }, FEED_POLL_MS);
   }
 
   function setLiveStatements(on) {
@@ -543,24 +652,28 @@
     save();
     updateAutoFeedUI();
     if (state.liveStatements) {
-      // resume queue
-      var queue = DEV_STATEMENTS.filter(function (s) { return !byId(NEWS, s.id); });
-      var delays = [3000, 28000, 55000, 85000, 120000];
-      (function scheduleNext() {
-        if (!state.liveStatements) return;
-        var item = queue[state.autoCursor];
-        if (!item) { updateAutoFeedUI(); return; }
-        var delay = delays[Math.min(state.autoCursor, delays.length - 1)];
-        state.autoTimer = setTimeout(function () {
-          if (!state.liveStatements) return;
-          ingestStatement(item);
-          state.autoCursor += 1;
-          scheduleNext();
-        }, delay);
-      })();
-      toast('Dev statement feed is live.');
+      // resume demo queue only if live feed hasn't taken over
+      if (!feedState.loaded) {
+        var queue = DEV_STATEMENTS.filter(function (s) { return !byId(NEWS, s.id); });
+        var delays = [3000, 28000, 55000, 85000, 120000];
+        (function scheduleNext() {
+          if (!state.liveStatements || feedState.loaded) return;
+          var item = queue[state.autoCursor];
+          if (!item) { updateAutoFeedUI(); return; }
+          var delay = delays[Math.min(state.autoCursor, delays.length - 1)];
+          state.autoTimer = setTimeout(function () {
+            if (!state.liveStatements || feedState.loaded) return;
+            ingestStatement(item);
+            state.autoCursor += 1;
+            save();
+            scheduleNext();
+          }, delay);
+        })();
+      }
+      toast('Official feed is live.');
+      loadLiveFeed({ silent: true });
     } else {
-      toast('Dev statement feed paused.');
+      toast('Official feed paused.');
     }
   }
 
@@ -630,8 +743,9 @@
           '<div class="ticket-meta">' +
             '<span>' + esc(fmtDate(n.date)) + '</span>' +
             '<span class="ticket-tag">#' + esc(n.category || 'news') + '</span>' +
-            (isStatement(n) ? '<span class="statement-badge">Official dev statement</span><span class="demo-pill">Demo summary</span>' : '') +
-            (n.sourceUrl ? '<a class="source-link" href="' + esc(n.sourceUrl) + '" target="_blank" rel="noopener noreferrer" data-stop-rip="1">Official source' + (sourceDomain(n.sourceUrl) ? ' · ' + esc(sourceDomain(n.sourceUrl)) : '') + ' <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.7"/></svg></a>' : '') +
+            (isStatement(n) ? '<span class="statement-badge">Official dev statement</span>' : '') +
+            (isOfficialItem(n) ? '<span class="demo-pill live-pill">Live official feed</span>' : '<span class="demo-pill">Demo summary</span>') +
+            (n.sourceUrl ? '<a class="source-link" href="' + esc(n.sourceUrl) + '" target="_blank" rel="noopener noreferrer" data-stop-rip="1">Read on official site' + (sourceDomain(n.sourceUrl) ? ' · ' + esc(sourceDomain(n.sourceUrl)) : '') + ' <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.7"/></svg></a>' : '') +
           '</div>' +
           '<button class="rip-btn" data-rip-id="' + esc(n.id) + '" aria-expanded="' + (open ? 'true' : 'false') + '" aria-controls="ticket-body-' + esc(n.id) + '">' +
             '<span class="rip-btn-label">' + (open ? 'Seal ticket' : 'Rip open') + '</span>' +
@@ -640,7 +754,7 @@
         '</div>' +
         '<div class="ticket-body" id="ticket-body-' + esc(n.id) + '">' +
           '<div class="ticket-body-inner">' +
-            '<div class="ticket-body-copy">' + bodyParas + '</div>' +
+            '<div class="ticket-body-copy">' + bodyParas + (n.sourceUrl ? '<p class="ticket-source-cta"><a class="source-link" href="' + esc(n.sourceUrl) + '" target="_blank" rel="noopener noreferrer" data-stop-rip="1">Read full post on official site' + (sourceDomain(n.sourceUrl) ? ' · ' + esc(sourceDomain(n.sourceUrl)) : '') + ' <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.7"/></svg></a></p>' : '') + '</div>' +
             ticketFacts(n) +
           '</div>' +
         '</div>' +
@@ -1119,7 +1233,8 @@
     updateCounts();
     bindEvents();
     setTab(readHash(), { noHash: true });
-    startAutoFeed();
+    startAutoFeed();        // demo fallback (auto-pauses once live feed loads)
+    startLiveFeedPolling(); // real official feed (every 5h via feed.json; polled while open)
     setupRipStage();
   }
 
