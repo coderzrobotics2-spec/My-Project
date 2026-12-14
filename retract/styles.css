@@ -1069,7 +1069,9 @@ a:focus-visible {
   pointer-events: none;
 }
 .rip-card-sizer .ticket { box-shadow: none; }
-.rip-card.is-past { opacity: 0; pointer-events: none; }
+.rip-card.is-past { pointer-events: none; }
+.rip-card.is-past .rip-half { opacity: 0; visibility: hidden; }
+.rip-card.is-past .rip-tear-line { opacity: 0; }
 .rip-card.is-future { opacity: 0; pointer-events: none; }
 .rip-tear-line {
   position: absolute;

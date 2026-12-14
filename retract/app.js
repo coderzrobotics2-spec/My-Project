@@ -1227,37 +1227,50 @@
       var isPast = i < active;
       var isFuture = i > active + 1;
 
+      var finished = isPast || (isActive && t >= 1);
       card.classList.toggle('is-active', isActive || (i === active + 1 && t > 0.7));
       card.style.zIndex = String(total - i + (isActive ? 10 : 0));
-      card.style.opacity = isFuture ? '0' : '1';
-      card.style.pointerEvents = isActive ? 'auto' : 'none';
+      card.style.opacity = (isFuture || finished) ? '0' : '1';
+      card.style.pointerEvents = (isActive && !finished) ? 'auto' : 'none';
 
       var w = card._ripW || 900;
-      var offset = Math.max(90, w * 0.14) * te;
-      var drop = te * 10;
-      var rot = te * 1.1;
-      var fade = isPast ? 0 : (1 - te * 0.08);
+      var split = card._ripSplit || Math.round(w * 0.28);
+      // Move both halves completely off-screen by the end of the rip (no vanish/pop).
+      // Use viewport-based travel so both halves fully clear the screen before hiding.
+      var vw = window.innerWidth || w || 1200;
+      var outL = split + vw * 0.6;
+      var outR = (w - split) + vw * 0.6;
+      var travel = isPast ? 1 : (isActive ? te : 0);
+      var offsetL = outL * travel;
+      var offsetR = outR * travel;
+      var drop = 10 * travel;
+      var rotL = 1.1 * travel;
+      var rotR = 1.1 * travel;
+      // Keep fully visible during the whole exit.
+      var fade = 1;
 
-      // Sideways tear along the perforation: stub drifts up-left, main drifts down-right.
+      // Sideways tear along the perforation: both halves leave the screen fully and in sync.
       if (left) {
-        left.style.transform = isPast ? 'translate3d(-55%, -24px, 0) rotate(-4deg)' : ('translate3d(' + (-offset).toFixed(2) + 'px,' + (-drop).toFixed(2) + 'px,0) rotate(' + (-rot).toFixed(3) + 'deg)');
-        left.style.opacity = isPast ? '0' : String(fade);
+        left.style.transform = 'translate3d(' + (-offsetL).toFixed(2) + 'px,' + (-drop).toFixed(2) + 'px,0) rotate(' + (-rotL).toFixed(3) + 'deg)';
+        left.style.opacity = String(fade);
+        left.style.visibility = (isPast || (isActive && t >= 1)) ? 'hidden' : 'visible';
       }
       if (right) {
-        right.style.transform = isPast ? 'translate3d(55%, 24px, 0) rotate(4deg)' : ('translate3d(' + (offset).toFixed(2) + 'px,' + (drop).toFixed(2) + 'px,0) rotate(' + (rot).toFixed(3) + 'deg)');
-        right.style.opacity = isPast ? '0' : String(fade);
+        right.style.transform = 'translate3d(' + (offsetR).toFixed(2) + 'px,' + (drop).toFixed(2) + 'px,0) rotate(' + (rotR).toFixed(3) + 'deg)';
+        right.style.opacity = String(fade);
+        right.style.visibility = (isPast || (isActive && t >= 1)) ? 'hidden' : 'visible';
       }
       if (tear) {
-        var split = card._ripSplit || 180;
         tear.style.left = split + 'px';
-        tear.style.opacity = (isActive && t > 0.01 && t < 0.95) ? String(Math.min(1, t * 2.5) * (1 - Math.max(0, t - 0.8) / 0.2)) : '0';
+        tear.style.opacity = (isActive && t > 0.01 && t < 0.98) ? String(Math.min(1, t * 2.2) * (1 - Math.max(0, t - 0.82) / 0.18)) : '0';
         tear.style.transform = 'scaleY(' + (0.15 + te * 0.85) + ')';
       }
       if (inner) {
-        inner.style.transform = isActive ? 'scale(1)' : 'scale(0.996)';
+        inner.style.transform = (isActive && t < 1) ? 'scale(1)' : 'scale(0.997)';
       }
-      card.classList.toggle('is-ripping', isActive && t > 0.015);
-      card.classList.toggle('is-past', isPast);
+      // mark as past only after the rip completed (t>=1) so the exit animation is never skipped
+      card.classList.toggle('is-ripping', isActive && t > 0.01 && t < 1);
+      card.classList.toggle('is-past', finished);
     });
 
     // counter / dots
