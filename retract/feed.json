@@ -1,9 +1,177 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T15:18:20Z",
+  "updatedAt": "2026-12-15T14:54:47Z",
   "sourceCount": 8,
-  "itemCount": 56,
+  "itemCount": 63,
   "items": [
+    {
+      "id": "steam-arc-raiders-4db7af9d9784",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "Store Update 2.10.0",
+      "deck": "Raiders!Update 2.10.0 is going live right now with the Remnant Stencil Set, a few fixes & changes and several matchmaking improvements.A new matchmaking option is available for EU…",
+      "source": "Embark Studios / ARC Raiders",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137132783",
+      "date": "2026-12-15",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Raiders!Update 2.10.0 is going live right now with the Remnant Stencil Set, a few fixes & changes and several matchmaking improvements.A new matchmaking option is available for EU console players: Console-Only Crossplay. We want to evaluate it before expanding this to other regions. If everything works as it should…",
+        "Official post from Embark Studios / ARC Raiders. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "1808500",
+        "Posted": "2026-12-15",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "steam-hades-2-4efe31933a05",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "See the Hades Art Exhibition!",
+      "deck": "We're honored to have taken part in The Art of Hades & Hades II, an art exhibition taking place at Gallery Nucleus in Los Angeles now through January 10, 2027. The exhibition…",
+      "source": "Supergiant Games",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137131471",
+      "date": "2026-12-15",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "We're honored to have taken part in The Art of Hades & Hades II, an art exhibition taking place at Gallery Nucleus in Los Angeles now through January 10, 2027. The exhibition features dozens of never-before-seen pieces in a variety of visual media, including original pieces by members of the Supergiant Games art team.…",
+        "Official post from Supergiant Games. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "1145350",
+        "Posted": "2026-12-15",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "steam-helldivers-2-54c9a2358e20",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "Citizens, Emeria needs your help to fly the Flame of Freedom!",
+      "deck": "Attention, all sectors! It’s time to do your part for Super Earth! The Cyborg Legion has set its sights on Emeria and the Helldivers are tasked with holding the line. But we need…",
+      "source": "Arrowhead / Helldivers 2",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133407",
+      "date": "2026-12-15",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Attention, all sectors! It’s time to do your part for Super Earth! The Cyborg Legion has set its sights on Emeria and the Helldivers are tasked with holding the line. But we need your help. All citizens of Super Earth and galactic colonies must band together to keep alight the Flame of Freedom. This eternally-burning…",
+        "Official post from Arrowhead / Helldivers 2. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "553850",
+        "Posted": "2026-12-15",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "playstation-blog-a8a7d65065f8",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Cast n Chill brings laid-back fishing to PS5 on December 21",
+      "deck": "There’s a moment after you cast a line when all there is to do is wait. You watch the ripples calmly spreading out, listen to the gently lapping water and watch the wildlife…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/15/cast-n-chill-brings-laid-back-fishing-to-ps5-on-december-21/",
+      "date": "2026-12-15",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "There’s a moment after you cast a line when all there is to do is wait. You watch the ripples calmly spreading out, listen to the gently lapping water and watch the wildlife around you. That’s the feeling we wanted to capture in Cast n Chill, a deeply relaxing fishing game set in the Canadian [&#8230;]",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-15",
+        "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "playstation-blog-63b3008f6a2a",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Astro Bot joins the Game Catalog today as we look back at PlayStation Plus in 2026",
+      "deck": "Holiday season is upon us and 2026 is drawing to a close, but there&#8217;s still time for one more adventure. Starting today, Astro Bot joins the PlayStation Plus Game Catalog…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/15/astro-bot-joins-the-game-catalog-today-as-we-look-back-at-playstation-plus-in-2026/",
+      "date": "2026-12-15",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "Holiday season is upon us and 2026 is drawing to a close, but there&#8217;s still time for one more adventure. Starting today, Astro Bot joins the PlayStation Plus Game Catalog for Extra and Premium members, providing an opportunity for even more players to join in on his supersize space adventure.&#160; But before we…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-15",
+        "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "xbox-wire-0cdc1cb9043d",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Star Wars: Knights of the Old Republic — Jennifer Hale Returns to Voice Bastila Shan in Upcoming Remake",
+      "deck": "The original Star Wars: Knights of the Old Republic is one of the most iconic games to launch on the original XBOX, full of memorable characters, cinematic battles, and a dramatic…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/14/star-wars-knights-of-the-old-republic-jennifer-hale-returns/",
+      "date": "2026-12-14",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "The original Star Wars: Knights of the Old Republic is one of the most iconic games to launch on the original XBOX, full of memorable characters, cinematic battles, and a dramatic story. It reinvented what was possible from not only role-playing games, but what a galaxy-spanning Star Wars adventure could look like on…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-14",
+        "Link": "news.xbox.com"
+      }
+    },
     {
       "id": "playstation-blog-8632cc9c0943",
       "type": "news",
@@ -29,6 +197,33 @@
         "Studio": "PlayStation Blog",
         "Posted": "2026-12-14",
         "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "xbox-wire-c30f9d8060d6",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Judas – A Fresh Look at Ken Levine’s Next Game Coming to XBOX in 2027",
+      "deck": "Hey Xbox players! We just dropped a brand-new look at Judas at The Game Awards, and we can finally share that the game launches on Xbox Series X&#124;S in 2027. Welcome to the…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/",
+      "date": "2026-12-14",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "Hey Xbox players! We just dropped a brand-new look at Judas at The Game Awards, and we can finally share that the game launches on Xbox Series X&#124;S in 2027. Welcome to the Mayflower, humanity’s last hope for a new home. A spacefaring city whose citizens are trained to spy on one another and tear [&#8230;] The post…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-14",
+        "Link": "news.xbox.com"
       }
     },
     {
