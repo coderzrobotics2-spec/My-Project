@@ -1,9 +1,63 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T14:54:47Z",
+  "updatedAt": "2026-12-16T07:17:06Z",
   "sourceCount": 8,
-  "itemCount": 63,
+  "itemCount": 69,
   "items": [
+    {
+      "id": "playstation-blog-cce1b3363dba",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "(Philippines Only) Level Up Your Holidays! PlayStation Holiday Sale 2026 Brings Savings on PlayStation 5 Peripherals and Games",
+      "deck": "Hi everyone! Get ready, Philippines – the PlayStation Holiday Sale is almost here! Whether you’re treating yourself or surprising a fellow gamer, now’s the time to score big…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/15/20261216-sale/",
+      "date": "2026-12-16",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "Hi everyone! Get ready, Philippines – the PlayStation Holiday Sale is almost here! Whether you’re treating yourself or surprising a fellow gamer, now’s the time to score big savings on PlayStation 5 peripherals and select PS5 games published by PlayStation.&#160;&#160; Some of the highlight from PlayStation Holiday…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-16",
+        "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "xbox-wire-f49889a80fec",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Warriors of the Nile 2 – A Crash Course in Egyptian Tactics",
+      "deck": "The fast-paced Roguelite strategy game Warriors of the Nile 2, is out today on XBOX Series X&#124;S and XBOX on PC with XBOX Play Anywhere. There are no sprawling maps or…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/15/warriors-of-the-nile-2-a-crash-course-in-egyptian-tactics/",
+      "date": "2026-12-15",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "The fast-paced Roguelite strategy game Warriors of the Nile 2, is out today on XBOX Series X&#124;S and XBOX on PC with XBOX Play Anywhere. There are no sprawling maps or forty-unit armies here, just three fighters, a small grid, and a Roman wave that never stops coming. Here a few things to internalize before…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-15",
+        "Link": "news.xbox.com"
+      }
+    },
     {
       "id": "steam-arc-raiders-4db7af9d9784",
       "type": "statement",
@@ -60,6 +114,116 @@
         "AppID": "1145350",
         "Posted": "2026-12-15",
         "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "playstation-blog-66ea542cf574",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Seasons greetings 2026 from PlayStation Blog and friends",
+      "deck": "2026 may be coming to a close, but we can’t help taking a look back to celebrate this incredible year in gaming. The PlayStation Blog team wants to thank you for your support…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/15/seasons-greetings-2026-from-playstation-blog-and-friends/",
+      "date": "2026-12-15",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "2026 may be coming to a close, but we can’t help taking a look back to celebrate this incredible year in gaming. The PlayStation Blog team wants to thank you for your support throughout the year, and wish you happy holidays. Joining us in wishing warm seasons greetings are our talent developer and studio friends…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-15",
+        "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "steam-marathon-a2694c1b3c11",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Marathon Update 1.3.0.1",
+      "deck": "DeathmatchAdjusted the map rotation timer to be 45 minutes (down from 90 minutes).Fixed an issue where holding the spacebar after dying in Deathmatch would cause players to…",
+      "source": "Bungie / Marathon",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134645",
+      "date": "2026-12-15",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "DeathmatchAdjusted the map rotation timer to be 45 minutes (down from 90 minutes).Fixed an issue where holding the spacebar after dying in Deathmatch would cause players to immediately leave the match.Item EconomyReduced the chance for the Compiler Ganglion to drop from sources outside of Cryo Archive.Adjusted…",
+        "Official post from Bungie / Marathon. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "3065800",
+        "Posted": "2026-12-15",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "xbox-wire-538ca4e45141",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Introducing Trivia For You: New Trivia Every Day, Endless Topics to Explore",
+      "deck": "What do you know about movies, music, history, science, or sports? Whether you’re a trivia enthusiast or simply enjoy learning something new, there’s always another question…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/15/trivia-for-you-daily-game-pc/",
+      "date": "2026-12-15",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "What do you know about movies, music, history, science, or sports? Whether you’re a trivia enthusiast or simply enjoy learning something new, there’s always another question waiting for you. Introducing Trivia For You by Microsoft, a new PC trivia game designed around your interests (currently available in the US…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-15",
+        "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "xbox-wire-4b83756973b6",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "How to Ensure a Fun, Safe and Welcoming Gaming Experience for Your Kids on XBOX This Holiday Season",
+      "deck": "The holiday season is fast approaching, and with it comes the excitement of finding the perfect gift for the kid(s) in your life. For some, this means considering an XBOX—an…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/15/xbox-family-settings-holiday-2026/",
+      "date": "2026-12-15",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "The holiday season is fast approaching, and with it comes the excitement of finding the perfect gift for the kid(s) in your life. For some, this means considering an XBOX—an experience that can offer endless hours of fun, connection, creativity, and learning. But navigating the gaming world can seem daunting to some –…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-15",
+        "Link": "news.xbox.com"
       }
     },
     {
