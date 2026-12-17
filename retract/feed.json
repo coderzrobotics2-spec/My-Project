@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T11:26:45Z",
+  "updatedAt": "2026-12-17T19:30:34Z",
   "sourceCount": 8,
-  "itemCount": 78,
+  "itemCount": 85,
   "items": [
     {
       "id": "steam-marathon-1770b574a10c",
@@ -34,6 +34,33 @@
       }
     },
     {
+      "id": "xbox-wire-518e09f27b5b",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Six Bethesda DLC Packs Arrive for XBOX Game Pass",
+      "deck": "This holiday season, Game Pass subscribers are getting a little something extra in their stockings. Starting today, a collection of Bethesda DLC is coming to XBOX Game Pass as a…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/",
+      "date": "2026-12-17",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "This holiday season, Game Pass subscribers are getting a little something extra in their stockings. Starting today, a collection of Bethesda DLC is coming to XBOX Game Pass as a gift to the community. From the eerie ruins of Va’ruun’kai in Starfield to RAGE’s chaotic wasteland, it’s the perfect time to jump back into…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-17",
+        "Link": "news.xbox.com"
+      }
+    },
+    {
       "id": "xbox-wire-99f4b6f7b450",
       "type": "news",
       "typeLabel": "Official news",
@@ -58,6 +85,168 @@
         "Studio": "Xbox Wire",
         "Posted": "2026-12-17",
         "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "xbox-wire-83a320caa5b9",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "How to Buy a Digital Game as a Gift This Holiday",
+      "deck": "If you want to give a game to a friend or family member this holiday season, gifting a digital game is a great and convenient option. With the Windows and XBOX stores available…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/17/xbox-digital-game-gift-gifting-holiday-2026/",
+      "date": "2026-12-17",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "If you want to give a game to a friend or family member this holiday season, gifting a digital game is a great and convenient option. With the Windows and XBOX stores available across consoles, PCs, handhelds, and the web, it&#8217;s easy to send a digital gift in just a few clicks. You can watch [&#8230;] The post…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-17",
+        "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "xbox-wire-56630b8da229",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Free Play Days – Call of Duty: Modern Warfare 4, NBA 2K27, Palworld, Mega Man Legacy Collection 2, and More",
+      "deck": "Gear up for a massive weekend with Free Play Days! NBA 2K27 Standard Edition, Palworld, ARK: Survival Ascended, SLEEP AWAKE, Wildgate, Stellaris: Console Edition, and Thomas &#38;…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/",
+      "date": "2026-12-17",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "Gear up for a massive weekend with Free Play Days! NBA 2K27 Standard Edition, Palworld, ARK: Survival Ascended, SLEEP AWAKE, Wildgate, Stellaris: Console Edition, and Thomas &#38; Friends: Wonders of Sodor are available from Thursday, December 17 through Sunday, December 20. Bloodstained: Ritual of the Night, WWE 2K26…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-17",
+        "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "xbox-wire-86bb5b33dd26",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Fell & Sell’s Console Release Brings Player-Driven Updates and More",
+      "deck": "Hello aspiring shopkeepers!I&#8217;m Mateusz Domański, game developer of Fell &#38; Sell and a proud member of Venturing Shopkeepers guild. Since a kid I always wanted to know an…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/17/fell-sells-console-release/",
+      "date": "2026-12-17",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "Hello aspiring shopkeepers!I&#8217;m Mateusz Domański, game developer of Fell &#38; Sell and a proud member of Venturing Shopkeepers guild. Since a kid I always wanted to know an answer to one question. Where do RPG merchants actually get their legendary loot? They do not just order it from a catalogue. They pay for…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-17",
+        "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "xbox-wire-088fb5eb1e78",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Everything You Need to Know From the STRANGER THAN HEAVEN Special Show",
+      "deck": "From Shinjuku to our screens, SEGA and RGG Studio brought viewers a ‘STRANGER THAN HEAVEN Special Show,’ hosted by actor, comedian, and impressionist Jay Pharoah in a late-night…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/17/stranger-than-heaven-special-show-recap/",
+      "date": "2026-12-17",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "From Shinjuku to our screens, SEGA and RGG Studio brought viewers a ‘STRANGER THAN HEAVEN Special Show,’ hosted by actor, comedian, and impressionist Jay Pharoah in a late-night talk show format. The show recapped everything players need to know about the upcoming action-adventure game before diving into some exciting…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-17",
+        "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "playstation-blog-d0a6753a420c",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Escape the Backrooms invites you to the Afterparty Update, live today",
+      "deck": "The time for celebration is over, Wanderers, now it’s time for the Afterparty. Today, we’re launching the Afterparty Update for Escape the Backrooms, bringing three new terrifying…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/17/escape-the-backrooms-invites-you-to-the-afterparty-update-live-today/",
+      "date": "2026-12-17",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "The time for celebration is over, Wanderers, now it’s time for the Afterparty. Today, we’re launching the Afterparty Update for Escape the Backrooms, bringing three new terrifying levels to the ever-expanding co-op horror. The team at Blackbird Interactive has been hard at work bringing these new levels to life, and…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-17",
+        "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "playstation-blog-ecd5992dd04a",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "An inside look at how PS5 is tested for quality and reliability",
+      "deck": "When you’re immersed in a game, you probably don’t think much about the hardware’s build. You hit the power button, it boots up, and the controller responds instantly to every…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability/",
+      "date": "2026-12-17",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "When you’re immersed in a game, you probably don’t think much about the hardware’s build. You hit the power button, it boots up, and the controller responds instantly to every input. Whether it’s a sweltering summer day or a freezing winter night, during hours of back-to-back gaming sessions, your experience remains…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-17",
+        "Link": "blog.playstation.com"
       }
     },
     {
