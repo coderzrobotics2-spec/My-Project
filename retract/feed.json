@@ -1,9 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T01:16:52Z",
+  "updatedAt": "2026-12-17T11:26:45Z",
   "sourceCount": 8,
-  "itemCount": 77,
+  "itemCount": 78,
   "items": [
+    {
+      "id": "steam-marathon-1770b574a10c",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Официально: Bungie анонсировала условно-бесплатную версию Marathon",
+      "deck": "Вопреки заявлениям от сентября 2026 года студия Bungie всё же анонсировала условно-бесплатную версию шутера Marathon . Релиз издания Marathon: Free Starter Edition состоится в…",
+      "source": "Bungie / Marathon",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1852363463728531",
+      "date": "2026-12-17",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Вопреки заявлениям от сентября 2026 года студия Bungie всё же анонсировала условно-бесплатную версию шутера Marathon . Релиз издания Marathon: Free Starter Edition состоится в марте 2027 года — параллельно выходу обновления под названием Evolved .",
+        "Official post from Bungie / Marathon. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "3065800",
+        "Posted": "2026-12-17",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
     {
       "id": "xbox-wire-99f4b6f7b450",
       "type": "news",
@@ -11,7 +40,7 @@
       "breaking": true,
       "featured": false,
       "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
-      "deck": "The release date for Mega Man: Dual Override will be on April 23rd, 2027, and pre-orders are now available on the XBOX Store. Mega Man: Dual Override is latest title in the…",
+      "deck": "The release date for Mega Man: Dual Override will be on April 23rd, 2027, and pre-orders are now available on the XBOX Store. Information introduced in this blog can also be seen…",
       "source": "Xbox Wire",
       "sourceUrl": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/",
       "date": "2026-12-17",
@@ -21,7 +50,7 @@
         "Xbox"
       ],
       "body": [
-        "The release date for Mega Man: Dual Override will be on April 23rd, 2027, and pre-orders are now available on the XBOX Store. Mega Man: Dual Override is latest title in the series, celebrating the 40th anniversary of the Mega Man franchise. You can enjoy two different types of action using two unique protagonists,…",
+        "The release date for Mega Man: Dual Override will be on April 23rd, 2027, and pre-orders are now available on the XBOX Store. Information introduced in this blog can also be seen in the latest trailer. Please watch to discover the game&#8217;s new features and highlights! Mega Man: Dual Override is latest title in the…",
         "Official post from Xbox Wire. Open the source link for the full details."
       ],
       "facts": {
