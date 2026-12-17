@@ -1,9 +1,63 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T19:46:39Z",
+  "updatedAt": "2026-12-17T01:16:52Z",
   "sourceCount": 8,
-  "itemCount": 74,
+  "itemCount": 77,
   "items": [
+    {
+      "id": "xbox-wire-99f4b6f7b450",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Mega Man: Dual Override Launches April 23, 2027, for XBOX Series X|S",
+      "deck": "The release date for Mega Man: Dual Override will be on April 23rd, 2027, and pre-orders are now available on the XBOX Store. Mega Man: Dual Override is latest title in the…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/16/mega-man-dual-override-launches-april-23-2027-for-xbox/",
+      "date": "2026-12-17",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "The release date for Mega Man: Dual Override will be on April 23rd, 2027, and pre-orders are now available on the XBOX Store. Mega Man: Dual Override is latest title in the series, celebrating the 40th anniversary of the Mega Man franchise. You can enjoy two different types of action using two unique protagonists,…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-17",
+        "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "playstation-blog-2d0ddb6b62ed",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
+      "deck": "For nearly four decades, Mega Man has been jumping through boss doors, busting bots, and foiling Dr. Wily’s evil schemes in his fight for everlasting peace. On December 17, the…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-april-23-on-ps5-ps4/",
+      "date": "2026-12-16",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "For nearly four decades, Mega Man has been jumping through boss doors, busting bots, and foiling Dr. Wily’s evil schemes in his fight for everlasting peace. On December 17, the Blue Bomber celebrates his 39th anniversary, continuing to commemorate a rich legacy of varying Mega Man iterations across several mediums…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-16",
+        "Link": "blog.playstation.com"
+      }
+    },
     {
       "id": "steam-marathon-68cf678befb9",
       "type": "news",
@@ -114,6 +168,35 @@
         "Studio": "Xbox Wire",
         "Posted": "2026-12-16",
         "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "steam-marathon-5f0170fc2a8f",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Bungie анонсировала бесплатную стартовую версию Marathon - она выйдет в марте вместе с обновлением Evolved",
+      "deck": "Bungie объявила, что Marathon получит бесплатное издание Free Starter Edition. Оно выйдет в марте вместе с обновлением Evolved и станет простой точкой входа для новых игроков.…",
+      "source": "Bungie / Marathon",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463726286",
+      "date": "2026-12-16",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Bungie объявила, что Marathon получит бесплатное издание Free Starter Edition. Оно выйдет в марте вместе с обновлением Evolved и станет простой точкой входа для новых игроков. Бесплатная версия позволит присоединиться к друзьям, добыть лут и попробовать многие возможности Marathon на Тау Кита IV. В любой момент можно…",
+        "Official post from Bungie / Marathon. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "3065800",
+        "Posted": "2026-12-16",
+        "Link": "steamstore-a.akamaihd.net"
       }
     },
     {
