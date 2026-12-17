@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T19:30:34Z",
+  "updatedAt": "2026-12-17T23:21:03Z",
   "sourceCount": 8,
-  "itemCount": 85,
+  "itemCount": 88,
   "items": [
     {
       "id": "steam-marathon-1770b574a10c",
@@ -51,6 +51,33 @@
       ],
       "body": [
         "This holiday season, Game Pass subscribers are getting a little something extra in their stockings. Starting today, a collection of Bethesda DLC is coming to XBOX Game Pass as a gift to the community. From the eerie ruins of Va’ruun’kai in Starfield to RAGE’s chaotic wasteland, it’s the perfect time to jump back into…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-17",
+        "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "xbox-wire-ce6dbe5b3445",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "PBA Pro Bowling 2027 is Here – These are the Biggest Changes Since 2026",
+      "deck": "If you’ve been chasing strikes in PBA Pro Bowling 2026 since it was released with XBOX Game Pass last summer, you won’t want to miss out on PBA Pro Bowling 2027. The new game…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/17/pba-pro-bowling-2027-is-here/",
+      "date": "2026-12-17",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "If you’ve been chasing strikes in PBA Pro Bowling 2026 since it was released with XBOX Game Pass last summer, you won’t want to miss out on PBA Pro Bowling 2027. The new game feels completely different from last year’s edition in the best way. This year’s game is putting online competition and gameplay customization…",
         "Official post from Xbox Wire. Open the source link for the full details."
       ],
       "facts": {
@@ -220,6 +247,64 @@
         "Studio": "PlayStation Blog",
         "Posted": "2026-12-17",
         "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "steam-helldivers-2-42afe0ed1a94",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "Developer Blog: December 2026",
+      "deck": "Happy December, Helldivers - we hope you’ve been enjoying Wings of Annihilation! Last month we shared an early look at the changes being made to address Stratagem bouncing and…",
+      "source": "Arrowhead / Helldivers 2",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733773",
+      "date": "2026-12-17",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Happy December, Helldivers - we hope you’ve been enjoying Wings of Annihilation! Last month we shared an early look at the changes being made to address Stratagem bouncing and Hellpod steering. The team has been eager to share more insight into the challenges involved and how we’ve been tackling them before the…",
+        "Official post from Arrowhead / Helldivers 2. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "553850",
+        "Posted": "2026-12-17",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "steam-helldivers-2-a659a02840c0",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "Arrowhead рассказала о переработке стратагем и адских капсул в Helldivers 2 - изменения выйдут в феврале 2027 года",
+      "deck": "Arrowhead Game Studios опубликовала декабрьский дневник разработчиков Helldivers 2, посвящённый переработке поведения стратагем и адских капсул. Изменения выйдут в обновлении,…",
+      "source": "Arrowhead / Helldivers 2",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463734203",
+      "date": "2026-12-17",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Arrowhead Game Studios опубликовала декабрьский дневник разработчиков Helldivers 2, посвящённый переработке поведения стратагем и адских капсул. Изменения выйдут в обновлении, запланированном на февраль 2027 года. Разработчики напомнили, что системы, из-за которых стратагемы отскакивали, а капсулы переставали…",
+        "Official post from Arrowhead / Helldivers 2. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "553850",
+        "Posted": "2026-12-17",
+        "Link": "steamstore-a.akamaihd.net"
       }
     },
     {
