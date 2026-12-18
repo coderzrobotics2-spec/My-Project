@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T10:56:25Z",
+  "updatedAt": "2026-12-18T19:28:53Z",
   "sourceCount": 8,
-  "itemCount": 89,
+  "itemCount": 95,
   "items": [
     {
       "id": "steam-helldivers-2-47d97ca1ebb6",
@@ -31,6 +31,168 @@
         "AppID": "553850",
         "Posted": "2026-12-18",
         "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "playstation-blog-98adb7ddec56",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Share of the Week: Grand Theft Auto VI – Jason and Lucia",
+      "deck": "Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights:…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/",
+      "date": "2026-12-18",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights: BelieveInFate shared Jason and Lucia taking in a Leonida sunset NicoIsHereDude shared Jason and Lucia dancing in the club PhotoModeColin shared…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-18",
+        "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "playstation-blog-9d1e9432c0a6",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "PS Blog Game of the Year 2026: The Winners",
+      "deck": "The PlayStation Blog Game of the Year awards celebrate the PlayStation titles and creatives that helped define our collective gaming year. When polls opened December 1 and the…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/18/ps-blog-game-of-the-year-2026-the-winners/",
+      "date": "2026-12-18",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "The PlayStation Blog Game of the Year awards celebrate the PlayStation titles and creatives that helped define our collective gaming year. When polls opened December 1 and the nominees across the awards’ 19 categories were revealed, it was up to you, the player, to cast your vote and shape who would be earning the top…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-18",
+        "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "xbox-wire-6d20759b7973",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Next Week on XBOX: New Games for December 21 to 25",
+      "deck": "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X&#124;S, XBOX One, XBOX on PC, and Game Pass! Get more details on these…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/next-week-on-xbox-new-games-for-december-21-to-25/",
+      "date": "2026-12-18",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X&#124;S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in! Cast n Chill [&#8230;] The…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-18",
+        "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "playstation-blog-2e988bdee643",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Final Fantasy X: 25th Anniversary Interview",
+      "deck": "Twenty-five years after its release on the PlayStation 2, Final Fantasy X remains a standout entry in the storied RPG series. After three titles on the PlayStation that had helped…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/18/final-fantasy-x-25th-anniversary-interview/",
+      "date": "2026-12-18",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "Twenty-five years after its release on the PlayStation 2, Final Fantasy X remains a standout entry in the storied RPG series. After three titles on the PlayStation that had helped redefine storytelling and visuals in games across the industry, FFX was another major generational shift. It was the first entry in the…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-18",
+        "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "playstation-blog-97c2a84185a2",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Fate/Extra Record demo launches on PS5 today",
+      "deck": "Today your quest to emerge victorious in the Moon Holy Grail War begins. Available now at PlayStation Store, the Fate/Extra Record demo is an expansive introduction to the full…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/18/fate-extra-record-demo-launches-on-ps5-today/",
+      "date": "2026-12-18",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "Today your quest to emerge victorious in the Moon Holy Grail War begins. Available now at PlayStation Store, the Fate/Extra Record demo is an expansive introduction to the full game, allowing you to play through the full first week of the game&#8217;s story with either protagonist and with any of the three Servants.…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-18",
+        "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "xbox-wire-5ab6c1d7a801",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "3.5 Ounces of Fun: The Making of the XBOX Nano Controller",
+      "deck": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. It&#8217;s not every day that the…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/xbox-nano-controller-making-of/",
+      "date": "2026-12-18",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. It&#8217;s not every day that the designer of a new piece of technology explains its appeal by telling you how… adorable people find it. &#8220;When we&#8217;ve shown models…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-18",
+        "Link": "news.xbox.com"
       }
     },
     {
