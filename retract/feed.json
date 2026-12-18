@@ -1,9 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T03:57:39Z",
+  "updatedAt": "2026-12-18T10:56:25Z",
   "sourceCount": 8,
-  "itemCount": 88,
+  "itemCount": 89,
   "items": [
+    {
+      "id": "steam-helldivers-2-47d97ca1ebb6",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "Орбитальные удары в Helldivers 2 станут быстрее и точнее - эсминцы сократят время перестроения с 15 до 2,5 секунды",
+      "deck": "Arrowhead Game Studios перерабатывает работу суперэсминцев в Helldivers 2, чтобы орбитальные стратагемы реже промахивались из-за задержек при смене позиции. После обновления…",
+      "source": "Arrowhead / Helldivers 2",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463735788",
+      "date": "2026-12-18",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Arrowhead Game Studios перерабатывает работу суперэсминцев в Helldivers 2, чтобы орбитальные стратагемы реже промахивались из-за задержек при смене позиции. После обновления корабли смогут перестраиваться максимум за 2,5 секунды вместо прежних более чем 15 секунд. Раньше эффективность орбитальных атак зависела от…",
+        "Official post from Arrowhead / Helldivers 2. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "553850",
+        "Posted": "2026-12-18",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
     {
       "id": "steam-marathon-1770b574a10c",
       "type": "news",
