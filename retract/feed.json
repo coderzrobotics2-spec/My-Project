@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T19:28:53Z",
+  "updatedAt": "2026-12-18T23:20:28Z",
   "sourceCount": 8,
-  "itemCount": 95,
+  "itemCount": 99,
   "items": [
     {
       "id": "steam-helldivers-2-47d97ca1ebb6",
@@ -31,6 +31,33 @@
         "AppID": "553850",
         "Posted": "2026-12-18",
         "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "xbox-wire-3f520e206b39",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Take on the Horde in Arcade Slay-Em-Up Outbreak Vengeance, Available Now",
+      "deck": "Welcome to your new favorite arcade extravaganza! I’m Julia Wolbach, and today I’m going to share covert intelligence about Outbreak Vengeance launching on XBOX Series X&#124;S…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/take-on-the-horde-in-arcade-slay-em-up-outbreak-vengeance/",
+      "date": "2026-12-18",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "Welcome to your new favorite arcade extravaganza! I’m Julia Wolbach, and today I’m going to share covert intelligence about Outbreak Vengeance launching on XBOX Series X&#124;S and XBOX Play Anywhere today. If you read on, you may even learn some gameplay tips and secrets to start your adventure off with a bang. Old…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-18",
+        "Link": "news.xbox.com"
       }
     },
     {
@@ -78,6 +105,33 @@
       ],
       "body": [
         "The PlayStation Blog Game of the Year awards celebrate the PlayStation titles and creatives that helped define our collective gaming year. When polls opened December 1 and the nominees across the awards’ 19 categories were revealed, it was up to you, the player, to cast your vote and shape who would be earning the top…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-18",
+        "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "playstation-blog-32d500d520ff",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Official PlayStation Podcast Episode 555: GOTY and Holiday Cheer",
+      "deck": "Email us at PSPodcast@sony.com! Subscribe via Apple Podcasts, Spotify, or download here Hey, y’all! Sid, Brett, Tim, and I are back this week for the last show of 2026 to talk…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/18/official-playstation-podcast-episode-555-goty-and-holiday-cheer/",
+      "date": "2026-12-18",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "Email us at PSPodcast@sony.com! Subscribe via Apple Podcasts, Spotify, or download here Hey, y’all! Sid, Brett, Tim, and I are back this week for the last show of 2026 to talk about our favorite gaming experiences of the year, go over PlayStation Blog GOTW awards 2026 winners, and prepare for more gaming discussions…",
         "Official post from PlayStation Blog. Open the source link for the full details."
       ],
       "facts": {
@@ -166,6 +220,60 @@
         "Studio": "PlayStation Blog",
         "Posted": "2026-12-18",
         "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "xbox-wire-56a0b46159b3",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
+      "deck": "Video games have allowed us to fulfil all kinds of exciting fantasies over the years. To explore strange new worlds. To venture deep into outer space. To foster a loving…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
+      "date": "2026-12-18",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "Video games have allowed us to fulfil all kinds of exciting fantasies over the years. To explore strange new worlds. To venture deep into outer space. To foster a loving relationship with our bank robber girlfriend while fixing the roof of a leaky shack in the Florida Keys. (Truly, the greatest medium.) But how many…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-18",
+        "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "xbox-wire-2b09e4ec1f19",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "CarX Street Beyond the Limits Arrives with Elite Tournaments",
+      "deck": "Today, CarX Street is getting a major update, Beyond the Limits, brings new ways to compete, explore, and customize your cars in Sunset City. Let’s take a closer look at one of…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/carx-street-beyond-the-limits-arrives-with-elite-tournaments/",
+      "date": "2026-12-18",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "Today, CarX Street is getting a major update, Beyond the Limits, brings new ways to compete, explore, and customize your cars in Sunset City. Let’s take a closer look at one of the biggest changes in Beyond the Limits: Elite Tournaments, along with some other exciting features coming to CarX Street. Elite Tournaments:…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-18",
+        "Link": "news.xbox.com"
       }
     },
     {
