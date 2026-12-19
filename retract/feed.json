@@ -1,9 +1,36 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T23:20:28Z",
+  "updatedAt": "2026-12-19T03:53:42Z",
   "sourceCount": 8,
-  "itemCount": 99,
+  "itemCount": 100,
   "items": [
+    {
+      "id": "xbox-wire-4228adfab30d",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Expanding the Worlds of Halo and Warcraft with Skydance",
+      "deck": "Today, we&#8217;re excited to share that we&#8217;re expanding our partnership with Skydance to bring two of our most iconic worlds to new screens. Halo will be developed into the…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
+      "date": "2026-12-19",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "Today, we&#8217;re excited to share that we&#8217;re expanding our partnership with Skydance to bring two of our most iconic worlds to new screens. Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series will be executive produced by Kilter Films&#8217;…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-19",
+        "Link": "news.xbox.com"
+      }
+    },
     {
       "id": "steam-helldivers-2-47d97ca1ebb6",
       "type": "statement",
