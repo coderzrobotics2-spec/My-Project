@@ -1,9 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T03:59:07Z",
+  "updatedAt": "2026-12-21T12:36:02Z",
   "sourceCount": 8,
-  "itemCount": 100,
+  "itemCount": 101,
   "items": [
+    {
+      "id": "steam-helldivers-2-9791f8b36cfe",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "Терминиды и автоматоны в Helldivers 2 научатся вызывать авиацию против засевших на возвышенностях игроков",
+      "deck": "Arrowhead Game Studios решила пересмотреть поведение противников в Helldivers 2, чтобы лишить игроков возможности безнаказанно отстреливать врагов из труднодоступных мест. После…",
+      "source": "Arrowhead / Helldivers 2",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463746302",
+      "date": "2026-12-21",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Arrowhead Game Studios решила пересмотреть поведение противников в Helldivers 2, чтобы лишить игроков возможности безнаказанно отстреливать врагов из труднодоступных мест. После следующего крупного обновления терминиды и автоматоны смогут вызывать воздушное подкрепление, если обнаружат десантника, который слишком…",
+        "Official post from Arrowhead / Helldivers 2. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "553850",
+        "Posted": "2026-12-21",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
     {
       "id": "xbox-wire-4228adfab30d",
       "type": "news",
