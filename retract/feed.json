@@ -1,9 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T22:23:29Z",
+  "updatedAt": "2026-12-22T05:36:44Z",
   "sourceCount": 8,
-  "itemCount": 105,
+  "itemCount": 109,
   "items": [
+    {
+      "id": "steam-marathon-ffe5edd6a6de",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Руководитель Bungie заявил о рекордных оценках Marathon от игроков после выхода PvE-режима и намекнул на будущее Destiny",
+      "deck": "Руководитель продуктового направления Bungie и генеральный менеджер шутера Marathon Джош Дин подвёл итоги уходящего года и поделился планами студии на 2027 год. По его словам,…",
+      "source": "Bungie / Marathon",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463749699",
+      "date": "2026-12-22",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Руководитель продуктового направления Bungie и генеральный менеджер шутера Marathon Джош Дин подвёл итоги уходящего года и поделился планами студии на 2027 год. По его словам, недавние изменения помогли вернуть интерес аудитории к Marathon, а в будущем компания намерена всерьёз заняться развитием вселенной Destiny.…",
+        "Official post from Bungie / Marathon. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "3065800",
+        "Posted": "2026-12-22",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
     {
       "id": "steam-helldivers-2-9791f8b36cfe",
       "type": "statement",
@@ -31,6 +60,87 @@
         "AppID": "553850",
         "Posted": "2026-12-21",
         "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "playstation-blog-d8f496507504",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
+      "deck": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0, out today on PlayStation 5! Meet Tagah Tagah makes his fighting game debut after his…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
+      "date": "2026-12-21",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0, out today on PlayStation 5! Meet Tagah Tagah makes his fighting game debut after his big-screen introduction in Avatar Aang: The Last Airbender. Born a nonbender, he earned his airbending powers from Avatar Sonam&#8217;s…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-21",
+        "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "playstation-blog-22d1c49c874d",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "S.T.A.L.K.E.R. 2 mods arrive on PS5, ready to install today",
+      "deck": "Today, we&#8217;re launching official mod support for S.T.A.L.K.E.R. 2: Heart of Chornobyl on PS5 through the in-game Mod Browser. You can expect: Plus, a first look at…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/21/s-t-a-l-k-e-r-2-mods-arrive-on-ps5-ready-to-install-today/",
+      "date": "2026-12-21",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "Today, we&#8217;re launching official mod support for S.T.A.L.K.E.R. 2: Heart of Chornobyl on PS5 through the in-game Mod Browser. You can expect: Plus, a first look at what&#8217;s next for modding. The Day 0 mods, already available We wanted to pick the team&#8217;s favorites for this post, since almost everyone on…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-21",
+        "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "playstation-blog-ae1de21cd892",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "PlayStation Store’s Holiday Sale promotion starts December 21",
+      "deck": "Plan out your gaming holiday early with PlayStation Store’s latest promotion. For a limited time*, enjoy a wide range of discounts across multiple games, from blockbuster…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/",
+      "date": "2026-12-21",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "Plan out your gaming holiday early with PlayStation Store’s latest promotion. For a limited time*, enjoy a wide range of discounts across multiple games, from blockbuster franchises, family-friendly cooperative adventures and many more. The sale runs through to January 20, and some titles leave before the promotion’s…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-21",
+        "Link": "blog.playstation.com"
       }
     },
     {
