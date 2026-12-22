@@ -1,9 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T05:36:44Z",
+  "updatedAt": "2026-12-22T17:23:40Z",
   "sourceCount": 8,
-  "itemCount": 109,
+  "itemCount": 115,
   "items": [
+    {
+      "id": "steam-helldivers-2-44562ee4dbd4",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "Создатели Helldivers 3 хотят пойти по пути GTA 6 и совершенствовать проверенную формулу",
+      "deck": "Третья часть Helldivers, если она когда-нибудь появится, скорее всего, не станет радикально менять знакомую формулу серии. Глава Arrowhead Шамс Джорджани считает, что главное…",
+      "source": "Arrowhead / Helldivers 2",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463750309",
+      "date": "2026-12-22",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Третья часть Helldivers, если она когда-нибудь появится, скорее всего, не станет радикально менять знакомую формулу серии. Глава Arrowhead Шамс Джорджани считает, что главное преимущество успешных игр заключается в постепенном развитии проверенных идей. Именно такой подход он выделил в Grand Theft Auto 6 и назвал его…",
+        "Official post from Arrowhead / Helldivers 2. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "553850",
+        "Posted": "2026-12-22",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
     {
       "id": "steam-marathon-ffe5edd6a6de",
       "type": "news",
@@ -31,6 +60,147 @@
         "AppID": "3065800",
         "Posted": "2026-12-22",
         "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "steam-helldivers-2-255500519a07",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "В ролике Helldivers 2 рассказали о создании оружия для Desert Legionnaires",
+      "deck": "PlayStation опубликовала шестиминутный ролик, посвящённый созданию оружия и экипировки для варбонда Desert Legionnaires в Helldivers 2. В обсуждении приняли участие разработчики…",
+      "source": "Arrowhead / Helldivers 2",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463751565",
+      "date": "2026-12-22",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "PlayStation опубликовала шестиминутный ролик, посвящённый созданию оружия и экипировки для варбонда Desert Legionnaires в Helldivers 2. В обсуждении приняли участие разработчики Arrowhead и Финли Харлокер, мастер по реквизиту фильма «Дюна: Часть третья». Вместе они разобрали визуальные решения, благодаря которым…",
+        "Official post from Arrowhead / Helldivers 2. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "553850",
+        "Posted": "2026-12-22",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "steam-arc-raiders-2e886313569a",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "Store Update 2.11.0",
+      "deck": "Raiders!Store Update 2.11.0 is going live right now with the Anchor Beard. No restart required!We’re continuing to update our systems to increase account security and keep…",
+      "source": "Embark Studios / ARC Raiders",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463750811",
+      "date": "2026-12-22",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Raiders!Store Update 2.11.0 is going live right now with the Anchor Beard. No restart required!We’re continuing to update our systems to increase account security and keep sanctioned cheaters from returning. If you missed our last update on Fair Play efforts, check it out here. Since our last Live Update we’ve seen a…",
+        "Official post from Embark Studios / ARC Raiders. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "1808500",
+        "Posted": "2026-12-22",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "steam-helldivers-2-b893439e95b1",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "Steam Global Top Sellers for week of 15 Dec — 22 December 2026",
+      "deck": "* ELDEN RING ; * Defilade ; * EA SPORTS FC™ 27 ; * Baldur's Gate 3 ; * Steam Deck ; * Call of Duty®: Modern Warfare® 4 ; * Cyberpunk 2077 ; * HELLDIVERS™ 2 ; * Red Dead Redemption…",
+      "source": "Arrowhead / Helldivers 2",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463751622",
+      "date": "2026-12-22",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "* ELDEN RING ; * Defilade ; * EA SPORTS FC™ 27 ; * Baldur's Gate 3 ; * Steam Deck ; * Call of Duty®: Modern Warfare® 4 ; * Cyberpunk 2077 ; * HELLDIVERS™ 2 ; * Red Dead Redemption 2 ; * Drunken Goddess Reflux ; * excluding free to play games View top 100 on SteamDB",
+        "Official post from Arrowhead / Helldivers 2. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "553850",
+        "Posted": "2026-12-22",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "xbox-wire-03abec6a69bc",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Simple Tools, Impossible Creations",
+      "deck": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. Many XBOX games allow you to create…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/22/simple-tools-impossible-creations/",
+      "date": "2026-12-22",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. Many XBOX games allow you to create within them. Building maps, inventing modes, designing liveries, and birthing entire worlds are all possible. But sometimes, players push things…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-22",
+        "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "playstation-blog-7b3827ff78c7",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "10 PlayStation PS Plus Classics added in 2026 worth revisiting",
+      "deck": "The PlayStation Plus Classics Catalog is brimming with big names, hidden gems, and timeless classics – and 2026&#8217;s inclusions have only added to that growing number. As we…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/22/10-playstation-ps-plus-classics-added-in-2026-worth-revisiting/",
+      "date": "2026-12-22",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "The PlayStation Plus Classics Catalog is brimming with big names, hidden gems, and timeless classics – and 2026&#8217;s inclusions have only added to that growing number. As we shuffle towards the end of the year, it&#8217;s the perfect time to highlight some of the timeless games available to PlayStation Plus Premium…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-22",
+        "Link": "blog.playstation.com"
       }
     },
     {
