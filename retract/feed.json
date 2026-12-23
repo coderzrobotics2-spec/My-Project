@@ -1,9 +1,36 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T17:23:40Z",
+  "updatedAt": "2026-12-23T00:10:06Z",
   "sourceCount": 8,
-  "itemCount": 115,
+  "itemCount": 118,
   "items": [
+    {
+      "id": "playstation-blog-695b4daccd74",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
+      "deck": "Hi everyone! I’m Karim Chaoui, Senior Manager, Brand Marketing at Capcom. I recently sat down with Masato Kumazawa, producer of Resident Evil Requiem, to discuss the upcoming…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/",
+      "date": "2026-12-23",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "Hi everyone! I’m Karim Chaoui, Senior Manager, Brand Marketing at Capcom. I recently sat down with Masato Kumazawa, producer of Resident Evil Requiem, to discuss the upcoming story DLC, spotlighting our new protagonist Canine, and what players can expect when they return to the ruins of Raccoon City. Read on for our…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-23",
+        "Link": "blog.playstation.com"
+      }
+    },
     {
       "id": "steam-helldivers-2-44562ee4dbd4",
       "type": "statement",
@@ -167,6 +194,62 @@
       ],
       "body": [
         "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. Many XBOX games allow you to create within them. Building maps, inventing modes, designing liveries, and birthing entire worlds are all possible. But sometimes, players push things…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-22",
+        "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "steam-helldivers-2-922790a57f34",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "Season’s Greetings for 2026 and Beyond!",
+      "deck": "Welcome to the last two weeks of 2026, Helldivers! Over this year’s three Major Updates, we’ve taken the fight to the Automaton homeworld of Cyberstan, traversed the Illuminate…",
+      "source": "Arrowhead / Helldivers 2",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463752360",
+      "date": "2026-12-22",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Welcome to the last two weeks of 2026, Helldivers! Over this year’s three Major Updates, we’ve taken the fight to the Automaton homeworld of Cyberstan, traversed the Illuminate Gateway to face the horrors of the Void, and are currently making the bots pay for invading the planets of Managed Democracy with their…",
+        "Official post from Arrowhead / Helldivers 2. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "553850",
+        "Posted": "2026-12-22",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "xbox-wire-92f38e5a2c47",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Cast n Chill is a Fishing Game in No Hurry – Out Now on XBOX Series X|S",
+      "deck": "Between endless notifications, busy schedules and the constant demands of everyday life, finding a moment of quiet can sometimes feel like a challenge. Even the video games we…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/22/cast-n-chill-is-a-fishing-game-in-no-hurry/",
+      "date": "2026-12-22",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "Between endless notifications, busy schedules and the constant demands of everyday life, finding a moment of quiet can sometimes feel like a challenge. Even the video games we turn to for entertainment can demand our full attention, quick reactions and a constant drive to be &#8220;switched on&#8221;. But what if a…",
         "Official post from Xbox Wire. Open the source link for the full details."
       ],
       "facts": {
