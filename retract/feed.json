@@ -1,9 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T00:10:06Z",
+  "updatedAt": "2026-12-23T11:59:16Z",
   "sourceCount": 8,
-  "itemCount": 118,
+  "itemCount": 120,
   "items": [
+    {
+      "id": "steam-helldivers-2-4a589551e8d2",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "В Helldivers 2 капсулы больше не будут мешать управлению, а стратагемы начнут приземляться точно в месте броска",
+      "deck": "Arrowhead Game Studios готовит масштабную переработку системы высадки в Helldivers 2. В феврале 2027 года разработчики исправят раздражающую особенность стратагем, из-за которой…",
+      "source": "Arrowhead / Helldivers 2",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463755024",
+      "date": "2026-12-23",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Arrowhead Game Studios готовит масштабную переработку системы высадки в Helldivers 2. В феврале 2027 года разработчики исправят раздражающую особенность стратагем, из-за которой маячки отскакивали от поверхностей и улетали в непредсказуемом направлении, а управление десантными капсулами могло прерываться ещё во время…",
+        "Official post from Arrowhead / Helldivers 2. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "553850",
+        "Posted": "2026-12-23",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
     {
       "id": "playstation-blog-695b4daccd74",
       "type": "news",
@@ -29,6 +58,35 @@
         "Studio": "PlayStation Blog",
         "Posted": "2026-12-23",
         "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "steam-helldivers-2-23a52243cd44",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "Helldivers 2 поздравляет игроков с наступающими праздниками и раскрывает планы на 2027 год",
+      "deck": "Разработчики Helldivers 2 подвели итоги года и рассказали о ближайших планах. За 2026-й игроки успели сразиться с автоматонами на Киберстане, столкнуться с Иллюминатами и дать…",
+      "source": "Arrowhead / Helldivers 2",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463755049",
+      "date": "2026-12-23",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Разработчики Helldivers 2 подвели итоги года и рассказали о ближайших планах. За 2026-й игроки успели сразиться с автоматонами на Киберстане, столкнуться с Иллюминатами и дать отпор новой армиаде роботов. В рамках кампании Incandescent Wrath Высшее командование Супер-Земли одобрило развёртывание бомбардировщика…",
+        "Official post from Arrowhead / Helldivers 2. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "553850",
+        "Posted": "2026-12-23",
+        "Link": "steamstore-a.akamaihd.net"
       }
     },
     {
