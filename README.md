@@ -143,6 +143,14 @@ docs/screenshots/               <- preview screenshots
 
 ---
 
+## DCIT29e presentation
+
+A ready-to-present PowerPoint deck (11 slides with speaker notes) covering the code types, architecture, Paystack/Stripe payment flow, security controls and e-business concepts:
+
+`docs/DCIT29e-NOVA-Presentation.pptx` — [download from GitHub](https://github.com/coderzrobotics2-spec/My-Project/blob/main/docs/DCIT29e-NOVA-Presentation.pptx)
+
+---
+
 ## Credits & licence
 
 See `nova-3d-product-template/CREDITS.md` and `nova-3d-product-template/license.txt` for demo photo and 3D model attributions (Unsplash License, CC BY 4.0 for the headphone model, BSD-3-Clause for `<model-viewer>`). Template licence: single end product — do not resell or redistribute the source or demo assets as standalone files.
