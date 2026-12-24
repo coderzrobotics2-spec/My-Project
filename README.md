@@ -21,7 +21,7 @@ The whole store opens in your browser: home, categories, product pages, cart, de
 
 > The 3D hero needs a local web server to load its `.glb` model files. Without one, you automatically get the built-in CSS product render instead — the rest of the site works normally.
 
-### Option B — one command (recommended, enables 3D + Stripe)
+### Option B — one command (recommended, enables 3D + hosted payments)
 In that folder, run:
 
 ```bash
@@ -33,14 +33,20 @@ Then open **http://localhost:8080** in your browser. No npm install needed (Node
 For plain static serving without the payment server, `python -m http.server 8080` also works.
 
 ### Option C — already online
-Open https://coderzrobotics2-spec.github.io/My-Project/ — no setup needed (demo checkout mode; Stripe needs the local/backend server below because secret keys cannot live in GitHub Pages).
+Open https://coderzrobotics2-spec.github.io/My-Project/ — no setup needed (demo checkout mode; real payment keys must stay on a server, never in GitHub Pages).
 
-### Enable Stripe Checkout (test mode, 2 minutes)
-1. Get a **test secret key** (`sk_test_...`) from https://dashboard.stripe.com/test/apikeys.
-2. In `nova-3d-product-template/`, copy `.env.example` to `.env` and set `STRIPE_SECRET_KEY=sk_test_...`. **Never commit `.env`.**
-3. Run `node server.js` and open http://localhost:8080/checkout.html.
-4. The button becomes **"Pay securely with Stripe"**. Use test card `4242 4242 4242 4242`, any future expiry, any CVC.
-5. After payment, Stripe redirects to `thank-you.html?session_id=...`, which calls `/api/order` to verify the payment and shows the confirmed order. Paid orders are recorded in `orders.json` (git-ignored).
+### Enable hosted payments in test mode (2 minutes, no business needed)
+Stripe's global availability page lists **Ghana as "Extended network" and directs merchants to Paystack** (a Stripe company). This project supports both:
+
+**Ghana (and Nigeria, Kenya, South Africa) — Paystack:**
+1. Create a free account at https://dashboard.paystack.com/ and copy your **test secret key** (`sk_test_...`) from Settings → API Keys & Webhooks.
+2. In `nova-3d-product-template/`, copy `.env.example` to `.env` and set `PAYSTACK_SECRET_KEY=sk_test_...`. **Never commit `.env`.**
+3. Run `node server.js`, open http://localhost:8080/checkout.html — totals convert from USD to **GHS** (rate `GHS_RATE`, default 15.5) and the button becomes **"Pay securely with Paystack"**.
+4. Pay with MTN MoMo / card in Paystack's hosted page. Test card: `4084 0840 8408 4081`, CVV `408`, any future expiry.
+5. Paystack redirects to `thank-you.html?reference=...`, which calls `/api/order` to verify the transaction on the server and shows "Payment confirmed by Paystack ✓".
+
+**Stripe-supported countries instead:**
+Set `STRIPE_SECRET_KEY=sk_test_...` in `.env` and use test card `4242 4242 4242 4242` (any future expiry, any CVC). The flow redirects to `thank-you.html?session_id=...` and verifies with Stripe.
 
 Without a key, checkout gracefully falls back to the demo order flow, so the site still works on GitHub Pages and from `file://`. Prices are always taken from `products.js` on the server — browser-submitted prices are ignored. Card data never touches this server.
 
@@ -74,7 +80,7 @@ nova-3d-product-template/       <- NOVA storefront source (run index.html)
   index.html, category.html, product.html, checkout.html, ...  (18 pages)
   products.js                   <- catalogue: categories, products, prices, specs
   app.js, storefront.js, site.js, checkout.js, thank-you.js
-  server.js                     <- zero-dependency Node server for Stripe Checkout
+  server.js                     <- zero-dependency Node server for Paystack / Stripe Checkout
   .env.example, .gitignore
   styles.css
   assets/                       <- product photos, 3D models, favicon, vendor runtime
@@ -96,7 +102,7 @@ docs/screenshots/               <- preview screenshots
 - **Real 3D product stage** — five GLB models rendered with `<model-viewer>` (drag to rotate, zoom, auto-spin, prev/next arrows).
 - **Live configurator** — finishes, hardware accents, engraving and real-time price update with Add to Cart.
 - **Working catalogue & cart** — search, category filters, sorting, product detail pages and a `localStorage` cart drawer.
-- **Stripe-ready checkout** — editable quantities, free-shipping threshold, form validation, server-priced Stripe Checkout session (`server.js`), webhook support, payment verification and confirmation page; falls back to a demo order when no key is configured.
+- **Paystack / Stripe-ready checkout** — editable quantities, free-shipping threshold, form validation, server-priced hosted checkout session (`server.js`), webhook support, payment verification and confirmation page; falls back to a demo order when no key is configured.
 - **Data-driven** — edit `products.js` to change products, prices, categories and specs.
 - **Responsive, accessible, no dependencies** — custom CSS, vendored `<model-viewer>`, Tailwind via CDN, SVG image fallbacks.
 
@@ -112,24 +118,24 @@ docs/screenshots/               <- preview screenshots
 | Online storefront & catalogue | 18 pages, 21 products, 4 device categories, search, filter, sort |
 | Product presentation & 3D/AR-style interaction | 3D model viewer, live finish/accessory configurator, gallery, specs |
 | Shopping cart & session persistence | `localStorage` cart, quantity edits, subtotal, free-shipping threshold |
-| Checkout & payment integration | Stripe Checkout session created server-side from catalogue prices, hosted card entry, payment verification, webhook handler, order confirmation + demo fallback |
+| Checkout & payment integration | Paystack (Ghana, GHS + mobile money) or Stripe Checkout session created server-side from catalogue prices, hosted card entry, payment verification, webhook handler, order confirmation + demo fallback |
 | Customer support & trust | FAQ, shipping/returns, warranty, care guide, reviews, contact, policies |
 | Responsive/mobile commerce & UX | Mobile navigation, cart drawer, accessible controls |
 | Content & marketing | Journal, press kit, sustainability, newsletter capture, accent skins |
 
 ### What is included vs. what is still a prototype
-- **Stripe Checkout is wired and ready** — add your own `sk_test_...` key in `.env` and run `node server.js` to take real test payments. GitHub Pages itself stays in demo mode because a secret key must never be published in a static repo.
-- **Lightweight backend only** — `server.js` handles pricing, Stripe sessions, order verification, webhooks and a local JSON order log (`orders.json`). Products still live in `products.js` and the cart in browser `localStorage`.
+- **Paystack / Stripe Checkout is wired and ready** — add your own `sk_test_...` key in `.env` and run `node server.js` to take real test payments (Paystack for Ghana, Stripe where supported). GitHub Pages itself stays in demo mode because a secret key must never be published in a static repo.
+- **Lightweight backend only** — `server.js` handles pricing, hosted checkout sessions, order verification, webhooks and a local JSON order log (`orders.json`). Products still live in `products.js` and the cart in browser `localStorage`.
 - **Still to add for production** — user accounts, admin panel, real database, live inventory, tax/shipping APIs, email receipts and analytics.
 
 ### How to make it a full-credit e-business project
 1. Keep NOVA as the storefront front end and `server.js` as the payment backend.
 2. Add a small database (SQLite, Firebase or Supabase) for products, users and orders.
-3. Connect your own Stripe test key and demonstrate a real test-mode transaction (card `4242 4242 4242 4242`).
+3. Connect your own Paystack test key (Ghana) or Stripe test key and demonstrate a real test-mode transaction (Paystack card `4084 0840 8408 4081` / Stripe card `4242 4242 4242 4242`).
 4. Add an admin page for products, stock and order status.
 5. Document the e-business model: revenue stream, value chain, trust/security, payment flow, and UX decisions.
 
-**Bottom line:** For DCIT29e, NOVA covers the customer-facing side of electronic commerce end to end and now includes a working Stripe Checkout integration (server-side pricing + hosted payment + verification). Present it as a working e-commerce prototype: demo mode on GitHub Pages, and live Stripe test payments when run locally with your own test key.
+**Bottom line:** For DCIT29e, NOVA covers the customer-facing side of electronic commerce end to end and now includes a working Paystack/Stripe Checkout integration (server-side pricing + hosted payment + verification). Present it as a working e-commerce prototype: demo mode on GitHub Pages, and real test payments when run locally with your own provider test key — no registered business required.
 
 ---
 
