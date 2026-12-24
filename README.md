@@ -4,7 +4,7 @@ This repository contains two complete, ready-to-run static websites:
 
 | Project | Folder | What it is | Live link |
 | --- | --- | --- | --- |
-| **NOVA** | `nova-3d-product-template/` | A 3D e-commerce storefront for electronic devices (audio, cameras & storage, computing, smart home, power accessories) | https://coderzrobotics2-spec.github.io/My-Project/ |
+| **NOVA** | `nova-3d-product-template/` | A 3D e-commerce storefront for electronic devices (audio, cameras & storage, computing, smart home, power accessories) | https://coderzrobotics2-spec.github.io/My-Project/ · dedicated repo: https://coderzrobotics2-spec.github.io/NOVA-Electronic-Devices-Ecommerce/ |
 | **Retract** | `retract-app/` | A game discovery + gaming news app with a scroll-to-rip breaking-news ticket experience and an official-source live feed | https://coderzrobotics2-spec.github.io/My-Project/retract/ |
 
 Everything is plain HTML, CSS and JavaScript. **No installs, no build step, no API keys.**
