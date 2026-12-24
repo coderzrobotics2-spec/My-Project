@@ -2,7 +2,8 @@
  * NOVA checkout
  * - renders the cart summary with quantity controls
  * - validates the order form
- * - when the local server has a Stripe test/live key, redirects to Stripe Checkout
+ * - when the local server has a Paystack or Stripe test/live key, redirects to
+ *   that provider's hosted checkout (Paystack for Ghana, Stripe elsewhere)
  * - otherwise falls back to the built-in demo order flow (works on GitHub Pages)
  */
 
@@ -27,8 +28,16 @@
 
   var FREE_SHIPPING = 75;
   var FLAT_SHIPPING = 8;
-  var stripeEnabled = false;
-  var stripeMode = 'test';
+  var provider = 'demo';   // 'paystack' | 'stripe' | 'demo'
+  var payMode = 'test';
+  var ghsRate = 15.5;
+
+  function fmt(usd) {
+    var n = Number(usd) || 0;
+    return provider === 'paystack'
+      ? '₵' + (n * ghsRate).toFixed(2)
+      : money(n);
+  }
 
   var errorEl = document.createElement('p');
   errorEl.id = 'checkoutError';
@@ -74,7 +83,7 @@
           '<button type="button" class="cart-remove" data-co-remove="' + esc(item.key) + '">Remove</button>' +
         '</div>' +
       '</div>' +
-      '<span class="summary-price">' + money((Number(item.price) || 0) * (Number(item.qty) || 0)) + '</span>' +
+      '<span class="summary-price">' + fmt((Number(item.price) || 0) * (Number(item.qty) || 0)) + '</span>' +
     '</article>';
   }
 
@@ -99,19 +108,19 @@
       itemsEl.innerHTML = t.items.map(itemRow).join('');
       photo.wire(itemsEl);
     }
-    if (subtotalEl) subtotalEl.textContent = money(t.subtotal);
-    if (shippingEl) shippingEl.textContent = t.shipping === 0 ? 'Free' : money(t.shipping);
-    if (totalEl) totalEl.textContent = money(t.total);
+    if (subtotalEl) subtotalEl.textContent = fmt(t.subtotal);
+    if (shippingEl) shippingEl.textContent = t.shipping === 0 ? 'Free' : fmt(t.shipping);
+    if (totalEl) totalEl.textContent = fmt(t.total);
     if (submitBtn) {
       submitBtn.disabled = false;
-      submitBtn.textContent = stripeEnabled
-        ? 'Pay securely with Stripe — ' + money(t.total)
-        : 'Place demo order — ' + money(t.total);
+      submitBtn.textContent = provider === 'demo'
+        ? 'Place demo order — ' + fmt(t.total)
+        : 'Pay securely with ' + (provider === 'paystack' ? 'Paystack' : 'Stripe') + ' — ' + fmt(t.total);
     }
     if (shippingNote) {
       shippingNote.textContent = t.shipping === 0
         ? 'Free shipping unlocked.'
-        : 'Add ' + money(FREE_SHIPPING - t.subtotal) + ' more for free shipping.';
+        : 'Add ' + fmt(FREE_SHIPPING - t.subtotal) + ' more for free shipping.';
     }
   }
 
@@ -134,41 +143,49 @@
     return 'NV-' + stamp + rand;
   }
 
-  function applyStripeUI() {
+  function applyPaymentUI() {
     var payTitle = document.querySelector('.pay-box strong');
     var payText = document.querySelector('.pay-box p');
     var note = document.querySelector('.secure-note');
     var payNote = document.getElementById('paymentNote');
-    if (stripeEnabled) {
+    var modeLabel = payMode === 'test' ? ' (test mode)' : '';
+    if (provider === 'paystack') {
+      if (payNote) payNote.textContent = 'Prices shown in GHS (converted at ' + ghsRate + ' GHS/USD). Card details are entered on Paystack’s secure hosted page.';
+      if (payTitle) payTitle.textContent = 'Secure checkout powered by Paystack' + modeLabel;
+      if (payText) payText.textContent = 'Pay with MTN MoMo, Telecel Cash, AirtelTigo, card or bank transfer. No card data is stored here. In test mode use card 4084 0840 8408 4081, CVV 408, any future expiry.';
+      if (note) note.textContent = 'Payments are processed securely by Paystack. Your cart is kept until payment is confirmed.';
+    } else if (provider === 'stripe') {
       if (payNote) payNote.textContent = 'Card details are entered on Stripe’s secure hosted page — never stored here.';
-      if (payTitle) payTitle.textContent = 'Secure checkout powered by Stripe' + (stripeMode === 'test' ? ' (test mode)' : '');
+      if (payTitle) payTitle.textContent = 'Secure checkout powered by Stripe' + modeLabel;
       if (payText) payText.textContent = 'You will be redirected to Stripe to enter your card details. No card data is stored on this site. In test mode use card 4242 4242 4242 4242, any future expiry and any CVC.';
       if (note) note.textContent = 'Payments are processed securely by Stripe. Your cart is kept until payment is confirmed.';
     } else {
-      if (payNote) payNote.textContent = 'Stripe Checkout when enabled by the local server; otherwise a demo order.';
+      if (payNote) payNote.textContent = 'Stripe or Paystack Checkout when enabled by the local server; otherwise a demo order.';
       if (payTitle) payTitle.textContent = 'Secure payment at launch';
-      if (payText) payText.textContent = 'Run the included local server with a Stripe test key to take real (test) payments. In this static demo, placing the order simulates a successful payment so you can test the full flow.';
+      if (payText) payText.textContent = 'Run the included local server with a Paystack test key (Ghana) or Stripe test key to take real (test) payments. In this static demo, placing the order simulates a successful payment so you can test the full flow.';
       if (note) note.textContent = 'Demo order — no payment will be taken.';
     }
     render();
   }
 
-  async function detectStripe() {
+  async function detectPayment() {
     if (!/^https?:$/.test(window.location.protocol)) return;
     try {
       var res = await fetch('/api/config', { cache: 'no-store' });
       if (!res.ok) return;
       var cfg = await res.json();
-      stripeEnabled = !!cfg.stripeEnabled;
-      stripeMode = cfg.mode || 'test';
+      provider = cfg.provider || 'demo';
+      payMode = cfg.mode || 'test';
+      ghsRate = Number(cfg.ghsRate) || 15.5;
     } catch (e) {
-      stripeEnabled = false; // static hosting (e.g. GitHub Pages)
+      provider = 'demo'; // static hosting (e.g. GitHub Pages)
     }
-    applyStripeUI();
+    applyPaymentUI();
   }
 
-  async function startStripeCheckout(order) {
-    setBusy(true, 'Connecting to Stripe…');
+  async function startHostedCheckout(order) {
+    var name = provider === 'paystack' ? 'Paystack' : 'Stripe';
+    setBusy(true, 'Connecting to ' + name + '…');
     try {
       var res = await fetch('/api/create-checkout-session', {
         method: 'POST',
@@ -176,11 +193,11 @@
         body: JSON.stringify(order)
       });
       var data = await res.json().catch(function () { return {}; });
-      if (!res.ok || !data.url) throw new Error(data.error || 'Could not start Stripe Checkout.');
+      if (!res.ok || !data.url) throw new Error(data.error || 'Could not start ' + name + ' Checkout.');
       try { sessionStorage.setItem('nova-last-order', JSON.stringify(order)); } catch (e) {}
       window.location.href = data.url;
     } catch (err) {
-      showError(err.message || 'Stripe Checkout failed. Please try again.');
+      showError(err.message || name + ' Checkout failed. Please try again.');
       setBusy(false);
     }
   }
@@ -222,8 +239,8 @@
         total: t.total
       };
 
-      if (stripeEnabled) {
-        startStripeCheckout(order);
+      if (provider === 'paystack' || provider === 'stripe') {
+        startHostedCheckout(order);
         return;
       }
 
@@ -244,5 +261,5 @@
   }
 
   render();
-  detectStripe();
+  detectPayment();
 })();

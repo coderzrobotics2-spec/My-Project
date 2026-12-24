@@ -1,4 +1,4 @@
-> **This branch (`gh-pages`) is the live site.** For the full repository, both projects and the simplest run instructions, see the root `README.md` on the `main` branch.
+> **This branch (gh-pages) is the live site.** For the full repository, both projects and the simplest run instructions, see the root README.md on the main branch.
 > NOVA live: https://coderzrobotics2-spec.github.io/My-Project/ | Retract live: https://coderzrobotics2-spec.github.io/My-Project/retract/
 
 # NOVA — 3D Storefront Template
@@ -106,8 +106,8 @@ instead). Every other page works directly from disk.
 | `site.js` | Header, mega-menu, search, cart drawer + cart API, skins, forms |
 | `checkout.js` | Checkout cart summary, quantity edits, form validation, Stripe session request / demo submit |
 | `thank-you.js` | Renders the order and verifies `?session_id=` with `/api/order` |
-| `server.js` | Optional zero-dependency Node server: static files + Stripe Checkout API + webhook |
-| `.env.example` | Template for your Stripe test secret key (copy to `.env`, never commit `.env`) |
+| `server.js` | Optional zero-dependency Node server: static files + Paystack/Stripe Checkout API + webhooks |
+| `.env.example` | Template for your Paystack or Stripe test secret key (copy to `.env`, never commit `.env`) |
 | `app.js` | 3D viewer setup, material variants + configurator logic |
 | `styles.css` | All styling, 3D stage, cart/search, content, checkout and responsive rules |
 | `documentation.html` | Buyer documentation |
@@ -148,26 +148,38 @@ instead). Every other page works directly from disk.
   `documentation.html`). The other four models are listed in `MODEL_DEFS` in
   `app.js`; change a `src`, `orbit` or product id there to swap the carousel.
 
-## Stripe Checkout (test mode)
+## Hosted payments (Paystack / Stripe, test mode)
 
 No npm install and no SDK — `server.js` uses Node.js 18+ built-ins and calls the
-Stripe REST API directly.
+Paystack or Stripe REST API directly. Stripe's global availability page lists
+**Ghana as "Extended network" and links to Paystack** (a Stripe company), so
+Ghanaian merchants use Paystack; other countries can use Stripe.
 
-1. Get a test secret key (`sk_test_...`) at <https://dashboard.stripe.com/test/apikeys>.
-2. Copy `.env.example` to `.env` in this folder and set `STRIPE_SECRET_KEY=sk_test_...`.
+### Ghana — Paystack (cards + MTN MoMo, Telecel Cash, AirtelTigo)
+1. Create a free account at <https://dashboard.paystack.com/> and get your
+   **Test Secret Key** (`sk_test_...`) under Settings → API Keys & Webhooks.
+   Test mode needs no registered business and moves no real money.
+2. Copy `.env.example` to `.env` and set `PAYSTACK_SECRET_KEY=sk_test_...`.
    **Keep `.env` out of git** (it is listed in `.gitignore`).
-3. Start the server: `node server.js` (default port 8080; set `PORT` to change).
-4. Open <http://localhost:8080/checkout.html>. The submit button now reads
-   **Pay securely with Stripe** and redirects to Stripe's hosted payment page.
-5. Pay with test card `4242 4242 4242 4242`, any future expiry and any CVC.
-6. Stripe returns to `thank-you.html?session_id=...`; the page calls
-   `/api/order` to verify `payment_status === 'paid'` and shows the confirmation.
-   Orders are stored locally in `orders.json` (git-ignored).
+3. Run `node server.js` and open <http://localhost:8080/checkout.html>.
+   Totals convert from the USD catalogue to **GHS** using `GHS_RATE` (default 15.5,
+   configurable in `.env`), and the button reads **Pay securely with Paystack**.
+4. Pay with test card `4084 0840 8408 4081`, CVV `408`, any future expiry.
+5. Paystack returns to `thank-you.html?reference=...`; the page calls
+   `/api/order` to verify the transaction status and exact amount on the server,
+   then shows "Payment confirmed by Paystack ✓". Orders are stored in
+   `orders.json` (git-ignored).
 
-Optional webhook: set `STRIPE_WEBHOOK_SECRET=whsec_...` and point a Stripe
-webhook to `https://your-domain/api/webhook` to mark orders paid
-server-side (`checkout.session.completed`). Without a key, checkout falls back
-to the built-in demo order flow so static hosting still works.
+### Stripe-supported countries instead
+Set `STRIPE_SECRET_KEY=sk_test_...` in `.env` and pay with test card
+`4242 4242 4242 4242` (any future expiry, any CVC). Verification uses
+`thank-you.html?session_id=...`.
+
+### Optional webhooks
+Set `PAYSTACK_WEBHOOK_SECRET` (`whsec_...`) or `STRIPE_WEBHOOK_SECRET` and point
+the provider's webhook to `https://your-domain/api/webhook` to mark orders paid
+server-side (`charge.success` / `checkout.session.completed`). Without a key,
+checkout falls back to the built-in demo order flow so static hosting works.
 
 > Secret keys must stay on a server — never put `sk_test_` or `sk_live_` in
 > GitHub Pages files or in `products.js`.
@@ -175,7 +187,7 @@ to the built-in demo order flow so static hosting still works.
 ## Publish
 
 - **Static / GitHub Pages:** push the files; checkout runs in demo mode unless
-  you also run `server.js` (or deploy it to a Node host) for Stripe.
+  you also run `server.js` (or deploy it to a Node host) for Paystack/Stripe.
 - **Netlify:** drag the folder onto <https://app.netlify.com/drop>.
 - **Vercel:** `npx vercel .`
 - **GitHub Pages:** push the files, enable Pages in repo settings.
