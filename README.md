@@ -1,3 +1,6 @@
+> **This branch (`gh-pages`) is the live site.** For the full repository, both projects and the simplest run instructions, see the root `README.md` on the `main` branch.
+> NOVA live: https://coderzrobotics2-spec.github.io/My-Project/ · Retract live: https://coderzrobotics2-spec.github.io/My-Project/retract/
+
 # NOVA — 3D Storefront Template
 
 A premium, multi-page storefront for technology objects — audio, cameras and
