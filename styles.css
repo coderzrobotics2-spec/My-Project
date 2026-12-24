@@ -1829,6 +1829,16 @@ body.cart-open { overflow: hidden; }
 .pay-box p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.6; }
 .checkout-submit { width: 100%; justify-content: center; }
 .checkout-submit[disabled] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.checkout-error {
+  margin: 12px 0 0; padding: 12px 14px; border-radius: 12px;
+  background: rgba(220, 38, 38, 0.08); border: 1px solid rgba(220, 38, 38, 0.28);
+  color: #b42318; font-size: 13px; line-height: 1.5;
+}
+.order-status {
+  display: inline-block; margin: 2px 0 12px; padding: 6px 12px;
+  border-radius: 999px; background: rgba(107, 92, 255, 0.09);
+  color: var(--accent-ink); font-size: 12px; font-weight: 700;
+}
 .secure-note {
   display: flex; align-items: center; justify-content: center; gap: 7px;
   font-size: 12px; color: var(--muted); margin-top: 12px;

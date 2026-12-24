@@ -1,5 +1,5 @@
 > **This branch (`gh-pages`) is the live site.** For the full repository, both projects and the simplest run instructions, see the root `README.md` on the `main` branch.
-> NOVA live: https://coderzrobotics2-spec.github.io/My-Project/ · Retract live: https://coderzrobotics2-spec.github.io/My-Project/retract/
+> NOVA live: https://coderzrobotics2-spec.github.io/My-Project/ | Retract live: https://coderzrobotics2-spec.github.io/My-Project/retract/
 
 # NOVA — 3D Storefront Template
 
@@ -33,8 +33,8 @@ shots whenever you're ready.
 | `index.html` | Storefront home: 3D hero, category grid, featured product rail, configurator, reviews, newsletter |
 | `category.html` | Dynamic category listing — filter by type, sort, and search (`?cat=audio`, `?cat=cameras`, etc.) |
 | `product.html` | Dynamic product detail — gallery, finishes, quantity, specs, related products (`?id=nova-one`) |
-| `checkout.html` | Demo checkout — order form, editable cart summary, free-shipping threshold, simulated payment |
-| `thank-you.html` | Order confirmation with order number, items, total and delivery address |
+| `checkout.html` | Checkout — order form, editable cart summary, free-shipping threshold, Stripe Checkout (or demo mode) |
+| `thank-you.html` | Order confirmation with payment verification, order number, items, total and delivery address |
 | `about.html` | Brand story and the criteria behind the collection |
 | `journal.html` | Long-form journal with a feature story and three full articles |
 | `press.html` | Press kit — boilerplate, fast facts, brand assets and contact |
@@ -104,8 +104,10 @@ instead). Every other page works directly from disk.
 | `products.js` | **The catalogue** — categories, products, prices, specs, photos, SVG art |
 | `storefront.js` | Renders featured products, category listings and product pages |
 | `site.js` | Header, mega-menu, search, cart drawer + cart API, skins, forms |
-| `checkout.js` | Checkout cart summary, quantity edits, order validation and demo submit |
-| `thank-you.js` | Renders the demo order stored by `checkout.js` |
+| `checkout.js` | Checkout cart summary, quantity edits, form validation, Stripe session request / demo submit |
+| `thank-you.js` | Renders the order and verifies `?session_id=` with `/api/order` |
+| `server.js` | Optional zero-dependency Node server: static files + Stripe Checkout API + webhook |
+| `.env.example` | Template for your Stripe test secret key (copy to `.env`, never commit `.env`) |
 | `app.js` | 3D viewer setup, material variants + configurator logic |
 | `styles.css` | All styling, 3D stage, cart/search, content, checkout and responsive rules |
 | `documentation.html` | Buyer documentation |
@@ -129,9 +131,10 @@ instead). Every other page works directly from disk.
   the swatch buttons in `index.html`, and the matching material variants in the
   GLB.
 - **Accent:** `styles.css` → `:root { --accent: …; --accent-2: …; }`.
-- **Checkout:** `checkout.html` + `checkout.js` run a complete demo order flow.
-  Replace the submit handler in `checkout.js` with Stripe Checkout, Shopify Buy
-  Button, Lemon Squeezy or Snipcart to take real payments. The cart API
+- **Checkout & Stripe:** `checkout.html` + `checkout.js` work as a demo on static
+  hosting, and switch automatically to Stripe Checkout when served by `server.js`
+  with `STRIPE_SECRET_KEY` set (see "Stripe Checkout" below). Prices are always
+  recalculated on the server from `products.js`. The cart API
   (`window.NOVAStore.items()`, `changeQty()`, `remove()`, `clear()`, `subtotal()`
   and the `nova:cartchange` event) gives an integrator everything they need.
 - **Support & legal copy:** edit the new `.html` pages directly. The policy
@@ -145,8 +148,34 @@ instead). Every other page works directly from disk.
   `documentation.html`). The other four models are listed in `MODEL_DEFS` in
   `app.js`; change a `src`, `orbit` or product id there to swap the carousel.
 
+## Stripe Checkout (test mode)
+
+No npm install and no SDK — `server.js` uses Node.js 18+ built-ins and calls the
+Stripe REST API directly.
+
+1. Get a test secret key (`sk_test_...`) at <https://dashboard.stripe.com/test/apikeys>.
+2. Copy `.env.example` to `.env` in this folder and set `STRIPE_SECRET_KEY=sk_test_...`.
+   **Keep `.env` out of git** (it is listed in `.gitignore`).
+3. Start the server: `node server.js` (default port 8080; set `PORT` to change).
+4. Open <http://localhost:8080/checkout.html>. The submit button now reads
+   **Pay securely with Stripe** and redirects to Stripe's hosted payment page.
+5. Pay with test card `4242 4242 4242 4242`, any future expiry and any CVC.
+6. Stripe returns to `thank-you.html?session_id=...`; the page calls
+   `/api/order` to verify `payment_status === 'paid'` and shows the confirmation.
+   Orders are stored locally in `orders.json` (git-ignored).
+
+Optional webhook: set `STRIPE_WEBHOOK_SECRET=whsec_...` and point a Stripe
+webhook to `https://your-domain/api/webhook` to mark orders paid
+server-side (`checkout.session.completed`). Without a key, checkout falls back
+to the built-in demo order flow so static hosting still works.
+
+> Secret keys must stay on a server — never put `sk_test_` or `sk_live_` in
+> GitHub Pages files or in `products.js`.
+
 ## Publish
 
+- **Static / GitHub Pages:** push the files; checkout runs in demo mode unless
+  you also run `server.js` (or deploy it to a Node host) for Stripe.
 - **Netlify:** drag the folder onto <https://app.netlify.com/drop>.
 - **Vercel:** `npx vercel .`
 - **GitHub Pages:** push the files, enable Pages in repo settings.

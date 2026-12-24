@@ -1,6 +1,7 @@
 /**
  * NOVA order confirmation
- * Reads the demo order written by checkout.js from sessionStorage.
+ * - demo mode: reads the order written by checkout.js from sessionStorage
+ * - Stripe mode: verifies ?session_id=... with /api/order and shows payment status
  */
 
 (function () {
@@ -17,6 +18,7 @@
   }
 
   var params = new URLSearchParams(window.location.search);
+  var sessionId = params.get('session_id') || '';
   var order = null;
   try {
     order = JSON.parse(sessionStorage.getItem('nova-last-order') || 'null');
@@ -24,57 +26,78 @@
     order = null;
   }
 
-  var number = (order && order.number) || params.get('order');
-  var numberEl = document.getElementById('orderNumber');
-  if (numberEl) numberEl.textContent = number || 'Pending';
+  var statusEl = document.getElementById('orderStatus');
+  if (sessionId && statusEl) statusEl.textContent = 'Verifying your payment…';
 
-  var emailEl = document.getElementById('orderEmail');
-  if (emailEl) {
-    if (order && order.email) {
-      emailEl.textContent = order.email;
-    } else {
-      emailEl.textContent = 'your inbox';
+  var footnote = document.getElementById('orderFootnote');
+
+  function renderOrder(data, badge) {
+    if (!data) return;
+    if (footnote) {
+      footnote.textContent = data.paymentStatus === 'paid'
+        ? 'Payment confirmed by Stripe. A receipt is sent by Stripe to your email address.'
+        : 'Demo order. No payment was taken and no email was sent.';
+    }
+    var number = data.number || params.get('order') || 'Pending';
+    var numberEl = document.getElementById('orderNumber');
+    if (numberEl) numberEl.textContent = number;
+    if (statusEl) statusEl.textContent = badge || '';
+
+    var emailEl = document.getElementById('orderEmail');
+    if (emailEl) emailEl.textContent = (data.email || 'your inbox');
+
+    var details = document.getElementById('orderDetails');
+    if (details) details.hidden = false;
+
+    var itemsEl = document.getElementById('orderItems');
+    if (itemsEl && Array.isArray(data.items)) {
+      itemsEl.innerHTML = data.items.map(function (item) {
+        return '<article class="summary-item">' +
+          '<span class="summary-thumb">' + photo.tag({ image: item.image }) + art(item.art) + '</span>' +
+          '<div>' +
+            '<div class="summary-name">' + esc(item.name) + '</div>' +
+            (item.meta ? '<div class="summary-meta">' + esc(item.meta) + '</div>' : '') +
+            '<div class="summary-meta">Qty ' + (Number(item.qty) || 0) + '</div>' +
+          '</div>' +
+          '<span class="summary-price">' + money((Number(item.price) || 0) * (Number(item.qty) || 0)) + '</span>' +
+        '</article>';
+      }).join('');
+      photo.wire(itemsEl);
+    }
+
+    var subtotalEl = document.getElementById('orderSubtotal');
+    var shippingEl = document.getElementById('orderShipping');
+    var totalEl = document.getElementById('orderTotal');
+    if (subtotalEl) subtotalEl.textContent = money(data.subtotal);
+    if (shippingEl) shippingEl.textContent = data.shipping === 0 ? 'Free' : money(data.shipping);
+    if (totalEl) totalEl.textContent = money(data.total);
+
+    var shipEl = document.getElementById('orderShipTo');
+    if (shipEl) {
+      var lines = [
+        [data.firstName, data.lastName].filter(Boolean).join(' '),
+        data.address,
+        data.address2,
+        [data.city, data.region].filter(Boolean).join(', ') + (data.postcode ? ' ' + data.postcode : ''),
+        data.country
+      ].filter(Boolean);
+      shipEl.innerHTML = lines.length ? lines.map(esc).join('<br />') : esc(data.addressLine || 'See Stripe receipt for delivery details.');
     }
   }
 
-  var details = document.getElementById('orderDetails');
-  if (!order) {
-    if (details) details.hidden = true;
-    return;
-  }
+  renderOrder(order, sessionId ? '' : 'Demo order — no payment was taken.');
 
-  var itemsEl = document.getElementById('orderItems');
-  if (itemsEl) {
-    itemsEl.innerHTML = order.items.map(function (item) {
-      return '<article class="summary-item">' +
-        '<span class="summary-thumb">' + photo.tag({ image: item.image }) + art(item.art) + '</span>' +
-        '<div>' +
-          '<div class="summary-name">' + esc(item.name) + '</div>' +
-          (item.meta ? '<div class="summary-meta">' + esc(item.meta) + '</div>' : '') +
-          '<div class="summary-meta">Qty ' + (Number(item.qty) || 0) + '</div>' +
-        '</div>' +
-        '<span class="summary-price">' + money((Number(item.price) || 0) * (Number(item.qty) || 0)) + '</span>' +
-      '</article>';
-    }).join('');
-    photo.wire(itemsEl);
-  }
-
-  var subtotalEl = document.getElementById('orderSubtotal');
-  var shippingEl = document.getElementById('orderShipping');
-  var totalEl = document.getElementById('orderTotal');
-  if (subtotalEl) subtotalEl.textContent = money(order.subtotal);
-  if (shippingEl) shippingEl.textContent = order.shipping === 0 ? 'Free' : money(order.shipping);
-  if (totalEl) totalEl.textContent = money(order.total);
-
-  var shipEl = document.getElementById('orderShipTo');
-  if (shipEl) {
-    var lines = [
-      order.firstName + ' ' + order.lastName,
-      order.address,
-      order.address2,
-      order.city + (order.region ? ', ' + order.region : '') + ' ' + order.postcode,
-      order.country
-    ].filter(Boolean);
-    shipEl.innerHTML = lines.map(esc).join('<br />');
+  if (sessionId && /^https?:$/.test(window.location.protocol)) {
+    fetch('/api/order?session_id=' + encodeURIComponent(sessionId), { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        if (!data || !data.order) throw new Error('Order not found');
+        renderOrder(data.order, data.paid ? 'Payment confirmed by Stripe ✓' : 'Payment pending — check Stripe for status.');
+        if (data.paid && window.NOVAStore) window.NOVAStore.clear();
+      })
+      .catch(function (err) {
+        if (statusEl) statusEl.textContent = 'Could not verify payment automatically. Check your Stripe receipt.';
+        console.warn('Order verification failed:', err);
+      });
   }
 })();
