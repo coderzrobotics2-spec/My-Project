@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T12:07:57Z",
+  "updatedAt": "2026-12-24T20:27:54Z",
   "sourceCount": 8,
   "itemCount": 120,
   "items": [
@@ -85,6 +85,35 @@
       "facts": {
         "Source type": "Official Steam feed",
         "AppID": "553850",
+        "Posted": "2026-12-23",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "steam-marathon-e4524c4b8771",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Bungie: Отношение игроков к Marathon меняется в лучшую сторону",
+      "deck": "Bungie считает, что ей удалось добиться существенного прогресса в укреплении позиций Marathon . После выхода декабрьского обновления показатели удовлетворённости игроков, оценки…",
+      "source": "Bungie / Marathon",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1852363463759279",
+      "date": "2026-12-23",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Bungie считает, что ей удалось добиться существенного прогресса в укреплении позиций Marathon . После выхода декабрьского обновления показатели удовлетворённости игроков, оценки увлекательности геймплея и готовности аудитории рекомендовать шутер друзьям достигли самых высоких значений с марта 2026 года, превзойдя даже…",
+        "Official post from Bungie / Marathon. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "3065800",
         "Posted": "2026-12-23",
         "Link": "steamstore-a.akamaihd.net"
       }
@@ -3334,35 +3363,6 @@
         "Source type": "Official Steam feed",
         "AppID": "1145350",
         "Posted": "2026-06-04",
-        "Link": "steamstore-a.akamaihd.net"
-      }
-    },
-    {
-      "id": "steam-hades-2-bf932fe7325b",
-      "type": "news",
-      "typeLabel": "Official news",
-      "breaking": true,
-      "featured": false,
-      "title": "Post-Launch Patch 2 - Hotfix 3",
-      "deck": "· Dream Dives: Hermes now will deliver any not-yet-delivered Shrine of Hermes items before the final Encounter · Dream Dives: Fixed cases where you could get more than one of the…",
-      "source": "Supergiant Games",
-      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1834602721185826",
-      "date": "2026-06-03",
-      "readTime": "Official link",
-      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&h=900&q=80",
-      "tags": [
-        "Official",
-        "Steam",
-        "Developer update"
-      ],
-      "body": [
-        "· Dream Dives: Hermes now will deliver any not-yet-delivered Shrine of Hermes items before the final Encounter · Dream Dives: Fixed cases where you could get more than one of the same Boon of Hades after equipping Jeweled Pom (Hades & Persephone) · Dream Dives: Fixed cases where you could miss rewards from effects…",
-        "Official post from Supergiant Games. Open the source link for the full details."
-      ],
-      "facts": {
-        "Source type": "Official Steam feed",
-        "AppID": "1145350",
-        "Posted": "2026-06-03",
         "Link": "steamstore-a.akamaihd.net"
       }
     }
