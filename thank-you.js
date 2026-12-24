@@ -11,7 +11,7 @@
   var money = window.NOVA_MONEY || function (n) { return '$' + Number(n || 0); };
   var art = window.NOVA_ART || function () { return ''; };
   var photo = window.NOVA_PHOTO || { tag: function () { return ''; }, wire: function () {} };
-  var ghsRate = 15.5;
+  var ghsRate = 12.04;
 
   function esc(value) {
     return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) {
