@@ -30,7 +30,7 @@
   var FLAT_SHIPPING = 8;
   var provider = 'demo';   // 'paystack' | 'stripe' | 'demo'
   var payMode = 'test';
-  var ghsRate = 15.5;
+  var ghsRate = 12.04;
 
   function fmt(usd) {
     var n = Number(usd) || 0;
@@ -176,7 +176,7 @@
       var cfg = await res.json();
       provider = cfg.provider || 'demo';
       payMode = cfg.mode || 'test';
-      ghsRate = Number(cfg.ghsRate) || 15.5;
+      ghsRate = Number(cfg.ghsRate) || 12.04;
     } catch (e) {
       provider = 'demo'; // static hosting (e.g. GitHub Pages)
     }

@@ -36,7 +36,7 @@ const STRIPE_KEY = (process.env.STRIPE_SECRET_KEY || '').trim();
 const PAYSTACK_KEY = (process.env.PAYSTACK_SECRET_KEY || '').trim();
 const STRIPE_WEBHOOK_SECRET = (process.env.STRIPE_WEBHOOK_SECRET || '').trim();
 const PAYSTACK_WEBHOOK_SECRET = (process.env.PAYSTACK_WEBHOOK_SECRET || '').trim();
-const GHS_RATE = Number(process.env.GHS_RATE) || 15.5; // GHS per 1 USD, for Paystack in Ghana
+const GHS_RATE = Number(process.env.GHS_RATE) || 12.04; // GHS per 1 USD (BoG 24 Dec 2026 selling rate)
 const STRIPE_API = 'https://api.stripe.com/v1';
 const PAYSTACK_API = 'https://api.paystack.co';
 

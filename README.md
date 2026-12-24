@@ -41,9 +41,13 @@ Stripe's global availability page lists **Ghana as "Extended network" and direct
 **Ghana (and Nigeria, Kenya, South Africa) — Paystack:**
 1. Create a free account at https://dashboard.paystack.com/ and copy your **test secret key** (`sk_test_...`) from Settings → API Keys & Webhooks.
 2. In `nova-3d-product-template/`, copy `.env.example` to `.env` and set `PAYSTACK_SECRET_KEY=sk_test_...`. **Never commit `.env`.**
-3. Run `node server.js`, open http://localhost:8080/checkout.html — totals convert from USD to **GHS** (rate `GHS_RATE`, default 15.5) and the button becomes **"Pay securely with Paystack"**.
-4. Pay with MTN MoMo / card in Paystack's hosted page. Test card: `4084 0840 8408 4081`, CVV `408`, any future expiry.
-5. Paystack redirects to `thank-you.html?reference=...`, which calls `/api/order` to verify the transaction on the server and shows "Payment confirmed by Paystack ✓".
+3. Run `node server.js`, open http://localhost:8080/checkout.html — totals convert from USD to **GHS** (`GHS_RATE=12.04`, the Bank of Ghana USD selling rate on 24 Dec 2026; change it in `.env` anytime) and the button becomes **"Pay securely with Paystack"**.
+4. Pay with MTN MoMo / card on Paystack's hosted page (test details below).
+5. Paystack redirects to `thank-you.html?reference=...`, which calls `/api/order` to verify the transaction and exact amount on the server and shows "Payment confirmed by Paystack ✓".
+
+**Paystack test-mode walkthroughs (no real money moves):**
+- **MTN MoMo (recommended for Ghana):** choose **Mobile Money** → select **MTN** → enter Paystack's published test number **055 123 498 7** → **Confirm**. No PIN or OTP is required in test mode; Paystack approves it automatically and redirects back to the confirmation page.
+- **Card:** choose **Card** → `4084 0840 8408 4081`, CVV `408`, any future expiry.
 
 **Stripe-supported countries instead:**
 Set `STRIPE_SECRET_KEY=sk_test_...` in `.env` and use test card `4242 4242 4242 4242` (any future expiry, any CVC). The flow redirects to `thank-you.html?session_id=...` and verifies with Stripe.

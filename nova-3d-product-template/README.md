@@ -159,9 +159,13 @@ Ghanaian merchants use Paystack; other countries can use Stripe.
 2. Copy `.env.example` to `.env` and set `PAYSTACK_SECRET_KEY=sk_test_...`.
    **Keep `.env` out of git** (it is listed in `.gitignore`).
 3. Run `node server.js` and open <http://localhost:8080/checkout.html>.
-   Totals convert from the USD catalogue to **GHS** using `GHS_RATE` (default 15.5,
-   configurable in `.env`), and the button reads **Pay securely with Paystack**.
-4. Pay with test card `4084 0840 8408 4081`, CVV `408`, any future expiry.
+   Totals convert from the USD catalogue to **GHS** using `GHS_RATE` (default 12.04,
+   the Bank of Ghana USD selling rate on 24 Dec 2026; change it in `.env` anytime),
+   and the button reads **Pay securely with Paystack**.
+4. Pay in test mode using either method:
+   - **MTN MoMo:** select **Mobile Money** → **MTN** → enter Paystack's test
+     number `055 123 498 7` → **Confirm**. No PIN or OTP is needed in test mode.
+   - **Card:** `4084 0840 8408 4081`, CVV `408`, any future expiry.
 5. Paystack returns to `thank-you.html?reference=...`; the page calls
    `/api/order` to verify the transaction status and exact amount on the server,
    then shows "Payment confirmed by Paystack ✓". Orders are stored in
