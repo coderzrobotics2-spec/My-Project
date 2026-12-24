@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NOVA — a considered collection of audio, camera, computing, smart-home, and power objects. Shop the collection or configure the flagship NOVA One in 3D." />
+  <title>NOVA — Objects of intention</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NOVA — Objects of intention" />
+  <meta property="og:description" content="A considered collection of technology objects. Shop by category or configure the flagship in 3D." />
+  <meta property="og:image" content="assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="NOVA — Objects of intention" />
+  <meta name="twitter:description" content="A considered collection of technology objects. Shop by category or configure the flagship in 3D." />
+  <meta name="twitter:image" content="assets/og-image.png" />
+  <meta name="theme-color" content="#f4f4f2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['DM Sans', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Manrope', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            ink: '#0a0a0c',
+            canvas: '#f4f4f2',
+            accent: '#6b5cff',
+          },
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="font-sans bg-canvas text-slate-800 antialiased overflow-x-hidden">
+
+  <!-- Ambient background -->
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+  </div>
+
+  <!-- Announcement bar -->
+  <div class="announce">
+    <span class="announce-dot"></span>
+    Free worldwide shipping over $75 — 30-day returns — new objects monthly.
+  </div>
+
+  <!-- Header -->
+  <header class="site-header sticky top-0 z-50">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index.html" class="brand" aria-label="NOVA — home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="novaGradHead" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6b5cff"/><stop offset="100%" stop-color="#3ad6c3"/></linearGradient></defs><path d="M12 2 3 20h4l5-10 5 10h4L12 2z" fill="url(#novaGradHead)"/></svg>
+        </span>
+        NOVA
+      </a>
+
+      <div class="hidden lg:flex items-center gap-7 text-sm text-slate-600">
+        <div class="has-mega">
+          <button type="button" class="nav-link nav-trigger" id="megaTrigger" aria-expanded="false" aria-controls="megaMenu">
+            Shop
+            <svg class="nav-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="mega" id="megaMenu">
+            <div class="mega-grid">
+              <div class="mega-col">
+                <p class="mega-head">Shop by category</p>
+                <a class="mega-link" href="category.html?cat=audio">Audio <small data-cat-count="audio"></small></a>
+                <a class="mega-link" href="category.html?cat=cameras">Cameras &amp; Storage <small data-cat-count="cameras"></small></a>
+                <a class="mega-link" href="category.html?cat=computing">Computing <small data-cat-count="computing"></small></a>
+                <a class="mega-link" href="category.html?cat=smart-home">Smart Home <small data-cat-count="smart-home"></small></a>
+                <a class="mega-link" href="category.html?cat=accessories">Power &amp; Accessories <small data-cat-count="accessories"></small></a>
+              </div>
+              <div class="mega-col">
+                <p class="mega-head">Popular right now</p>
+                <a class="mega-link" href="product.html?id=nova-one">NOVA One <small>$349</small></a>
+                <a class="mega-link" href="product.html?id=nova-frame-x1">NOVA Frame X1 <small>$1,299</small></a>
+                <a class="mega-link" href="product.html?id=nova-pro-sd-256">NOVA Pro SD 256GB <small>$89</small></a>
+                <a class="mega-link" href="product.html?id=nova-keys-75">NOVA Keys 75 <small>$149</small></a>
+                <a class="mega-link" href="category.html?cat=all">All products <small>21</small></a>
+              </div>
+              <a class="mega-feature" href="product.html?id=nova-one">
+                <span class="mega-feature-art" data-art="headphones"></span>
+                <small>Flagship</small>
+                <strong>NOVA One</strong>
+                <em>Configure in 3D →</em>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a class="nav-link" href="category.html?cat=audio">Audio</a>
+        <a class="nav-link" href="category.html?cat=cameras">Cameras</a>
+        <a class="nav-link" href="category.html?cat=computing">Computing</a>
+        <a class="nav-link" href="index.html#configurator">Configurator</a>
+      </div>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search products" aria-expanded="false">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn cart-btn" id="cartToggle" aria-label="Open cart">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count is-empty" data-cart-count>0</span>
+        </button>
+        <button id="menuToggle" class="icon-btn lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu lg:hidden">
+      <div class="px-5 pb-6 pt-2 flex flex-col text-sm text-slate-700">
+        <a class="mobile-cat-link" href="category.html?cat=audio">Audio <small data-cat-count="audio"></small></a>
+        <a class="mobile-cat-link" href="category.html?cat=cameras">Cameras &amp; Storage <small data-cat-count="cameras"></small></a>
+        <a class="mobile-cat-link" href="category.html?cat=computing">Computing <small data-cat-count="computing"></small></a>
+        <a class="mobile-cat-link" href="category.html?cat=smart-home">Smart Home <small data-cat-count="smart-home"></small></a>
+        <a class="mobile-cat-link" href="category.html?cat=accessories">Power &amp; Accessories <small data-cat-count="accessories"></small></a>
+        <a class="mobile-cat-link" href="index.html#configurator">Configurator <small>3D</small></a>
+        <a href="category.html?cat=all" class="btn-dark text-sm justify-center mt-4">Shop the collection</a>
+        <div class="mobile-secondary">
+          <a href="about.html">Our story</a>
+          <a href="journal.html">Journal</a>
+          <a href="contact.html">Support</a>
+          <a href="checkout.html">Checkout</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="top" class="relative pt-10 sm:pt-16 pb-10 sm:pb-14">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-4 items-center">
+          <div class="max-w-xl">
+            <p class="eyebrow reveal"><span class="eyebrow-dot"></span> The NOVA collection</p>
+            <h1 class="mt-6 font-display text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.02] reveal">
+              Objects of<br><span class="text-gradient italic">intention.</span>
+            </h1>
+            <p class="mt-6 text-lg text-slate-600 leading-relaxed max-w-md reveal">
+              Audio, cameras, computing, and home — a short list of objects chosen for how they work and how they feel. Start with the flagship, configured in 3D.
+            </p>
+            <div class="mt-9 flex flex-wrap items-center gap-4 reveal">
+              <a href="category.html?cat=all" class="btn-dark">
+                Shop the collection
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a href="#configurator" class="btn-ghost">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg>
+                Configure NOVA One
+              </a>
+            </div>
+            <div class="mt-10 flex flex-wrap items-center gap-x-7 gap-y-3 text-sm text-slate-500 reveal">
+              <span class="flex items-center gap-2"><svg class="text-emerald-600" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m5 12 4 4 10-9"/></svg> Free worldwide shipping</span>
+              <span class="flex items-center gap-2"><svg class="text-emerald-600" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m5 12 4 4 10-9"/></svg> 30-day returns</span>
+            </div>
+          </div>
+
+          <!-- 3D product viewer -->
+          <div class="product-stage reveal" id="heroStage">
+            <div class="stage-halo" aria-hidden="true"></div>
+            <div class="product-3d-model" id="heroModel">
+              <model-viewer
+                id="heroViewer"
+                class="mv-product"
+                src="assets/models/nova-one.glb"
+                alt="Interactive 3D model of NOVA One over-ear headphones in Midnight with Bronze hardware. Drag to rotate."
+                variant-name="Midnight / Bronze"
+                camera-controls
+                auto-rotate
+                rotation-per-second="16deg"
+                camera-orbit="18deg 76deg auto"
+                environment-image="neutral"
+                shadow-intensity="1"
+                exposure="1"
+                interaction-prompt="none"
+                touch-action="pan-y"
+                loading="lazy"></model-viewer>
+              <div class="product-3d mv-fallback" id="product3d" role="img" aria-label="NOVA One over-ear headphones in Midnight finish. Drag to rotate.">
+                <div class="product-rotator" id="productRotator">
+                  <div class="product-shape">
+                    <span class="hp-band"></span>
+                    <span class="hp-cup hp-cup-left"><span class="hp-accent"></span></span>
+                    <span class="hp-cup hp-cup-right"><span class="hp-accent"></span></span>
+                  </div>
+                </div>
+                <div class="product-shadow" aria-hidden="true"></div>
+              </div>
+            </div>
+            <a href="product.html?id=nova-one" class="hero-product-chip">
+              <span>
+                <small>Flagship</small>
+                <strong>NOVA One</strong>
+              </span>
+              <span class="hero-chip-price">from $349</span>
+            </a>
+            <div class="stage-hint" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 7a8 8 0 1 1-2 9"/><path d="M4 4v5h5"/></svg>
+              Drag to rotate · scroll to zoom
+            </div>
+            <div class="stage-badge">
+              <span class="stage-badge-dot"></span>
+              360° view
+            </div>
+          </div>
+        </div>
+
+        <!-- Proof strip -->
+        <div class="proof-strip mt-14 sm:mt-20 reveal">
+          <div class="proof-item"><span class="proof-value">4.9<span>/5</span></span><span class="proof-label">from 2,800+ reviews</span></div>
+          <div class="proof-divider"></div>
+          <div class="proof-item"><span class="proof-value">12k+</span><span class="proof-label">objects shipped</span></div>
+          <div class="proof-divider"></div>
+          <div class="proof-item"><span class="proof-value">30<span>day</span></span><span class="proof-label">risk-free trial</span></div>
+          <div class="proof-divider"></div>
+          <div class="proof-item"><span class="proof-value">5</span><span class="proof-label">considered categories</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section id="categories" class="section-pad">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="section-head-row reveal">
+          <div class="max-w-xl">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> The collection</p>
+            <h2 class="mt-5 font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+              Shop by <span class="text-gradient italic">category.</span>
+            </h2>
+            <p class="mt-4 text-slate-600 text-lg leading-relaxed">Five tight edits, not an endless aisle. Every object has a reason to be here.</p>
+          </div>
+          <a class="section-link" href="category.html?cat=all">View all 21 products <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="category-grid reveal">
+          <a class="category-card cat-3 tone-violet" href="category.html?cat=audio">
+            <span class="category-count" data-cat-count="audio">4 products</span>
+            <span class="category-art" data-art="headphones" aria-hidden="true"></span>
+            <span class="category-splash" aria-hidden="true">
+              <img src="assets/category/category-audio.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+              <img src="assets/products/nova-one.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+              <img src="assets/products/nova-buds-pro.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+            </span>
+            <span class="category-body">
+              <span class="category-name">Audio</span>
+              <span class="category-desc">Headphones, earbuds, and speakers tuned for detail — not volume.</span>
+            </span>
+            <span class="category-arrow">Shop audio →</span>
+          </a>
+
+          <a class="category-card cat-3 tone-amber" href="category.html?cat=cameras">
+            <span class="category-count" data-cat-count="cameras">5 products</span>
+            <span class="category-art" data-art="camera" aria-hidden="true"></span>
+            <span class="category-splash" aria-hidden="true">
+              <img src="assets/category/category-cameras.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+              <img src="assets/products/nova-frame-x1.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+              <img src="assets/products/nova-lens-35.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+            </span>
+            <span class="category-body">
+              <span class="category-name">Cameras &amp; Storage</span>
+              <span class="category-desc">Cameras, lenses, and memory for people who can’t lose a shot.</span>
+            </span>
+            <span class="category-arrow">Shop cameras →</span>
+          </a>
+
+          <a class="category-card cat-2 tone-blue" href="category.html?cat=computing">
+            <span class="category-count" data-cat-count="computing">4 products</span>
+            <span class="category-art" data-art="keyboard" aria-hidden="true"></span>
+            <span class="category-splash" aria-hidden="true">
+              <img src="assets/category/category-computing.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+              <img src="assets/products/nova-keys-75.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+              <img src="assets/products/nova-glide.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+            </span>
+            <span class="category-body">
+              <span class="category-name">Computing</span>
+              <span class="category-desc">Keyboards, displays, and machines that disappear into the work.</span>
+            </span>
+            <span class="category-arrow">Shop computing →</span>
+          </a>
+
+          <a class="category-card cat-2 tone-green" href="category.html?cat=smart-home">
+            <span class="category-count" data-cat-count="smart-home">3 products</span>
+            <span class="category-art" data-art="lamp" aria-hidden="true"></span>
+            <span class="category-splash" aria-hidden="true">
+              <img src="assets/category/category-smart-home.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+              <img src="assets/products/nova-glow.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+              <img src="assets/products/nova-sense.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+            </span>
+            <span class="category-body">
+              <span class="category-name">Smart Home</span>
+              <span class="category-desc">Lighting, sensors, and hubs that make the room work without asking.</span>
+            </span>
+            <span class="category-arrow">Shop smart home →</span>
+          </a>
+
+          <a class="category-card cat-2 tone-rose" href="category.html?cat=accessories">
+            <span class="category-count" data-cat-count="accessories">4 products</span>
+            <span class="category-art" data-art="charger" aria-hidden="true"></span>
+            <span class="category-splash" aria-hidden="true">
+              <img src="assets/category/category-power.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+              <img src="assets/products/nova-charge-100.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+              <img src="assets/products/nova-dock-8.webp" alt="" width="120" height="120" loading="lazy" decoding="async" />
+            </span>
+            <span class="category-body">
+              <span class="category-name">Power &amp; Accessories</span>
+              <span class="category-desc">Chargers, cables, docks, and bags that keep the big things running.</span>
+            </span>
+            <span class="category-arrow">Shop accessories →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="section-pad pt-0">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="section-head-row reveal">
+          <div class="max-w-xl">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Most wanted</p>
+            <h2 class="mt-5 font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+              The <span class="text-gradient italic">shortlist.</span>
+            </h2>
+            <p class="mt-4 text-slate-600 text-lg leading-relaxed">Two objects from every category, one rail. Slide through the edit.</p>
+          </div>
+          <a class="section-link" href="category.html?cat=all">Shop all products <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="rail-shell reveal">
+          <button class="rail-btn rail-prev" type="button" aria-label="Previous products" data-rail-prev="featuredGrid">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+          </button>
+          <div class="product-grid product-rail" id="featuredGrid" tabindex="0" role="region" aria-label="Product shortlist"></div>
+          <button class="rail-btn rail-next" type="button" aria-label="Next products" data-rail-next="featuredGrid">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONFIGURATOR -->
+    <section id="configurator" class="section-pad">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mx-auto text-center reveal">
+          <p class="eyebrow eyebrow-center"><span class="eyebrow-dot"></span> Make it yours</p>
+          <h2 class="mt-5 font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+            Configure the <span class="text-gradient italic">flagship.</span>
+          </h2>
+          <p class="mt-5 text-slate-600 text-lg leading-relaxed">Choose a finish, pick your hardware, and watch NOVA One update in real time — or use the arrows to preview every 3D model in the collection.</p>
+        </div>
+
+        <div class="config-grid mt-14">
+          <!-- Viewer left -->
+          <div class="config-viewer reveal" id="modelStage">
+            <button class="model-nav model-prev" type="button" id="modelPrev" aria-label="Previous 3D model">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+            </button>
+            <div class="config-viewer-inner">
+              <div class="config-halo" aria-hidden="true"></div>
+              <div class="product-3d-model product-3d-config" id="configModel">
+                <model-viewer
+                  id="configViewer"
+                  class="mv-product"
+                  src="assets/models/nova-one.glb"
+                  alt="Live 3D preview of your configured NOVA One headphones. Drag to rotate."
+                  variant-name="Midnight / Bronze"
+                  camera-controls
+                  auto-rotate
+                  rotation-per-second="14deg"
+                  camera-orbit="18deg 76deg auto"
+                  environment-image="neutral"
+                  shadow-intensity="1"
+                  exposure="1"
+                  interaction-prompt="none"
+                  touch-action="pan-y"
+                  loading="lazy"></model-viewer>
+                <div class="product-3d mv-fallback" id="config3d" role="img" aria-label="Live preview of your configured NOVA One headphones">
+                  <div class="product-rotator" id="configRotator">
+                    <div class="product-shape">
+                      <span class="hp-band"></span>
+                      <span class="hp-cup hp-cup-left"><span class="hp-accent"></span></span>
+                      <span class="hp-cup hp-cup-right"><span class="hp-accent"></span></span>
+                    </div>
+                  </div>
+                  <img class="model-fallback-img" id="configFallbackImg" alt="" aria-hidden="true" />
+                </div>
+              </div>
+              <div class="config-view-label"><span class="view-dot"></span> <span id="configViewText">Live 3D · NOVA One</span></div>
+              <div class="model-count" id="modelCount">01 / 05</div>
+              <div class="model-dots" id="modelDots" role="group" aria-label="Choose a 3D model"></div>
+            </div>
+            <button class="model-nav model-next" type="button" id="modelNext" aria-label="Next 3D model">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
+            </button>
+          </div>
+
+          <!-- Controls right -->
+          <div class="config-controls reveal">
+            <div class="config-head">
+              <div>
+                <p class="config-kicker" id="configKicker">Your configuration</p>
+                <h3 class="config-title"><span id="configTitleName">NOVA One</span><span id="configTitleDetail"> — <span id="configName">Midnight</span></span></h3>
+              </div>
+              <div class="config-price" id="configPrice">$349</div>
+            </div>
+
+            <div id="headphoneControls">
+            <!-- Finish -->
+            <div class="config-group">
+              <div class="config-group-head">
+                <span class="config-label">Finish</span>
+                <span class="config-value" id="finishLabel">Midnight</span>
+              </div>
+              <div class="option-rail">
+                <button class="option-nav" type="button" id="finishPrev" aria-label="Previous finish">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+                </button>
+                <div class="swatches" role="radiogroup" aria-label="Choose finish">
+                  <button class="swatch active" data-finish="Midnight" data-color1="#1c1d24" data-color2="#343746" data-name="Midnight" role="radio" aria-checked="true" aria-label="Midnight"><span style="background:#1c1d24"></span></button>
+                  <button class="swatch" data-finish="Silver" data-color1="#c9ccd4" data-color2="#eef0f4" data-name="Silver" role="radio" aria-checked="false" aria-label="Silver"><span style="background:#c9ccd4"></span></button>
+                  <button class="swatch" data-finish="Sand" data-color1="#c8ac8e" data-color2="#e8d5bd" data-name="Sand" role="radio" aria-checked="false" aria-label="Sand"><span style="background:#c8ac8e"></span></button>
+                  <button class="swatch" data-finish="Forest" data-color1="#315343" data-color2="#4e7764" data-name="Forest" role="radio" aria-checked="false" aria-label="Forest"><span style="background:#315343"></span></button>
+                </div>
+                <button class="option-nav" type="button" id="finishNext" aria-label="Next finish">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Hardware accent -->
+            <div class="config-group">
+              <div class="config-group-head">
+                <span class="config-label">Hardware</span>
+                <span class="config-value" id="accentLabel">Bronze</span>
+              </div>
+              <div class="option-rail">
+                <button class="option-nav" type="button" id="accentPrev" aria-label="Previous hardware accent">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg>
+                </button>
+                <div class="accent-options" role="radiogroup" aria-label="Choose hardware accent">
+                  <button class="accent-option active" data-accent="Bronze" data-color="#b07d4f" role="radio" aria-checked="true">
+                    <span class="accent-dot" style="background:#b07d4f"></span> Bronze
+                  </button>
+                  <button class="accent-option" data-accent="Graphite" data-color="#3a3d44" role="radio" aria-checked="false">
+                    <span class="accent-dot" style="background:#3a3d44"></span> Graphite
+                  </button>
+                  <button class="accent-option" data-accent="Steel" data-color="#b9bec6" role="radio" aria-checked="false">
+                    <span class="accent-dot" style="background:#b9bec6"></span> Steel
+                  </button>
+                </div>
+                <button class="option-nav" type="button" id="accentNext" aria-label="Next hardware accent">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- engraving -->
+            <div class="config-group">
+              <div class="config-group-head">
+                <label class="config-label" for="engraving">Engraving</label>
+                <span class="config-value" id="engraveCount">0/12</span>
+              </div>
+              <input id="engraving" class="engrave-input" maxlength="12" placeholder="Add a name (optional)" autocomplete="off" />
+              <p class="config-help">Laser-etched on the back. Adds $20.</p>
+            </div>
+
+            <div class="config-summary">
+              <div class="summary-line"><span>NOVA One base</span><span>$349</span></div>
+              <div class="summary-line"><span>Engraving</span><span id="engravePrice">$0</span></div>
+              <div class="summary-line summary-total"><span>Total</span><span id="totalPrice">$349</span></div>
+            </div>
+
+            <button class="btn-dark btn-cart" id="addToCart">
+              Add to cart — <span id="cartPrice">$349</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <p class="config-foot">Ships in 2–3 weeks. Free worldwide delivery.</p>
+            <div id="cartToast" class="cart-toast" role="status" aria-live="polite">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4 10-9"/></svg>
+              Added to cart — <span id="toastDetail">NOVA One · Midnight</span>
+              <button type="button" class="cart-toast-link" data-open-cart>View cart</button>
+            </div>
+            </div><!-- /headphone controls -->
+
+            <div class="model-panel" id="modelPanel" hidden>
+              <p class="model-panel-cat" id="modelPanelCat">Cameras &amp; Storage · Cameras</p>
+              <p class="model-panel-blurb" id="modelPanelBlurb"></p>
+              <div class="model-panel-specs" id="modelPanelSpecs"></div>
+              <div class="model-panel-price"><span>Standard finish</span><strong id="modelPanelPrice">$0</strong></div>
+              <button class="btn-dark btn-cart" id="modelAddToCart">
+                Add to cart — <span id="modelCartPrice">$0</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+              <div class="model-panel-links">
+                <a class="btn-ghost btn-sm" id="modelDetailLink" href="product.html?id=nova-frame-x1">View full details</a>
+                <button class="model-back" type="button" id="modelBack">Configure NOVA One instead</button>
+              </div>
+              <p class="config-foot">3D preview · standard finish. Drag to rotate, scroll to zoom.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUE STRIP -->
+    <section class="pb-6 sm:pb-10">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="value-strip reveal">
+          <div class="value-item">
+            <span class="value-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></span>
+            <span><strong>Free shipping</strong><small>On orders over $75, worldwide</small></span>
+          </div>
+          <div class="value-item">
+            <span class="value-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12a8 8 0 1 0 2.3-5.6"/><path d="M4 4v4h4"/></svg></span>
+            <span><strong>30-day returns</strong><small>Try it at home, risk-free</small></span>
+          </div>
+          <div class="value-item">
+            <span class="value-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <span><strong>2–3 year warranty</strong><small>Serviceable, not disposable</small></span>
+          </div>
+          <div class="value-item">
+            <span class="value-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z"/></svg></span>
+            <span><strong>Carbon-neutral delivery</strong><small>Plastic-free packaging</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY NOVA -->
+    <section id="features" class="section-pad">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mx-auto text-center reveal">
+          <p class="eyebrow eyebrow-center"><span class="eyebrow-dot"></span> Why this collection</p>
+          <h2 class="mt-5 font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+            Fewer things, <span class="text-gradient italic">better chosen.</span>
+          </h2>
+        </div>
+
+        <div class="mt-14 grid md:grid-cols-3 gap-5">
+          <article class="feature-card reveal">
+            <div class="feature-visual feature-visual-1" aria-hidden="true"><span class="fv-ring"></span><span class="fv-core"></span></div>
+            <h3 class="feature-title">A deliberate range</h3>
+            <p class="feature-text">Twenty-one objects, not two thousand. Each one earns its place through materials, repairability, and how it feels after a year.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-visual feature-visual-2" aria-hidden="true"><span class="fv-lens"></span></div>
+            <h3 class="feature-title">Try before you commit</h3>
+            <p class="feature-text">Rotate the flagship and change its finish in the browser. What you configure is what arrives at your door.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-visual feature-visual-3" aria-hidden="true"><span class="fv-wave"></span><span class="fv-wave"></span><span class="fv-wave"></span></div>
+            <h3 class="feature-title">Made to be kept</h3>
+            <p class="feature-text">Long warranties, replaceable parts, and no glue where a screw will do. Designed to outlast the upgrade cycle.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="section-pad pt-0">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mx-auto text-center reveal">
+          <p class="eyebrow eyebrow-center"><span class="eyebrow-dot"></span> In the wild</p>
+          <h2 class="mt-5 font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+            Loved by <span class="text-gradient italic">early adopters.</span>
+          </h2>
+        </div>
+        <div class="mt-14 grid md:grid-cols-3 gap-5">
+          <figure class="review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5">★★★★★</div>
+            <blockquote>“Ordered the Pro SD cards for a two-camera wedding kit. Fast, reliable, and the packaging felt like a gift.”</blockquote>
+            <figcaption><span class="av" style="background:#d9c8b5">M</span><span><strong>Maya R.</strong><small>Verified buyer</small></span></figcaption>
+          </figure>
+          <figure class="review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5">★★★★★</div>
+            <blockquote>“The Keys 75 is the first keyboard I haven’t wanted to mod. It just feels right, straight out of the box.”</blockquote>
+            <figcaption><span class="av" style="background:#c4b5fd">J</span><span><strong>Jonah K.</strong><small>Verified buyer</small></span></figcaption>
+          </figure>
+          <figure class="review-card reveal">
+            <div class="review-stars" aria-label="5 out of 5">★★★★★</div>
+            <blockquote>“The 3D configurator is the reason I bought the NOVA One. It looked exactly like the render when it arrived.”</blockquote>
+            <figcaption><span class="av" style="background:#99f6e4">S</span><span><strong>Sara T.</strong><small>Verified buyer</small></span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER CTA -->
+    <section class="section-pad pt-0">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="cta-panel reveal">
+          <div class="cta-glow" aria-hidden="true"></div>
+          <div class="relative z-10 max-w-2xl mx-auto text-center">
+            <p class="eyebrow eyebrow-center"><span class="eyebrow-dot"></span> The list</p>
+            <h2 class="mt-5 font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+              First access, <span class="text-gradient italic">no noise.</span>
+            </h2>
+            <p class="mt-5 text-slate-600 text-lg">New objects, restocks, and field notes — once a month, never more.</p>
+            <form class="newsletter-form" novalidate>
+              <input type="email" name="email" placeholder="you@example.com" aria-label="Email address" autocomplete="email" required />
+              <button class="btn-dark" type="submit">Join the list</button>
+            </form>
+            <p class="newsletter-note">No spam. Unsubscribe anytime.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 py-14">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div class="lg:col-span-1">
+          <a href="index.html" class="brand" aria-label="NOVA — home">
+            <span class="logo-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><defs><linearGradient id="novaGradFoot" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6b5cff"/><stop offset="100%" stop-color="#3ad6c3"/></linearGradient></defs><path d="M12 2 3 20h4l5-10 5 10h4L12 2z" fill="url(#novaGradFoot)"/></svg></span>NOVA
+          </a>
+          <p class="mt-4 text-sm text-slate-500 leading-relaxed max-w-xs">Objects of intention. A storefront template concept built around one idea: fewer things, better chosen.</p>
+          <p class="footer-note">Demo storefront. Replace the copy, products, photography and policies with your own before launch.</p>
+        </div>
+        <div><h4 class="footer-head">Shop</h4><ul class="footer-links"><li><a href="category.html?cat=all">All products</a></li><li><a href="category.html?cat=audio">Audio</a></li><li><a href="category.html?cat=cameras">Cameras &amp; Storage</a></li><li><a href="category.html?cat=computing">Computing</a></li><li><a href="category.html?cat=smart-home">Smart Home</a></li><li><a href="category.html?cat=accessories">Power &amp; Accessories</a></li></ul></div>
+        <div><h4 class="footer-head">Support</h4><ul class="footer-links"><li><a href="contact.html">Contact</a></li><li><a href="faq.html">FAQ</a></li><li><a href="shipping.html">Shipping &amp; returns</a></li><li><a href="warranty.html">Warranty</a></li><li><a href="care.html">Care guide</a></li></ul></div>
+        <div><h4 class="footer-head">Company</h4><ul class="footer-links"><li><a href="about.html">Our story</a></li><li><a href="sustainability.html">Sustainability</a></li><li><a href="journal.html">Journal</a></li><li><a href="press.html">Press</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 NOVA. A storefront template concept.</p>
+        <div class="footer-meta">
+          <a href="privacy.html" class="footer-doc-link">Privacy</a>
+          <a href="terms.html" class="footer-doc-link">Terms</a>
+          <div class="accent-switch" role="group" aria-label="Accent colour">
+            <span class="accent-switch-label">Accent</span>
+            <button class="accent-dot active" data-accent="violet" aria-label="Violet accent" title="Violet"></button>
+            <button class="accent-dot" data-accent="teal" aria-label="Teal accent" title="Teal"></button>
+            <button class="accent-dot" data-accent="amber" aria-label="Amber accent" title="Amber"></button>
+          </div>
+          <a href="documentation.html" class="footer-doc-link">Template docs</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/vendor/model-viewer.min.js"></script>
+  <script src="products.js"></script>
+  <script src="site.js"></script>
+  <script src="app.js"></script>
+  <script src="storefront.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+[
+  {
+    "id": "rockstar-newswire",
+    "name": "Rockstar Games Newswire",
+    "type": "news",
+    "kind": "rss",
+    "url": "https://www.rockstargames.com/newswire/feed",
+    "site": "https://www.rockstargames.com/newswire",
+    "tags": [
+      "GTA VI",
+      "Rockstar"
+    ]
+  },
+  {
+    "id": "steam-arc-raiders",
+    "name": "ARC Raiders (Steam)",
+    "type": "statement",
+    "kind": "steam",
+    "appid": 1808500,
+    "site": "https://store.steampowered.com/news/app/1808500",
+    "sourceName": "Embark Studios / ARC Raiders"
+  },
+  {
+    "id": "steam-marathon",
+    "name": "Marathon (Steam)",
+    "type": "news",
+    "kind": "steam",
+    "appid": 3065800,
+    "site": "https://store.steampowered.com/news/app/3065800",
+    "sourceName": "Bungie / Marathon"
+  },
+  {
+    "id": "steam-helldivers-2",
+    "name": "Helldivers 2 (Steam)",
+    "type": "statement",
+    "kind": "steam",
+    "appid": 553850,
+    "site": "https://store.steampowered.com/news/app/553850",
+    "sourceName": "Arrowhead / Helldivers 2"
+  },
+  {
+    "id": "steam-hades-2",
+    "name": "Hades II (Steam)",
+    "type": "news",
+    "kind": "steam",
+    "appid": 1145350,
+    "site": "https://store.steampowered.com/news/app/1145350",
+    "sourceName": "Supergiant Games"
+  },
+  {
+    "id": "xbox-wire",
+    "name": "Xbox Wire",
+    "type": "news",
+    "kind": "rss",
+    "url": "https://news.xbox.com/en-us/feed/",
+    "site": "https://news.xbox.com/en-us/",
+    "tags": [
+      "Xbox"
+    ]
+  },
+  {
+    "id": "playstation-blog",
+    "name": "PlayStation Blog",
+    "type": "news",
+    "kind": "rss",
+    "url": "https://blog.playstation.com/feed/",
+    "site": "https://blog.playstation.com/",
+    "tags": [
+      "PlayStation"
+    ]
+  },
+  {
+    "id": "steam-gta-v",
+    "name": "Grand Theft Auto V (Steam)",
+    "type": "news",
+    "kind": "steam",
+    "appid": 271590,
+    "site": "https://store.steampowered.com/news/app/271590",
+    "sourceName": "Rockstar / GTA V",
+    "tags": [
+      "Rockstar",
+      "GTA"
+    ]
+  }
+]
