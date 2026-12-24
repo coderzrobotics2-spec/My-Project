@@ -21,23 +21,28 @@ The whole store opens in your browser: home, categories, product pages, cart, de
 
 > The 3D hero needs a local web server to load its `.glb` model files. Without one, you automatically get the built-in CSS product render instead — the rest of the site works normally.
 
-### Option B — one command (recommended, enables 3D)
+### Option B — one command (recommended, enables 3D + Stripe)
 In that folder, run:
 
 ```bash
-python -m http.server 8080
+node server.js
 ```
 
-Then open **http://localhost:8080** in your browser.
+Then open **http://localhost:8080** in your browser. No npm install needed (Node.js 18+ built-ins only).
 
-Alternative if you have Node.js:
-
-```bash
-npx serve .
-```
+For plain static serving without the payment server, `python -m http.server 8080` also works.
 
 ### Option C — already online
-Open https://coderzrobotics2-spec.github.io/My-Project/ — no setup needed.
+Open https://coderzrobotics2-spec.github.io/My-Project/ — no setup needed (demo checkout mode; Stripe needs the local/backend server below because secret keys cannot live in GitHub Pages).
+
+### Enable Stripe Checkout (test mode, 2 minutes)
+1. Get a **test secret key** (`sk_test_...`) from https://dashboard.stripe.com/test/apikeys.
+2. In `nova-3d-product-template/`, copy `.env.example` to `.env` and set `STRIPE_SECRET_KEY=sk_test_...`. **Never commit `.env`.**
+3. Run `node server.js` and open http://localhost:8080/checkout.html.
+4. The button becomes **"Pay securely with Stripe"**. Use test card `4242 4242 4242 4242`, any future expiry, any CVC.
+5. After payment, Stripe redirects to `thank-you.html?session_id=...`, which calls `/api/order` to verify the payment and shows the confirmed order. Paid orders are recorded in `orders.json` (git-ignored).
+
+Without a key, checkout gracefully falls back to the demo order flow, so the site still works on GitHub Pages and from `file://`. Prices are always taken from `products.js` on the server — browser-submitted prices are ignored. Card data never touches this server.
 
 ### Try these pages
 - Home + 3D configurator: `index.html`
@@ -69,6 +74,8 @@ nova-3d-product-template/       <- NOVA storefront source (run index.html)
   index.html, category.html, product.html, checkout.html, ...  (18 pages)
   products.js                   <- catalogue: categories, products, prices, specs
   app.js, storefront.js, site.js, checkout.js, thank-you.js
+  server.js                     <- zero-dependency Node server for Stripe Checkout
+  .env.example, .gitignore
   styles.css
   assets/                       <- product photos, 3D models, favicon, vendor runtime
   README.md, CREDITS.md, license.txt, documentation.html
@@ -89,7 +96,7 @@ docs/screenshots/               <- preview screenshots
 - **Real 3D product stage** — five GLB models rendered with `<model-viewer>` (drag to rotate, zoom, auto-spin, prev/next arrows).
 - **Live configurator** — finishes, hardware accents, engraving and real-time price update with Add to Cart.
 - **Working catalogue & cart** — search, category filters, sorting, product detail pages and a `localStorage` cart drawer.
-- **Demo checkout flow** — editable quantities, free-shipping threshold, form validation, generated order number, confirmation page.
+- **Stripe-ready checkout** — editable quantities, free-shipping threshold, form validation, server-priced Stripe Checkout session (`server.js`), webhook support, payment verification and confirmation page; falls back to a demo order when no key is configured.
 - **Data-driven** — edit `products.js` to change products, prices, categories and specs.
 - **Responsive, accessible, no dependencies** — custom CSS, vendored `<model-viewer>`, Tailwind via CDN, SVG image fallbacks.
 
@@ -105,25 +112,24 @@ docs/screenshots/               <- preview screenshots
 | Online storefront & catalogue | 18 pages, 21 products, 4 device categories, search, filter, sort |
 | Product presentation & 3D/AR-style interaction | 3D model viewer, live finish/accessory configurator, gallery, specs |
 | Shopping cart & session persistence | `localStorage` cart, quantity edits, subtotal, free-shipping threshold |
-| Checkout & order confirmation | Full multi-step demo checkout, validation, order number, thank-you page |
+| Checkout & payment integration | Stripe Checkout session created server-side from catalogue prices, hosted card entry, payment verification, webhook handler, order confirmation + demo fallback |
 | Customer support & trust | FAQ, shipping/returns, warranty, care guide, reviews, contact, policies |
 | Responsive/mobile commerce & UX | Mobile navigation, cart drawer, accessible controls |
 | Content & marketing | Journal, press kit, sustainability, newsletter capture, accent skins |
 
-### What it does **not** do yet (so describe it as a prototype/demo)
-- **No real payments** — checkout is simulated; no card data is collected. To accept money you must integrate Stripe, PayPal, etc.
-- **No backend / database** — products live in `products.js` and the cart in browser `localStorage`, so orders are not stored on a server and do not sync between devices.
-- **No user accounts, admin panel, inventory, shipping API, tax calculation or analytics.**
-- **No server-side security** — validation is client-side only.
+### What is included vs. what is still a prototype
+- **Stripe Checkout is wired and ready** — add your own `sk_test_...` key in `.env` and run `node server.js` to take real test payments. GitHub Pages itself stays in demo mode because a secret key must never be published in a static repo.
+- **Lightweight backend only** — `server.js` handles pricing, Stripe sessions, order verification, webhooks and a local JSON order log (`orders.json`). Products still live in `products.js` and the cart in browser `localStorage`.
+- **Still to add for production** — user accounts, admin panel, real database, live inventory, tax/shipping APIs, email receipts and analytics.
 
 ### How to make it a full-credit e-business project
-1. Keep NOVA as the storefront front end.
-2. Add a small backend (Node/Express + SQLite, or Firebase/Supabase) for products, users and orders.
-3. Connect a payment provider in test mode (Stripe Checkout is the easiest).
+1. Keep NOVA as the storefront front end and `server.js` as the payment backend.
+2. Add a small database (SQLite, Firebase or Supabase) for products, users and orders.
+3. Connect your own Stripe test key and demonstrate a real test-mode transaction (card `4242 4242 4242 4242`).
 4. Add an admin page for products, stock and order status.
 5. Document the e-business model: revenue stream, value chain, trust/security, payment flow, and UX decisions.
 
-**Bottom line:** For DCIT29e, NOVA is an excellent, presentable e-commerce storefront prototype that covers the customer-facing side of electronic commerce end to end. If your instructor requires real transactions, accounts or a database, add items 2–4 above and present it as a working prototype with a clear note about what is simulated.
+**Bottom line:** For DCIT29e, NOVA covers the customer-facing side of electronic commerce end to end and now includes a working Stripe Checkout integration (server-side pricing + hosted payment + verification). Present it as a working e-commerce prototype: demo mode on GitHub Pages, and live Stripe test payments when run locally with your own test key.
 
 ---
 

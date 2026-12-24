@@ -1,11 +1,9 @@
 /**
- * NOVA demo checkout
+ * NOVA checkout
  * - renders the cart summary with quantity controls
  * - validates the order form
- * - stores a demo order and hands off to thank-you.html
- *
- * Replace the submit handler with Stripe Checkout, Shopify, Lemon Squeezy
- * or Snipcart when you connect real payments.
+ * - when the local server has a Stripe test/live key, redirects to Stripe Checkout
+ * - otherwise falls back to the built-in demo order flow (works on GitHub Pages)
  */
 
 (function () {
@@ -29,6 +27,24 @@
 
   var FREE_SHIPPING = 75;
   var FLAT_SHIPPING = 8;
+  var stripeEnabled = false;
+  var stripeMode = 'test';
+
+  var errorEl = document.createElement('p');
+  errorEl.id = 'checkoutError';
+  errorEl.className = 'checkout-error';
+  errorEl.hidden = true;
+  if (submitBtn && submitBtn.parentNode) submitBtn.parentNode.insertBefore(errorEl, submitBtn);
+
+  function showError(msg) {
+    errorEl.textContent = msg || '';
+    errorEl.hidden = !msg;
+  }
+  function setBusy(busy, label) {
+    if (!submitBtn) return;
+    submitBtn.disabled = busy || !(store && store.items().length);
+    submitBtn.textContent = label || (busy ? 'Processing…' : '');
+  }
 
   function esc(value) {
     return String(value == null ? '' : value).replace(/[&<>"']/g, function (c) {
@@ -88,7 +104,9 @@
     if (totalEl) totalEl.textContent = money(t.total);
     if (submitBtn) {
       submitBtn.disabled = false;
-      submitBtn.innerHTML = 'Place demo order — ' + money(t.total);
+      submitBtn.textContent = stripeEnabled
+        ? 'Pay securely with Stripe — ' + money(t.total)
+        : 'Place demo order — ' + money(t.total);
     }
     if (shippingNote) {
       shippingNote.textContent = t.shipping === 0
@@ -116,9 +134,61 @@
     return 'NV-' + stamp + rand;
   }
 
+  function applyStripeUI() {
+    var payTitle = document.querySelector('.pay-box strong');
+    var payText = document.querySelector('.pay-box p');
+    var note = document.querySelector('.secure-note');
+    var payNote = document.getElementById('paymentNote');
+    if (stripeEnabled) {
+      if (payNote) payNote.textContent = 'Card details are entered on Stripe’s secure hosted page — never stored here.';
+      if (payTitle) payTitle.textContent = 'Secure checkout powered by Stripe' + (stripeMode === 'test' ? ' (test mode)' : '');
+      if (payText) payText.textContent = 'You will be redirected to Stripe to enter your card details. No card data is stored on this site. In test mode use card 4242 4242 4242 4242, any future expiry and any CVC.';
+      if (note) note.textContent = 'Payments are processed securely by Stripe. Your cart is kept until payment is confirmed.';
+    } else {
+      if (payNote) payNote.textContent = 'Stripe Checkout when enabled by the local server; otherwise a demo order.';
+      if (payTitle) payTitle.textContent = 'Secure payment at launch';
+      if (payText) payText.textContent = 'Run the included local server with a Stripe test key to take real (test) payments. In this static demo, placing the order simulates a successful payment so you can test the full flow.';
+      if (note) note.textContent = 'Demo order — no payment will be taken.';
+    }
+    render();
+  }
+
+  async function detectStripe() {
+    if (!/^https?:$/.test(window.location.protocol)) return;
+    try {
+      var res = await fetch('/api/config', { cache: 'no-store' });
+      if (!res.ok) return;
+      var cfg = await res.json();
+      stripeEnabled = !!cfg.stripeEnabled;
+      stripeMode = cfg.mode || 'test';
+    } catch (e) {
+      stripeEnabled = false; // static hosting (e.g. GitHub Pages)
+    }
+    applyStripeUI();
+  }
+
+  async function startStripeCheckout(order) {
+    setBusy(true, 'Connecting to Stripe…');
+    try {
+      var res = await fetch('/api/create-checkout-session', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(order)
+      });
+      var data = await res.json().catch(function () { return {}; });
+      if (!res.ok || !data.url) throw new Error(data.error || 'Could not start Stripe Checkout.');
+      try { sessionStorage.setItem('nova-last-order', JSON.stringify(order)); } catch (e) {}
+      window.location.href = data.url;
+    } catch (err) {
+      showError(err.message || 'Stripe Checkout failed. Please try again.');
+      setBusy(false);
+    }
+  }
+
   if (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      showError('');
       var t = totals();
       if (!t.items.length) return;
 
@@ -152,11 +222,13 @@
         total: t.total
       };
 
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.textContent = 'Placing order…';
+      if (stripeEnabled) {
+        startStripeCheckout(order);
+        return;
       }
 
+      // Demo fallback (static hosting / no Stripe key configured)
+      setBusy(true, 'Placing order…');
       try {
         sessionStorage.setItem('nova-last-order', JSON.stringify(order));
       } catch (err) {}
@@ -166,5 +238,11 @@
     });
   }
 
+  var params = new URLSearchParams(window.location.search);
+  if (params.get('canceled') === '1') {
+    showError('Payment was canceled — your cart is still here. Try again whenever you are ready.');
+  }
+
   render();
+  detectStripe();
 })();
