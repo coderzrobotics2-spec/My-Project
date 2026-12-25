@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T04:41:13Z",
+  "updatedAt": "2026-12-25T11:56:09Z",
   "sourceCount": 8,
   "itemCount": 120,
   "items": [
@@ -29,6 +29,35 @@
         "Studio": "Xbox Wire",
         "Posted": "2026-12-24",
         "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "steam-marathon-6efa0819609f",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Forbes: Destiny вновь становится главной франшизой Bungie",
+      "deck": "Bungie может начать перебрасывать сотрудников с Marathon обратно на Destiny , чтобы ускорить возрождение научно-фантастической франшизы. Об этом пишет журналист Forbes Пол Тасси ,…",
+      "source": "Bungie / Marathon",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1852363463761595",
+      "date": "2026-12-24",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Bungie может начать перебрасывать сотрудников с Marathon обратно на Destiny , чтобы ускорить возрождение научно-фантастической франшизы. Об этом пишет журналист Forbes Пол Тасси , известный своими инсайдами о внутренней кухне разработчиков.",
+        "Official post from Bungie / Marathon. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "3065800",
+        "Posted": "2026-12-24",
+        "Link": "steamstore-a.akamaihd.net"
       }
     },
     {
@@ -3332,35 +3361,6 @@
         "Source type": "Official Steam feed",
         "AppID": "1145350",
         "Posted": "2026-06-16",
-        "Link": "steamstore-a.akamaihd.net"
-      }
-    },
-    {
-      "id": "steam-hades-2-0a17148ddeba",
-      "type": "news",
-      "typeLabel": "Official news",
-      "breaking": true,
-      "featured": false,
-      "title": "Post-Launch Patch 2 - Hotfix 4",
-      "deck": "· Fixed Suffering on Sight (Medea) sometimes damaging foes already present in new Locations · Fixed Tall Order (Hermes) providing its bonus even when you did not meet the Element…",
-      "source": "Supergiant Games",
-      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835236783558139",
-      "date": "2026-06-10",
-      "readTime": "Official link",
-      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&h=900&q=80",
-      "tags": [
-        "Official",
-        "Steam",
-        "Developer update"
-      ],
-      "body": [
-        "· Fixed Suffering on Sight (Medea) sometimes damaging foes already present in new Locations · Fixed Tall Order (Hermes) providing its bonus even when you did not meet the Element requirement · Fixed a case where Artemis could be singing by the Crossroads Cauldron rather than in her usual spot · Fixed Dire Auto-Seekers…",
-        "Official post from Supergiant Games. Open the source link for the full details."
-      ],
-      "facts": {
-        "Source type": "Official Steam feed",
-        "AppID": "1145350",
-        "Posted": "2026-06-10",
         "Link": "steamstore-a.akamaihd.net"
       }
     }
