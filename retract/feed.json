@@ -1,9 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T11:26:13Z",
+  "updatedAt": "2026-12-26T19:17:00Z",
   "sourceCount": 8,
   "itemCount": 120,
   "items": [
+    {
+      "id": "steam-helldivers-2-290b089bcf29",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "Кооперативный шутер Helldivers 2 получил полноценный взлом с поддержкой онлайна",
+      "deck": "Команда релизеров GameBounty совместно с энтузиастом под ником SOVEREIGN (0xSovereign) выпустила взломанную ПК-сборку кооперативного шутера Helldivers 2. Релиз состоялся 25…",
+      "source": "Arrowhead / Helldivers 2",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463765942",
+      "date": "2026-12-26",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Команда релизеров GameBounty совместно с энтузиастом под ником SOVEREIGN (0xSovereign) выпустила взломанную ПК-сборку кооперативного шутера Helldivers 2. Релиз состоялся 25 декабря 2026 года и стал рождественским подарком для сообщества - об этом авторы сообщили на профильном форуме и в ветке на Reddit. Главной…",
+        "Official post from Arrowhead / Helldivers 2. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "553850",
+        "Posted": "2026-12-26",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
     {
       "id": "xbox-wire-074a0f07f673",
       "type": "news",
@@ -3332,35 +3361,6 @@
         "Source type": "Official Steam feed",
         "AppID": "1145350",
         "Posted": "2026-07-28",
-        "Link": "steamstore-a.akamaihd.net"
-      }
-    },
-    {
-      "id": "steam-hades-2-3b383c02809b",
-      "type": "news",
-      "typeLabel": "Official news",
-      "breaking": true,
-      "featured": false,
-      "title": "Watch the Hades Orchestral Concert, Live from London!",
-      "deck": "Update: The full video of this one-time-only performance is now available! On June 27 at London's Royal Festival Hall, our composer and audio director Darren Korb will be joined…",
-      "source": "Supergiant Games",
-      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835236783574993",
-      "date": "2026-06-16",
-      "readTime": "Official link",
-      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&h=900&q=80",
-      "tags": [
-        "Official",
-        "Steam",
-        "Developer update"
-      ],
-      "body": [
-        "Update: The full video of this one-time-only performance is now available! On June 27 at London's Royal Festival Hall, our composer and audio director Darren Korb will be joined by his fellow Hades vocalists and conductor Austin Wintory in a one-time-only orchestral concert, Ballads of the Underworld! If you've…",
-        "Official post from Supergiant Games. Open the source link for the full details."
-      ],
-      "facts": {
-        "Source type": "Official Steam feed",
-        "AppID": "1145350",
-        "Posted": "2026-06-16",
         "Link": "steamstore-a.akamaihd.net"
       }
     }
