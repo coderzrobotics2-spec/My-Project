@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:18:37Z",
+  "updatedAt": "2026-12-29T21:44:29Z",
   "sourceCount": 8,
   "itemCount": 120,
   "items": [
@@ -31,6 +31,60 @@
         "AppID": "1808500",
         "Posted": "2026-12-29",
         "Link": "steamstore-a.akamaihd.net"
+      }
+    },
+    {
+      "id": "xbox-wire-c6ae7ff50d2a",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Introducing the Lunar New Year Special Edition Controller",
+      "deck": "The Breaker Series started with three. Now it&#8217;s time to meet the fourth and final member of the lineup: the XBOX Wireless Controller – Lunar New Year Special Edition. To…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+      "date": "2026-12-29",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "The Breaker Series started with three. Now it&#8217;s time to meet the fourth and final member of the lineup: the XBOX Wireless Controller – Lunar New Year Special Edition. To celebrate Lunar New Year in red and gold, this controller pairs vibrant reds with flecks of radiant, metallic gold to heat up your game.…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-29",
+        "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "xbox-wire-15ac4dac9ff2",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Behind Closed Doors: The Unique Personalities of XBOX Studios",
+      "deck": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. Every studio is unique – from the people…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/29/behind-closed-doors-the-unique-personalities-of-xbox-studios/",
+      "date": "2026-12-29",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. Every studio is unique – from the people who make them up, to their histories in the industry, to the cultures that form inside them. They might all make games, but the [&#8230;]…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-29",
+        "Link": "news.xbox.com"
       }
     },
     {
@@ -3299,64 +3353,6 @@
         "Source type": "Official Steam feed",
         "AppID": "271590",
         "Posted": "2026-11-17",
-        "Link": "steamstore-a.akamaihd.net"
-      }
-    },
-    {
-      "id": "steam-gta-v-383fb4a550e7",
-      "type": "news",
-      "typeLabel": "Official news",
-      "breaking": true,
-      "featured": false,
-      "title": "I have replaced (most) cars in GTA 5 with bicycles and also my own clones",
-      "deck": "Right, I've had it. I have been rolled out like bread dough by errant minivans one too many times, and I've decided to do something about it. I am abolishing cars (within a very…",
-      "source": "Rockstar / GTA V",
-      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1849458702694860",
-      "date": "2026-11-17",
-      "readTime": "Official link",
-      "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&h=900&q=80",
-      "tags": [
-        "Official",
-        "Steam",
-        "Developer update"
-      ],
-      "body": [
-        "Right, I've had it. I have been rolled out like bread dough by errant minivans one too many times, and I've decided to do something about it. I am abolishing cars (within a very specific radius, sometimes)... Read more.",
-        "Official post from Rockstar / GTA V. Open the source link for the full details."
-      ],
-      "facts": {
-        "Source type": "Official Steam feed",
-        "AppID": "271590",
-        "Posted": "2026-11-17",
-        "Link": "steamstore-a.akamaihd.net"
-      }
-    },
-    {
-      "id": "steam-gta-v-99ec6842d8e3",
-      "type": "news",
-      "typeLabel": "Official news",
-      "breaking": true,
-      "featured": false,
-      "title": "I installed a GTA 5 drag racing mod that got derailed by my roving band of hitmen mod",
-      "deck": "Look, I'll be real with you. When I installed Drag Meets – Quick n Dirty Edition , I was not expecting it to go well. Cars spend most of their time flying and exploding in my copy…",
-      "source": "Rockstar / GTA V",
-      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1849458702690720",
-      "date": "2026-11-16",
-      "readTime": "Official link",
-      "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&h=900&q=80",
-      "tags": [
-        "Official",
-        "Steam",
-        "Developer update"
-      ],
-      "body": [
-        "Look, I'll be real with you. When I installed Drag Meets – Quick n Dirty Edition , I was not expecting it to go well. Cars spend most of their time flying and exploding in my copy of Grand Theft Auto 5, and these circumstances aren't conducive to gentlemanly racing... Read more.",
-        "Official post from Rockstar / GTA V. Open the source link for the full details."
-      ],
-      "facts": {
-        "Source type": "Official Steam feed",
-        "AppID": "271590",
-        "Posted": "2026-11-16",
         "Link": "steamstore-a.akamaihd.net"
       }
     }
