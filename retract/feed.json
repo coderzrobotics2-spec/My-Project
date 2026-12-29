@@ -1,9 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T00:04:09Z",
+  "updatedAt": "2026-12-29T13:18:37Z",
   "sourceCount": 8,
   "itemCount": 120,
   "items": [
+    {
+      "id": "steam-arc-raiders-a2137f1dc2fb",
+      "type": "statement",
+      "typeLabel": "Official statement",
+      "breaking": true,
+      "featured": false,
+      "title": "Store Update 2.12.0",
+      "deck": "Hello Raiders! Store Update 2.12.0 is going live now, bringing two new color variants for the Sandwalker Set (Red and White/Blue). There is no restart required for this…",
+      "source": "Embark Studios / ARC Raiders",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463774233",
+      "date": "2026-12-29",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Hello Raiders! Store Update 2.12.0 is going live now, bringing two new color variants for the Sandwalker Set (Red and White/Blue). There is no restart required for this one!Additionally, there have been slight changes to the Amplified Weapons research tasks, so do check those out! Known Issues:Multi-step quests will…",
+        "Official post from Embark Studios / ARC Raiders. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "1808500",
+        "Posted": "2026-12-29",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
     {
       "id": "xbox-wire-e82e27f832b7",
       "type": "news",
@@ -3328,35 +3357,6 @@
         "Source type": "Official Steam feed",
         "AppID": "271590",
         "Posted": "2026-11-16",
-        "Link": "steamstore-a.akamaihd.net"
-      }
-    },
-    {
-      "id": "steam-gta-v-abdb9c29aa20",
-      "type": "news",
-      "typeLabel": "Official news",
-      "breaking": true,
-      "featured": false,
-      "title": "I cannot stop everyone staring at me in GTA 5",
-      "deck": "s we've covered in previous lectures, everyone is Franklin . This is disconcerting. Even more disconcerting is that, as of today, all the Franklins now have a singular object of…",
-      "source": "Rockstar / GTA V",
-      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1849192144188560",
-      "date": "2026-11-13",
-      "readTime": "Official link",
-      "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&h=900&q=80",
-      "tags": [
-        "Official",
-        "Steam",
-        "Developer update"
-      ],
-      "body": [
-        "s we've covered in previous lectures, everyone is Franklin . This is disconcerting. Even more disconcerting is that, as of today, all the Franklins now have a singular object of cathexis: Franklin... Read more.",
-        "Official post from Rockstar / GTA V. Open the source link for the full details."
-      ],
-      "facts": {
-        "Source type": "Official Steam feed",
-        "AppID": "271590",
-        "Posted": "2026-11-13",
         "Link": "steamstore-a.akamaihd.net"
       }
     }
