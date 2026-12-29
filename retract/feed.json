@@ -1,9 +1,92 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T13:54:55Z",
+  "updatedAt": "2026-12-29T00:04:09Z",
   "sourceCount": 8,
   "itemCount": 120,
   "items": [
+    {
+      "id": "xbox-wire-e82e27f832b7",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "The Elder Scrolls: A Legacy of Innovation",
+      "deck": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. A ship arriving at the docks at Seyda…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/28/the-elder-scrolls-a-legacy-of-innovation/",
+      "date": "2026-12-28",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. A ship arriving at the docks at Seyda Neen. A cell in the Imperial Prison. “You’re finally awake.” If you’ve spent any time in Tamriel, you don’t just remember these opening…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-28",
+        "Link": "news.xbox.com"
+      }
+    },
+    {
+      "id": "playstation-blog-c3a1b5d01e9c",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "How modern indie games are channeling the original PlayStation era",
+      "deck": "When PlayStation first emerged on the entertainment landscape, video game visuals were changed forever. And sure, we&#8217;ve come a long way since the 1990s, but since then…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/",
+      "date": "2026-12-28",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "When PlayStation first emerged on the entertainment landscape, video game visuals were changed forever. And sure, we&#8217;ve come a long way since the 1990s, but since then we&#8217;ve seen a resurgence of that era&#8217;s chunky aesthetic to craft some unique, compelling, and sometimes wonderfully disturbing…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-28",
+        "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "steam-marathon-3b88b41c49f9",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "\"Они ненавидят деньги?\" - новый скин в Marathon вызвал шквал насмешек среди игроков",
+      "deck": "Новый облик персонажа в шутере Marathon от Bungie вызвал волну насмешек в социальных сетях. Пользователи раскритиковали внешний вид скина и сравнили его с дизайном персонажей…",
+      "source": "Bungie / Marathon",
+      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463772214",
+      "date": "2026-12-28",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Official",
+        "Steam",
+        "Developer update"
+      ],
+      "body": [
+        "Новый облик персонажа в шутере Marathon от Bungie вызвал волну насмешек в социальных сетях. Пользователи раскритиковали внешний вид скина и сравнили его с дизайном персонажей Concord — провального многопользовательского шутера Sony, серверы которого отключили вскоре после релиза. Обсуждение развернулось в социальных…",
+        "Official post from Bungie / Marathon. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official Steam feed",
+        "AppID": "3065800",
+        "Posted": "2026-12-28",
+        "Link": "steamstore-a.akamaihd.net"
+      }
+    },
     {
       "id": "steam-helldivers-2-290b089bcf29",
       "type": "statement",
@@ -3274,93 +3357,6 @@
         "Source type": "Official Steam feed",
         "AppID": "271590",
         "Posted": "2026-11-13",
-        "Link": "steamstore-a.akamaihd.net"
-      }
-    },
-    {
-      "id": "steam-hades-2-1e2e4942a75a",
-      "type": "news",
-      "typeLabel": "Official news",
-      "breaking": true,
-      "featured": false,
-      "title": "Hades II отметила первую годовщину: Supergiant готовит документальный фильм о разработке и концерт",
-      "deck": "Supergiant Games отметила первую годовщину полноценного релиза Hades II сразу несколькими новостями для поклонников. Главным подарком станет многосерийный документальный фильм…",
-      "source": "Supergiant Games",
-      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1844751498230636",
-      "date": "2026-09-28",
-      "readTime": "Official link",
-      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&h=900&q=80",
-      "tags": [
-        "Official",
-        "Steam",
-        "Developer update"
-      ],
-      "body": [
-        "Supergiant Games отметила первую годовщину полноценного релиза Hades II сразу несколькими новостями для поклонников. Главным подарком станет многосерийный документальный фильм Developing Hell II от Noclip, посвящённый созданию игры. Проект продолжит документальную серию о разработке первой Hades и расскажет о работе…",
-        "Official post from Supergiant Games. Open the source link for the full details."
-      ],
-      "facts": {
-        "Source type": "Official Steam feed",
-        "AppID": "1145350",
-        "Posted": "2026-09-28",
-        "Link": "steamstore-a.akamaihd.net"
-      }
-    },
-    {
-      "id": "steam-hades-2-59e5682dfa8c",
-      "type": "news",
-      "typeLabel": "Official news",
-      "breaking": true,
-      "featured": false,
-      "title": "Noclip Making-Of Doc, Concert Video, & More!",
-      "deck": "Time flies! Somehow a full year has passed since we launched Hades II v1.0 after more than a year of Early Access development. To everyone who aided Princess Melinoë on her…",
-      "source": "Supergiant Games",
-      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844751498225060",
-      "date": "2026-09-25",
-      "readTime": "Official link",
-      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&h=900&q=80",
-      "tags": [
-        "Official",
-        "Steam",
-        "Developer update"
-      ],
-      "body": [
-        "Time flies! Somehow a full year has passed since we launched Hades II v1.0 after more than a year of Early Access development. To everyone who aided Princess Melinoë on her fateful task, thank you so much!ːmelprayː See below for a few exciting notes to mark the occasion, but first, please enjoy this anniversary…",
-        "Official post from Supergiant Games. Open the source link for the full details."
-      ],
-      "facts": {
-        "Source type": "Official Steam feed",
-        "AppID": "1145350",
-        "Posted": "2026-09-25",
-        "Link": "steamstore-a.akamaihd.net"
-      }
-    },
-    {
-      "id": "steam-hades-2-55edac3803ac",
-      "type": "news",
-      "typeLabel": "Official news",
-      "breaking": true,
-      "featured": false,
-      "title": "Post-Launch Patch 2 - Hotfix 5",
-      "deck": "· Dream Dives: Fixed Wells of Charon no longer appearing after you visited Ephyra · Fixed an interaction between Weed Killer (Demeter) and Dividing Blaze (Daedalus - Flames) ·…",
-      "source": "Supergiant Games",
-      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839041357038855",
-      "date": "2026-07-28",
-      "readTime": "Official link",
-      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&h=900&q=80",
-      "tags": [
-        "Official",
-        "Steam",
-        "Developer update"
-      ],
-      "body": [
-        "· Dream Dives: Fixed Wells of Charon no longer appearing after you visited Ephyra · Fixed an interaction between Weed Killer (Demeter) and Dividing Blaze (Daedalus - Flames) · Fixed an interaction between Prominence Flare (Apollo) and Phase Shift (Selene) with Purification · Fixed an interaction between Aspect of…",
-        "Official post from Supergiant Games. Open the source link for the full details."
-      ],
-      "facts": {
-        "Source type": "Official Steam feed",
-        "AppID": "1145350",
-        "Posted": "2026-07-28",
         "Link": "steamstore-a.akamaihd.net"
       }
     }
