@@ -1,9 +1,63 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:40:18Z",
+  "updatedAt": "2026-12-30T21:03:29Z",
   "sourceCount": 8,
   "itemCount": 120,
   "items": [
+    {
+      "id": "playstation-blog-4cadfc522da8",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
+      "deck": "Battle supernatural warriors, cultivate spirits, and put up your paws, and adventure across a snow-ravaged land with the PlayStation Plus Monthly Games for January. Ghost of Yōtei…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+      "date": "2026-12-30",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "Battle supernatural warriors, cultivate spirits, and put up your paws, and adventure across a snow-ravaged land with the PlayStation Plus Monthly Games for January. Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, and Tails of Iron 2: Whiskers of Winter will be available to all PlayStation Plus members*…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2026-12-30",
+        "Link": "blog.playstation.com"
+      }
+    },
+    {
+      "id": "xbox-wire-a03c76b07fa9",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "Does This Man Have the Strangest Job at an XBOX Studio?",
+      "deck": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. Developers, directors, testers, artists,…",
+      "source": "Xbox Wire",
+      "sourceUrl": "https://news.xbox.com/en-us/2026/12/30/blizzard-historian-interview-xbox/",
+      "date": "2026-12-30",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1605901309584-818e25960a8f?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "Xbox"
+      ],
+      "body": [
+        "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. Developers, directors, testers, artists, writers – these are all gaming jobs we&#8217;re familiar with. But you might be less au fait with gaming historians – &#160;the folk tasked…",
+        "Official post from Xbox Wire. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "Xbox Wire",
+        "Posted": "2026-12-30",
+        "Link": "news.xbox.com"
+      }
+    },
     {
       "id": "steam-arc-raiders-a2137f1dc2fb",
       "type": "statement",
@@ -3295,64 +3349,6 @@
         "Source type": "Official Steam feed",
         "AppID": "271590",
         "Posted": "2026-11-19",
-        "Link": "steamstore-a.akamaihd.net"
-      }
-    },
-    {
-      "id": "steam-gta-v-0e2fe1da386a",
-      "type": "news",
-      "typeLabel": "Official news",
-      "breaking": true,
-      "featured": false,
-      "title": "It's almost time to say goodbye to modding GTA 5, if the game doesn't shatter into a thousand pieces first",
-      "deck": "Well, it's almost time. The big day is upon us: Grand Theft Auto 6 is here... Read more.",
-      "source": "Rockstar / GTA V",
-      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1849827110425418",
-      "date": "2026-11-18",
-      "readTime": "Official link",
-      "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&h=900&q=80",
-      "tags": [
-        "Official",
-        "Steam",
-        "Developer update"
-      ],
-      "body": [
-        "Well, it's almost time. The big day is upon us: Grand Theft Auto 6 is here... Read more.",
-        "Official post from Rockstar / GTA V. Open the source link for the full details."
-      ],
-      "facts": {
-        "Source type": "Official Steam feed",
-        "AppID": "271590",
-        "Posted": "2026-11-18",
-        "Link": "steamstore-a.akamaihd.net"
-      }
-    },
-    {
-      "id": "steam-gta-v-5577dbd5270b",
-      "type": "news",
-      "typeLabel": "Official news",
-      "breaking": true,
-      "featured": false,
-      "title": "No GTA 6 on PC? Here are five GTA 5 mods you can install to make release day bearable",
-      "deck": "With the GTA 6 console release date coming, we picked the upgrades every player should be using right now, to get the most from Rockstar's 11 year-old PC game GTA 5. Read the full…",
-      "source": "Rockstar / GTA V",
-      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1849458702693547",
-      "date": "2026-11-17",
-      "readTime": "Official link",
-      "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&h=900&q=80",
-      "tags": [
-        "Official",
-        "Steam",
-        "Developer update"
-      ],
-      "body": [
-        "With the GTA 6 console release date coming, we picked the upgrades every player should be using right now, to get the most from Rockstar's 11 year-old PC game GTA 5. Read the full story on PCGamesN: No GTA 6 on PC? Here are five GTA 5 mods you can install to make release day bearable",
-        "Official post from Rockstar / GTA V. Open the source link for the full details."
-      ],
-      "facts": {
-        "Source type": "Official Steam feed",
-        "AppID": "271590",
-        "Posted": "2026-11-17",
         "Link": "steamstore-a.akamaihd.net"
       }
     }
