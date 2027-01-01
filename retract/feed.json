@@ -1,9 +1,36 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T13:24:59Z",
+  "updatedAt": "2027-01-01T21:35:11Z",
   "sourceCount": 8,
   "itemCount": 120,
   "items": [
+    {
+      "id": "playstation-blog-a5b145db1913",
+      "type": "news",
+      "typeLabel": "Official news",
+      "breaking": true,
+      "featured": false,
+      "title": "14 most-wanted PS5 games of early 2027",
+      "deck": "We were absolutely buried in great games in 2026. The vast and strange open world of Control Resonant, the frightening story driven horrors of Silent Hill: Townfall, the beautiful…",
+      "source": "PlayStation Blog",
+      "sourceUrl": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
+      "date": "2027-01-01",
+      "readTime": "Official link",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1600&h=900&q=80",
+      "tags": [
+        "PlayStation"
+      ],
+      "body": [
+        "We were absolutely buried in great games in 2026. The vast and strange open world of Control Resonant, the frightening story driven horrors of Silent Hill: Townfall, the beautiful skies of Ace Combat 8: Wings of Theve, the ludicrously speedy races of Star Wars: Galactic Racer, and the shockingly detailed Vice City of…",
+        "Official post from PlayStation Blog. Open the source link for the full details."
+      ],
+      "facts": {
+        "Source type": "Official feed",
+        "Studio": "PlayStation Blog",
+        "Posted": "2027-01-01",
+        "Link": "blog.playstation.com"
+      }
+    },
     {
       "id": "playstation-blog-4cadfc522da8",
       "type": "news",
@@ -3320,35 +3347,6 @@
         "Source type": "Official Steam feed",
         "AppID": "1145350",
         "Posted": "2026-11-24",
-        "Link": "steamstore-a.akamaihd.net"
-      }
-    },
-    {
-      "id": "steam-gta-v-5f97422b91fd",
-      "type": "news",
-      "typeLabel": "Official news",
-      "breaking": true,
-      "featured": false,
-      "title": "It's time for GTA 5's last challenge: 20 more mods aimed at finally breaking it completely",
-      "deck": "It is time to say goodbye to Grand Theft Auto 5. Did we not say goodbye literally yesterday , when I installed a mod named Farewell Los Santos, and there was even a video and…",
-      "source": "Rockstar / GTA V",
-      "sourceUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1849827110429433",
-      "date": "2026-11-19",
-      "readTime": "Official link",
-      "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&h=900&q=80",
-      "tags": [
-        "Official",
-        "Steam",
-        "Developer update"
-      ],
-      "body": [
-        "It is time to say goodbye to Grand Theft Auto 5. Did we not say goodbye literally yesterday , when I installed a mod named Farewell Los Santos, and there was even a video and everything, and we put Komm Susser Tod over it ?.. Read more.",
-        "Official post from Rockstar / GTA V. Open the source link for the full details."
-      ],
-      "facts": {
-        "Source type": "Official Steam feed",
-        "AppID": "271590",
-        "Posted": "2026-11-19",
         "Link": "steamstore-a.akamaihd.net"
       }
     }
